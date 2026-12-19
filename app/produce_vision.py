@@ -8,10 +8,12 @@ from PIL import Image,ImageOps
 from .transfer_common import input_views,FRUITS, sigmoid
 from .produce_common import identity,condition,decide
 from .produce_detector import consistent_detect as detect, load_detector
-from .identity_ensemble import identify,load_identity,route_identity
+from .identity_ensemble import route_identity
+from .enhanced_features import spatial_features
+from .spatial_models import load_spatial,identify_spatial,condition_mix,decide_condition,condition_cam
 from .transfer_vision import evidence_image,DIAGNOSTIC_FOCUS
 from .vision import image_issue,InvalidScan,ModelUnavailable,inspect as legacy_inspect
-ROOT=Path(__file__).resolve().parents[1]; POLICY_VERSION='produce-4';LOAD_LOCK=Lock()
+ROOT=Path(__file__).resolve().parents[1]; POLICY_VERSION='produce-5';LOAD_LOCK=Lock()
 @lru_cache(maxsize=1)
 def load():
  import onnxruntime as ort
@@ -37,23 +39,23 @@ def load_wide():
  return h,m
 
 def wide_identity(emb,h,m):
- return identify(emb,h,m)
+ return identify_spatial(emb,h,m)
 
 def inspect(img,fruit='auto',focus='auto'):
- with LOAD_LOCK:sess,h,m=load();wh,wm=load_wide()
+ with LOAD_LOCK:sess,h,m=load();wh,wm=load_wide();ch,_,sm=load_spatial()
  if fruit not in wm['species']+['auto','unknown']:raise InvalidScan('Unsupported produce type; choose automatic identification or manual review.')
  if focus not in DIAGNOSTIC_FOCUS:raise InvalidScan('Unknown diagnostic model')
  img=ImageOps.exif_transpose(img).convert('RGB')
  issue=image_issue(img);warning='Visual quality only; no food-safety certification. Model outputs are uncalibrated. Always inspect manually. Hidden spoilage and contamination cannot be ruled out.'
- base=dict(model='MobileNetV3-Small · linear + MLP · YOLOX-Tiny',result='uncertain',confidence=None,reason=issue,decision_policy=POLICY_VERSION,focus=focus,fruits=wm['species'],model_scores=[],legacy_model_scores=[],species=None,heatmap=None,view_count=0,warning=warning,identified_produce='unknown',condition_scores=None)
+ base=dict(model='MobileNetV3-Small · spatial + neural ensemble · YOLOX-Tiny',result='uncertain',confidence=None,reason=issue,decision_policy=POLICY_VERSION,focus=focus,fruits=wm['species'],model_scores=[],legacy_model_scores=[],species=None,heatmap=None,view_count=0,warning=warning,identified_produce='unknown',condition_scores=None)
  if issue:return base
  if fruit=='unknown':base['reason']='Unsupported produce selected. Manual inspection required.';return base
  inputs,box=input_views(img);f=sess.run(['features'],{'image':inputs})[0]
  if f.ndim!=4 or f.shape[:2]!=(2,576) or not np.isfinite(f).all():raise ModelUnavailable('Invalid model feature tensor')
- emb=f.mean((2,3));name,score,sim,accepted,head_agreement=wide_identity(emb,wh,wm)
+ emb=f.mean((2,3));sf=spatial_features(f);name,score,sim,accepted,head_agreement=wide_identity(sf,wh,wm)
  # Always run the independent object detector, even when the broad
  # classifier accepts. This closes the V5 early-return bypass.
- _,policy=load_identity()
+ policy=sm['identity_policy']
  broad_name,broad_score,broad_accepted=name,score,accepted
  candidates=detect(img)
  detection=candidates[0] if candidates else None
@@ -62,41 +64,43 @@ def inspect(img,fruit='auto',focus='auto'):
  if not accepted and not provisional:base['reason']='Produce could not be confidently identified by either recognition model. Photograph one item closer, in good light, or request manual review.';return base
  if fruit!='auto' and name!=fruit:base['species']['accepted']=False;base['reason']='Selected produce disagrees with the detected identity. Verify the photograph or selection.';return base
  sp=name
- if sp not in m['produce'] and sp not in wm['condition_types']:
+ if sp not in sm['condition_types']:
   base.update(identified_produce=sp if accepted else 'unknown',reason='Identified '+sp+'; visual condition has not been trained for this type. Inspect manually. No condition score is available.')
   return base
  if sp in m['produce']:
-  i=m['produce'].index(sp);x=(emb-h['mean'])/h['scale'];specific,pooled=condition(x,h,i);lim=m['condition_thresholds'][sp];disabled=sp in m['fresh_disabled'] or sp=='potato';weight=h['produce_w'][i];scale=h['scale']
+  i=m['produce'].index(sp);x=(emb-h['mean'])/h['scale'];original,pooled=condition(x,h,i);weight=h['produce_w'][i];scale=h['scale']
  else:
-  i=wm['condition_types'].index(sp);z=(emb-wh['condition_mean'])/wh['condition_scale'];weight=wh['condition_w'][i];scale=wh['condition_scale'];specific=sigmoid(z@weight+wh['condition_b'][i]);pooled=specific;lim=wm['thresholds'][sp];disabled=sp in wm['fresh_disabled']
- if not np.isfinite(specific).all() or not np.isfinite(pooled).all():raise ModelUnavailable('Invalid condition scores')
- d=decide(specific,lim)
+  i=wm['condition_types'].index(sp);z=(emb-wh['condition_mean'])/wh['condition_scale'];weight=wh['condition_w'][i];scale=wh['condition_scale'];original=sigmoid(z@weight+wh['condition_b'][i])
+ cp=sm['condition_policies'][sp];specific,spatial,neural=condition_mix(original,sf,ch,sp,sm)
+ if not all(np.isfinite(a).all() for a in (specific,spatial,neural,original)):raise ModelUnavailable('Invalid condition scores')
+ lim=[cp['fresh'],cp['spoil']];disabled=not cp['fresh_enabled'] or cp['fresh']==0
+ d=int(decide_condition(specific,cp))
  if d==0 and (disabled or source=='detector'):d=2
  if d==0:
   # For fresh-looking outcomes, also require agreement with the original narrower identity model.
   old_name,_,_,old_ok,_=identity(emb,h,m)
   if not old_ok or old_name!=sp:d=2
  if provisional:d=2
- reason=['Both views meet the validated low visible-spoilage threshold.','At least one view meets the visible-spoilage threshold.','Uncertain condition or release safeguard; inspect manually.'][d]
- if provisional:reason='Likely '+sp+' from consistent object detections. '+('Visible spoilage is suspected for this candidate. ' if specific.max()>=lim[1] else 'The condition estimate is provisional. ')+'Confirm the produce type and inspect manually.'
+ reason=['Both views meet the validated low visual-spoilage threshold.','Combined local and global image evidence meets the validated visible-spoilage policy.','Uncertain condition or release safeguard; inspect manually.'][d]
+ if provisional:reason='Likely '+sp+' from consistent object detections. '+('Visible spoilage is suspected for this candidate. ' if (specific.max()>=lim[1] and specific.min()>=cp['other']) else 'The condition estimate is provisional. ')+'Confirm the produce type and inspect manually.'
  elif source=='detector':reason='Object identity accepted by the independently localized detector. '+('Visible spoilage is suspected; confirm manually.' if d==1 else 'Condition requires manual inspection; detector-only identification cannot issue a fresh-looking decision.')
  rows=[]
- for code,title,s in ([('transfer','Selected produce head',specific),('pooled','Shared condition head',pooled),('fruit',sp.title()+'-specific head',specific)] if sp in m['produce'] else [('fruit',sp.title()+'-specific head',specific)]):
+ for code,title,s in [('transfer',sp.title()+'-specific head (validated blend)',specific),('pooled','Spatial condition classifier',spatial),('fruit','Shared neural condition classifier',neural)]:
   rows.append(dict(id=code,name=title,whole_spoilage=round(float(s[0]),4),close_spoilage=round(float(s[1]),4),fresh_score=round(1-float(s[0]),4),spoilage_score=round(float(s[0]),4),whole_photo_spoilage_score=round(float(s[0]),4)))
- # CAM for the exact deployed linear head (no independent defect localization).
- # Reuse V3 overlay implementation with its fixed FRUITS lookup by assigning
- # the selected head to the apple slot; this only adapts the rendering input.
- cam_heads={'pooled_w':h['pooled_w'],'fruit_w':np.repeat(weight[None,:],len(FRUITS),axis=0),'scale':scale}
- heat=evidence_image(img,f[0],box,cam_heads,'apple','fruit')
+ # Gradient-times-activation of the deployed score, including local max
+ # pooling, variance, the linear and neural classifiers. Relative evidence only.
+ cam=condition_cam(f[0],sf[0],ch,sp,sm,original[0],weight,scale)
+ cam_heads={'pooled_w':np.ones(1),'fruit_w':np.ones((len(FRUITS),1)),'scale':np.ones(1)}
+ heat=evidence_image(img,cam[None],box,cam_heads,'apple','fruit')
  legacy=legacy_inspect(img,sp,focus)['model_scores'] if focus in ('rf','mlp','cnn') and sp in FRUITS else []
- base.update(result=['fresh-looking','visibly spoiled','uncertain'][d],confidence=round(float(1-specific.max() if d==0 else specific.max()),4) if d!=2 else None,reason=reason,model_scores=rows,legacy_model_scores=legacy,heatmap=heat,identified_produce=sp if not provisional else 'unknown',candidate_produce=sp if provisional else None,candidate_condition=('visible spoilage suspected' if specific.max()>=lim[1] else 'fresh-looking evidence' if specific.max()<=lim[0] else 'uncertain condition') if provisional else None,thresholds={'fresh_at_most':lim[0],'suspected_at_least':lim[1]},fresh_enabled=not disabled and not provisional and source!='detector',condition_scores={'fresh_looking':round(float(1-specific.max()),4),'visible_spoilage':round(float(specific.max()),4),'basis':'maximum of the two produce-specific view scores; not physical spoilage percentage'})
+ base.update(result=['fresh-looking','visibly spoiled','uncertain'][d],confidence=round(float(1-specific.max() if d==0 else specific.max()),4) if d!=2 else None,reason=reason,model_scores=rows,legacy_model_scores=legacy,heatmap=heat,identified_produce=sp if not provisional else 'unknown',candidate_produce=sp if provisional else None,candidate_condition=('visible spoilage suspected' if (specific.max()>=lim[1] and specific.min()>=cp['other']) else 'fresh-looking evidence' if specific.max()<=lim[0] else 'uncertain condition') if provisional else None,thresholds={'fresh_at_most':lim[0],'suspected_at_least':lim[1],'other_view_at_least':cp['other']},fresh_enabled=not disabled and not provisional and source!='detector',condition_scores={'fresh_looking':round(float(1-specific.max()),4),'visible_spoilage':round(float(specific.max()),4),'basis':'maximum of the two validated condition-ensemble view scores; not physical spoilage percentage'})
  return base
 
 def probe():
- sess,h,m=load();wh,wm=load_wide()
+ sess,h,m=load();wh,wm=load_wide();ch,_,sm=load_spatial()
  img=Image.fromarray(np.tile(np.arange(128,dtype=np.uint8),(128,1))).convert('RGB')
- inp,_=input_views(img);f=sess.run(['features'],{'image':inp})[0];name,sc,sim,ok,x=identity(f.mean((2,3)),h,m)
- p,_=condition(x,h,0)
- detect(img);_,ws,_,_,_=wide_identity(f.mean((2,3)),wh,wm)
- z=(f.mean((2,3))-wh['condition_mean'])/wh['condition_scale'];new=sigmoid(z@wh['condition_w'].T+wh['condition_b'])
- return bool(np.isfinite(ws) and np.isfinite(new).all()) and bool(np.isfinite(p).all() and p.shape==(2,) and np.isfinite(sc))
+ inp,_=input_views(img);f=sess.run(['features'],{'image':inp})[0];sf=spatial_features(f);name,sc,sim,ok,x=identity(f.mean((2,3)),h,m)
+ p,_=condition(x,h,0);sp=m['produce'][0]
+ mix,lin,mlp=condition_mix(p,sf,ch,sp,sm)
+ detect(img);_,ws,_,_,_=wide_identity(sf,wh,wm)
+ return bool(np.isfinite(ws) and all(np.isfinite(a).all() and a.shape==(2,) for a in (mix,lin,mlp,p)) and np.isfinite(sc))

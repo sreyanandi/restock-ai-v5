@@ -1,6 +1,6 @@
-# ReStock AI 5.1.0 — Start here
+# ReStock AI 5.2.0 — Start here
 
-See [V5.1 scanner update](docs/IDENTITY_5_1.md) for supported produce, metrics and limitations. No retraining is required. To upgrade your existing deployment, back up the database, replace repository contents with this complete source tree (including hidden workflow files), keep your Render environment variables unchanged, push and verify the new version. For a separate deployment use the following guide.
+See [V5.2 scanner update](docs/SPATIAL_5_2.md) for supported produce, metrics and limitations. No retraining is required. To upgrade your existing deployment, back up the database, replace repository contents with this complete source tree (including hidden workflow files), keep your Render environment variables unchanged, push and verify the new version. For a separate deployment use the following guide.
 
 **Fresh deployment only:** the steps below configure Render, Neon and Brevo. No retraining or paid AI key is needed.
 
@@ -23,4 +23,4 @@ See [V5.1 scanner update](docs/IDENTITY_5_1.md) for supported produce, metrics a
 
 Record the store's permission, dates, selected SKUs and quantities. Compare actual sales with predictions saved before those sales happened. Track total absolute error divided by total actual units where nonzero, days out of stock, discarded units and costs, and manual OCR corrections. Keep stockout days identifiable because lost demand is unobserved. Keep the original store records and log discrepancies. Do not report savings until measured.
 
-The latest local tests are recorded in docs/RELEASE_QA_5_1.txt. Deployment, managed PostgreSQL, provider email, restart persistence and retailer outcomes remain unverified until you complete the relevant checks.
+The latest local tests are recorded in docs/RELEASE_QA_5_2.txt. Deployment, managed PostgreSQL, provider email, restart persistence and retailer outcomes remain unverified until you complete the relevant checks.

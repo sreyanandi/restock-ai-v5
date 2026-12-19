@@ -2778,7 +2778,7 @@
         "wrong_identity_accepted": 15
       },
       "wide": {
-        "version": "5.0.0",
+        "version": "5.2.0",
         "species": [
           "apple",
           "banana",
@@ -3236,36 +3236,36 @@
           "validation": {
             "images": 4538,
             "known": 4243,
-            "correct": 3931,
-            "wrong": 46,
-            "manual_reviews": 266,
+            "correct": 3955,
+            "wrong": 45,
+            "manual_reviews": 243,
             "unknown": 295,
-            "unknown_rejected": 294,
-            "unknown_accepted": 1,
+            "unknown_rejected": 289,
+            "unknown_accepted": 6,
             "by_type": {
               "apple": {
                 "images": 252,
-                "correct": 221,
-                "wrong": 5,
-                "review": 26
+                "correct": 229,
+                "wrong": 3,
+                "review": 20
               },
               "banana": {
                 "images": 266,
-                "correct": 261,
-                "wrong": 0,
-                "review": 5
-              },
-              "beetroot": {
-                "images": 12,
-                "correct": 9,
+                "correct": 263,
                 "wrong": 0,
                 "review": 3
               },
+              "beetroot": {
+                "images": 12,
+                "correct": 10,
+                "wrong": 0,
+                "review": 2
+              },
               "bell pepper": {
                 "images": 143,
-                "correct": 115,
+                "correct": 120,
                 "wrong": 3,
-                "review": 25
+                "review": 20
               },
               "bitter gourd": {
                 "images": 90,
@@ -3275,15 +3275,15 @@
               },
               "bottle gourd": {
                 "images": 95,
-                "correct": 92,
+                "correct": 91,
                 "wrong": 1,
-                "review": 2
+                "review": 3
               },
               "brinjal": {
                 "images": 102,
                 "correct": 96,
-                "wrong": 0,
-                "review": 6
+                "wrong": 1,
+                "review": 5
               },
               "broccoli": {
                 "images": 97,
@@ -3299,15 +3299,15 @@
               },
               "carrot": {
                 "images": 111,
-                "correct": 100,
+                "correct": 101,
                 "wrong": 1,
-                "review": 10
+                "review": 9
               },
               "cauliflower": {
                 "images": 111,
                 "correct": 108,
-                "wrong": 1,
-                "review": 2
+                "wrong": 0,
+                "review": 3
               },
               "cherry": {
                 "images": 13,
@@ -3317,9 +3317,9 @@
               },
               "chilli pepper": {
                 "images": 26,
-                "correct": 15,
+                "correct": 16,
                 "wrong": 3,
-                "review": 8
+                "review": 7
               },
               "corn": {
                 "images": 24,
@@ -3330,8 +3330,8 @@
               "cucumber": {
                 "images": 98,
                 "correct": 85,
-                "wrong": 2,
-                "review": 11
+                "wrong": 0,
+                "review": 13
               },
               "dragon fruit": {
                 "images": 23,
@@ -3348,26 +3348,26 @@
               "ginger": {
                 "images": 8,
                 "correct": 7,
-                "wrong": 0,
-                "review": 1
+                "wrong": 1,
+                "review": 0
               },
               "grape": {
                 "images": 94,
-                "correct": 90,
-                "wrong": 0,
-                "review": 4
+                "correct": 89,
+                "wrong": 2,
+                "review": 3
               },
               "green bean": {
                 "images": 94,
-                "correct": 94,
+                "correct": 92,
                 "wrong": 0,
-                "review": 0
+                "review": 2
               },
               "guava": {
                 "images": 78,
-                "correct": 77,
+                "correct": 76,
                 "wrong": 0,
-                "review": 1
+                "review": 2
               },
               "jujube": {
                 "images": 79,
@@ -3383,9 +3383,9 @@
               },
               "lemon": {
                 "images": 228,
-                "correct": 220,
+                "correct": 222,
                 "wrong": 0,
-                "review": 8
+                "review": 6
               },
               "lettuce": {
                 "images": 13,
@@ -3407,9 +3407,9 @@
               },
               "mango": {
                 "images": 174,
-                "correct": 150,
+                "correct": 155,
                 "wrong": 2,
-                "review": 22
+                "review": 17
               },
               "okra": {
                 "images": 68,
@@ -3419,15 +3419,15 @@
               },
               "onion": {
                 "images": 15,
-                "correct": 9,
+                "correct": 8,
                 "wrong": 2,
-                "review": 4
+                "review": 5
               },
               "orange": {
                 "images": 250,
                 "correct": 226,
-                "wrong": 4,
-                "review": 20
+                "wrong": 3,
+                "review": 21
               },
               "papaya": {
                 "images": 91,
@@ -3462,8 +3462,8 @@
               "pineapple": {
                 "images": 13,
                 "correct": 9,
-                "wrong": 2,
-                "review": 2
+                "wrong": 1,
+                "review": 3
               },
               "plum": {
                 "images": 26,
@@ -3473,27 +3473,27 @@
               },
               "pomegranate": {
                 "images": 84,
-                "correct": 75,
+                "correct": 74,
                 "wrong": 2,
-                "review": 7
+                "review": 8
               },
               "potato": {
                 "images": 122,
-                "correct": 100,
-                "wrong": 4,
-                "review": 18
+                "correct": 101,
+                "wrong": 5,
+                "review": 16
               },
               "pumpkin": {
                 "images": 95,
-                "correct": 93,
+                "correct": 94,
                 "wrong": 1,
-                "review": 1
+                "review": 0
               },
               "radish": {
                 "images": 108,
-                "correct": 98,
+                "correct": 99,
                 "wrong": 2,
-                "review": 8
+                "review": 7
               },
               "soybean": {
                 "images": 16,
@@ -3516,8 +3516,8 @@
               "sweet potato": {
                 "images": 10,
                 "correct": 7,
-                "wrong": 1,
-                "review": 2
+                "wrong": 0,
+                "review": 3
               },
               "tamarillo": {
                 "images": 248,
@@ -3527,9 +3527,9 @@
               },
               "tomato": {
                 "images": 102,
-                "correct": 86,
-                "wrong": 1,
-                "review": 15
+                "correct": 89,
+                "wrong": 3,
+                "review": 10
               },
               "turnip": {
                 "images": 13,
@@ -3543,64 +3543,41 @@
                 "wrong": 0,
                 "review": 2
               }
-            },
-            "ensemble_only": {
-              "correct": 3942,
-              "wrong": 48,
-              "unknown_accepted": 1
-            },
-            "detector_rescues": {
-              "apple": {
-                "count": 0,
-                "correct": 0
-              },
-              "banana": {
-                "count": 0,
-                "correct": 0
-              },
-              "orange": {
-                "count": 0,
-                "correct": 0
-              },
-              "carrot": {
-                "count": 0,
-                "correct": 0
-              }
             }
           },
           "test": {
             "images": 4981,
             "known": 4581,
-            "correct": 4230,
-            "wrong": 61,
-            "manual_reviews": 290,
+            "correct": 4253,
+            "wrong": 48,
+            "manual_reviews": 280,
             "unknown": 400,
-            "unknown_rejected": 385,
-            "unknown_accepted": 15,
+            "unknown_rejected": 391,
+            "unknown_accepted": 9,
             "by_type": {
               "apple": {
                 "images": 251,
-                "correct": 226,
-                "wrong": 8,
-                "review": 17
+                "correct": 227,
+                "wrong": 6,
+                "review": 18
               },
               "banana": {
                 "images": 269,
-                "correct": 260,
+                "correct": 263,
                 "wrong": 0,
-                "review": 9
+                "review": 6
               },
               "beetroot": {
                 "images": 15,
-                "correct": 12,
+                "correct": 11,
                 "wrong": 0,
-                "review": 3
+                "review": 4
               },
               "bell pepper": {
                 "images": 148,
-                "correct": 127,
+                "correct": 128,
                 "wrong": 3,
-                "review": 18
+                "review": 17
               },
               "bitter gourd": {
                 "images": 99,
@@ -3610,14 +3587,14 @@
               },
               "bottle gourd": {
                 "images": 98,
-                "correct": 96,
+                "correct": 97,
                 "wrong": 0,
-                "review": 2
+                "review": 1
               },
               "brinjal": {
                 "images": 112,
-                "correct": 104,
-                "wrong": 1,
+                "correct": 105,
+                "wrong": 0,
                 "review": 7
               },
               "broccoli": {
@@ -3640,9 +3617,9 @@
               },
               "cauliflower": {
                 "images": 113,
-                "correct": 111,
+                "correct": 110,
                 "wrong": 0,
-                "review": 2
+                "review": 3
               },
               "cherry": {
                 "images": 53,
@@ -3652,9 +3629,9 @@
               },
               "chilli pepper": {
                 "images": 34,
-                "correct": 23,
-                "wrong": 3,
-                "review": 8
+                "correct": 25,
+                "wrong": 2,
+                "review": 7
               },
               "corn": {
                 "images": 31,
@@ -3664,9 +3641,9 @@
               },
               "cucumber": {
                 "images": 96,
-                "correct": 82,
-                "wrong": 2,
-                "review": 12
+                "correct": 86,
+                "wrong": 1,
+                "review": 9
               },
               "dragon fruit": {
                 "images": 106,
@@ -3682,15 +3659,15 @@
               },
               "ginger": {
                 "images": 15,
-                "correct": 11,
+                "correct": 10,
                 "wrong": 2,
-                "review": 2
+                "review": 3
               },
               "grape": {
                 "images": 102,
-                "correct": 100,
+                "correct": 101,
                 "wrong": 0,
-                "review": 2
+                "review": 1
               },
               "green bean": {
                 "images": 99,
@@ -3706,9 +3683,9 @@
               },
               "jujube": {
                 "images": 79,
-                "correct": 62,
-                "wrong": 0,
-                "review": 17
+                "correct": 63,
+                "wrong": 1,
+                "review": 15
               },
               "kiwi": {
                 "images": 15,
@@ -3718,15 +3695,15 @@
               },
               "lemon": {
                 "images": 241,
-                "correct": 230,
-                "wrong": 3,
-                "review": 8
+                "correct": 233,
+                "wrong": 2,
+                "review": 6
               },
               "lettuce": {
                 "images": 19,
-                "correct": 17,
+                "correct": 16,
                 "wrong": 0,
-                "review": 2
+                "review": 3
               },
               "lime": {
                 "images": 109,
@@ -3743,26 +3720,26 @@
               "mango": {
                 "images": 176,
                 "correct": 150,
-                "wrong": 8,
-                "review": 18
+                "wrong": 5,
+                "review": 21
               },
               "okra": {
                 "images": 98,
-                "correct": 86,
+                "correct": 88,
                 "wrong": 0,
-                "review": 12
+                "review": 10
               },
               "onion": {
                 "images": 19,
-                "correct": 12,
-                "wrong": 3,
-                "review": 4
+                "correct": 14,
+                "wrong": 2,
+                "review": 3
               },
               "orange": {
                 "images": 256,
                 "correct": 230,
-                "wrong": 7,
-                "review": 19
+                "wrong": 6,
+                "review": 20
               },
               "papaya": {
                 "images": 100,
@@ -3814,20 +3791,20 @@
               },
               "potato": {
                 "images": 121,
-                "correct": 97,
-                "wrong": 4,
-                "review": 20
+                "correct": 100,
+                "wrong": 3,
+                "review": 18
               },
               "pumpkin": {
                 "images": 98,
-                "correct": 95,
+                "correct": 94,
                 "wrong": 0,
-                "review": 3
+                "review": 4
               },
               "radish": {
                 "images": 116,
-                "correct": 107,
-                "wrong": 1,
+                "correct": 108,
+                "wrong": 0,
                 "review": 8
               },
               "soybean": {
@@ -3838,32 +3815,32 @@
               },
               "spinach": {
                 "images": 26,
-                "correct": 18,
-                "wrong": 0,
-                "review": 8
-              },
-              "strawberry": {
-                "images": 154,
-                "correct": 152,
-                "wrong": 0,
-                "review": 2
-              },
-              "sweet potato": {
-                "images": 13,
-                "correct": 9,
-                "wrong": 1,
-                "review": 3
-              },
-              "tamarillo": {
-                "images": 254,
-                "correct": 245,
+                "correct": 17,
                 "wrong": 0,
                 "review": 9
               },
+              "strawberry": {
+                "images": 154,
+                "correct": 153,
+                "wrong": 0,
+                "review": 1
+              },
+              "sweet potato": {
+                "images": 13,
+                "correct": 6,
+                "wrong": 1,
+                "review": 6
+              },
+              "tamarillo": {
+                "images": 254,
+                "correct": 249,
+                "wrong": 0,
+                "review": 5
+              },
               "tomato": {
                 "images": 104,
-                "correct": 82,
-                "wrong": 8,
+                "correct": 83,
+                "wrong": 7,
                 "review": 14
               },
               "turnip": {
@@ -3878,37 +3855,14 @@
                 "wrong": 1,
                 "review": 2
               }
-            },
-            "ensemble_only": {
-              "correct": 4236,
-              "wrong": 62,
-              "unknown_accepted": 15
-            },
-            "detector_rescues": {
-              "apple": {
-                "count": 0,
-                "correct": 0
-              },
-              "banana": {
-                "count": 0,
-                "correct": 0
-              },
-              "orange": {
-                "count": 0,
-                "correct": 0
-              },
-              "carrot": {
-                "count": 0,
-                "correct": 0
-              }
             }
           },
           "external": {
             "images": 677,
             "known": 677,
-            "correct": 649,
-            "wrong": 5,
-            "manual_reviews": 23,
+            "correct": 653,
+            "wrong": 4,
+            "manual_reviews": 20,
             "unknown": 0,
             "unknown_rejected": 0,
             "unknown_accepted": 0,
@@ -3927,32 +3881,9 @@
               },
               "orange": {
                 "images": 210,
-                "correct": 196,
-                "wrong": 2,
-                "review": 12
-              }
-            },
-            "ensemble_only": {
-              "correct": 649,
-              "wrong": 5,
-              "unknown_accepted": 0
-            },
-            "detector_rescues": {
-              "apple": {
-                "count": 0,
-                "correct": 0
-              },
-              "banana": {
-                "count": 0,
-                "correct": 0
-              },
-              "orange": {
-                "count": 0,
-                "correct": 0
-              },
-              "carrot": {
-                "count": 0,
-                "correct": 0
+                "correct": 200,
+                "wrong": 1,
+                "review": 9
               }
             }
           }
@@ -3962,14 +3893,14 @@
           "method": "deterministic stratified sample of actual held-out photos, five per identity plus five per condition label where available, 30 unknown objects",
           "totals": {
             "images": 450,
-            "identity_correct": 393,
+            "identity_correct": 400,
             "condition_labelled": 257,
-            "condition_correct": 167,
-            "condition_review": 81,
-            "condition_wrong": 9,
-            "identity_review": 41,
-            "provisional": 13,
-            "identity_wrong": 16,
+            "condition_correct": 180,
+            "condition_review": 72,
+            "identity_review": 39,
+            "provisional": 11,
+            "identity_wrong": 11,
+            "condition_wrong": 5,
             "unknown_accepted": 1
           },
           "by_type": {
@@ -3978,17 +3909,15 @@
               "identity_correct": 14,
               "condition_labelled": 14,
               "condition_correct": 11,
-              "condition_review": 2,
-              "condition_wrong": 1,
+              "condition_review": 3,
               "identity_review": 1
             },
             "banana": {
               "images": 15,
-              "identity_correct": 14,
+              "identity_correct": 15,
               "condition_labelled": 14,
-              "condition_correct": 11,
-              "identity_review": 1,
-              "condition_review": 3
+              "condition_correct": 13,
+              "condition_review": 1
             },
             "beetroot": {
               "images": 5,
@@ -3998,11 +3927,11 @@
             },
             "bell pepper": {
               "images": 15,
-              "identity_wrong": 1,
+              "identity_review": 1,
               "condition_labelled": 15,
-              "condition_wrong": 1,
+              "condition_review": 2,
               "identity_correct": 14,
-              "condition_correct": 14
+              "condition_correct": 13
             },
             "bitter gourd": {
               "images": 5,
@@ -4010,8 +3939,7 @@
             },
             "bottle gourd": {
               "images": 5,
-              "identity_review": 1,
-              "identity_correct": 4
+              "identity_correct": 5
             },
             "brinjal": {
               "images": 5,
@@ -4029,10 +3957,10 @@
               "images": 15,
               "identity_correct": 13,
               "condition_labelled": 15,
-              "condition_review": 8,
-              "condition_correct": 6,
+              "condition_correct": 10,
               "identity_wrong": 1,
-              "condition_wrong": 1,
+              "condition_wrong": 2,
+              "condition_review": 3,
               "identity_review": 1
             },
             "cauliflower": {
@@ -4045,8 +3973,7 @@
             },
             "chilli pepper": {
               "images": 5,
-              "identity_correct": 2,
-              "identity_wrong": 1,
+              "identity_correct": 3,
               "identity_review": 2
             },
             "corn": {
@@ -4058,8 +3985,9 @@
               "identity_correct": 14,
               "condition_labelled": 15,
               "condition_correct": 14,
-              "identity_wrong": 1,
-              "condition_wrong": 1
+              "identity_review": 1,
+              "provisional": 1,
+              "condition_review": 1
             },
             "dragon fruit": {
               "images": 5,
@@ -4079,8 +4007,7 @@
               "identity_review": 1,
               "identity_correct": 14,
               "condition_labelled": 13,
-              "condition_correct": 12,
-              "condition_review": 1
+              "condition_correct": 13
             },
             "green bean": {
               "images": 5,
@@ -4096,10 +4023,10 @@
               "images": 15,
               "identity_correct": 10,
               "condition_labelled": 15,
-              "condition_correct": 9,
+              "condition_correct": 10,
               "identity_review": 5,
               "provisional": 3,
-              "condition_review": 6
+              "condition_review": 5
             },
             "kiwi": {
               "images": 5,
@@ -4110,13 +4037,14 @@
               "images": 15,
               "identity_correct": 15,
               "condition_labelled": 14,
-              "condition_correct": 8,
-              "condition_review": 5,
+              "condition_correct": 9,
+              "condition_review": 4,
               "condition_wrong": 1
             },
             "lettuce": {
               "images": 5,
-              "identity_correct": 5
+              "identity_correct": 4,
+              "identity_review": 1
             },
             "lime": {
               "images": 5,
@@ -4134,12 +4062,10 @@
             },
             "mango": {
               "images": 15,
-              "identity_correct": 13,
+              "identity_correct": 15,
               "condition_labelled": 15,
-              "condition_correct": 12,
-              "identity_review": 2,
-              "provisional": 1,
-              "condition_review": 3
+              "condition_correct": 13,
+              "condition_review": 2
             },
             "okra": {
               "images": 5,
@@ -4149,19 +4075,17 @@
             },
             "onion": {
               "images": 5,
-              "identity_correct": 2,
-              "identity_wrong": 1,
-              "identity_review": 2,
-              "provisional": 1
+              "identity_correct": 4,
+              "identity_wrong": 1
             },
             "orange": {
               "images": 15,
               "identity_correct": 10,
               "condition_labelled": 14,
               "condition_correct": 8,
-              "identity_wrong": 3,
+              "identity_wrong": 2,
               "condition_review": 6,
-              "identity_review": 2,
+              "identity_review": 3,
               "provisional": 1
             },
             "papaya": {
@@ -4174,8 +4098,8 @@
             },
             "pear": {
               "images": 5,
-              "identity_correct": 3,
-              "identity_review": 2,
+              "identity_correct": 4,
+              "identity_review": 1,
               "provisional": 1
             },
             "peas": {
@@ -4198,21 +4122,20 @@
             },
             "pomegranate": {
               "images": 15,
-              "identity_correct": 11,
+              "identity_correct": 12,
               "condition_labelled": 14,
-              "condition_correct": 10,
-              "identity_review": 4,
-              "provisional": 3,
-              "condition_review": 4
+              "condition_correct": 11,
+              "identity_review": 3,
+              "provisional": 2,
+              "condition_review": 3
             },
             "potato": {
               "images": 15,
-              "identity_wrong": 1,
+              "identity_review": 3,
               "condition_labelled": 15,
-              "condition_wrong": 1,
+              "condition_review": 13,
               "identity_correct": 12,
-              "condition_review": 14,
-              "identity_review": 2
+              "condition_correct": 2
             },
             "pumpkin": {
               "images": 5,
@@ -4230,8 +4153,8 @@
             },
             "spinach": {
               "images": 5,
-              "identity_correct": 3,
-              "identity_review": 2
+              "identity_review": 3,
+              "identity_correct": 2
             },
             "strawberry": {
               "images": 15,
@@ -4255,19 +4178,20 @@
             },
             "tomato": {
               "images": 15,
-              "identity_correct": 9,
+              "identity_correct": 10,
               "condition_labelled": 14,
-              "condition_correct": 8,
-              "identity_review": 3,
-              "condition_review": 3,
+              "condition_correct": 9,
               "identity_wrong": 3,
-              "condition_wrong": 3,
+              "condition_review": 3,
+              "condition_wrong": 2,
+              "identity_review": 2,
               "provisional": 1
             },
             "turnip": {
               "images": 5,
-              "identity_correct": 4,
-              "identity_wrong": 1
+              "identity_correct": 3,
+              "identity_wrong": 1,
+              "identity_review": 1
             },
             "unknown": {
               "images": 30,
@@ -5867,6 +5791,2900 @@
               "identity_correct": 5
             }
           }
+        },
+        "prior_v5_1_identity_evaluation": {
+          "validation": {
+            "images": 4538,
+            "known": 4243,
+            "correct": 3931,
+            "wrong": 46,
+            "manual_reviews": 266,
+            "unknown": 295,
+            "unknown_rejected": 294,
+            "unknown_accepted": 1,
+            "by_type": {
+              "apple": {
+                "images": 252,
+                "correct": 221,
+                "wrong": 5,
+                "review": 26
+              },
+              "banana": {
+                "images": 266,
+                "correct": 261,
+                "wrong": 0,
+                "review": 5
+              },
+              "beetroot": {
+                "images": 12,
+                "correct": 9,
+                "wrong": 0,
+                "review": 3
+              },
+              "bell pepper": {
+                "images": 143,
+                "correct": 115,
+                "wrong": 3,
+                "review": 25
+              },
+              "bitter gourd": {
+                "images": 90,
+                "correct": 90,
+                "wrong": 0,
+                "review": 0
+              },
+              "bottle gourd": {
+                "images": 95,
+                "correct": 92,
+                "wrong": 1,
+                "review": 2
+              },
+              "brinjal": {
+                "images": 102,
+                "correct": 96,
+                "wrong": 0,
+                "review": 6
+              },
+              "broccoli": {
+                "images": 97,
+                "correct": 97,
+                "wrong": 0,
+                "review": 0
+              },
+              "cabbage": {
+                "images": 112,
+                "correct": 111,
+                "wrong": 0,
+                "review": 1
+              },
+              "carrot": {
+                "images": 111,
+                "correct": 100,
+                "wrong": 1,
+                "review": 10
+              },
+              "cauliflower": {
+                "images": 111,
+                "correct": 108,
+                "wrong": 1,
+                "review": 2
+              },
+              "cherry": {
+                "images": 13,
+                "correct": 13,
+                "wrong": 0,
+                "review": 0
+              },
+              "chilli pepper": {
+                "images": 26,
+                "correct": 15,
+                "wrong": 3,
+                "review": 8
+              },
+              "corn": {
+                "images": 24,
+                "correct": 22,
+                "wrong": 0,
+                "review": 2
+              },
+              "cucumber": {
+                "images": 98,
+                "correct": 85,
+                "wrong": 2,
+                "review": 11
+              },
+              "dragon fruit": {
+                "images": 23,
+                "correct": 23,
+                "wrong": 0,
+                "review": 0
+              },
+              "garlic": {
+                "images": 15,
+                "correct": 13,
+                "wrong": 1,
+                "review": 1
+              },
+              "ginger": {
+                "images": 8,
+                "correct": 7,
+                "wrong": 0,
+                "review": 1
+              },
+              "grape": {
+                "images": 94,
+                "correct": 90,
+                "wrong": 0,
+                "review": 4
+              },
+              "green bean": {
+                "images": 94,
+                "correct": 94,
+                "wrong": 0,
+                "review": 0
+              },
+              "guava": {
+                "images": 78,
+                "correct": 77,
+                "wrong": 0,
+                "review": 1
+              },
+              "jujube": {
+                "images": 79,
+                "correct": 74,
+                "wrong": 1,
+                "review": 4
+              },
+              "kiwi": {
+                "images": 20,
+                "correct": 17,
+                "wrong": 0,
+                "review": 3
+              },
+              "lemon": {
+                "images": 228,
+                "correct": 220,
+                "wrong": 0,
+                "review": 8
+              },
+              "lettuce": {
+                "images": 13,
+                "correct": 9,
+                "wrong": 1,
+                "review": 3
+              },
+              "lime": {
+                "images": 118,
+                "correct": 118,
+                "wrong": 0,
+                "review": 0
+              },
+              "lulo": {
+                "images": 250,
+                "correct": 247,
+                "wrong": 0,
+                "review": 3
+              },
+              "mango": {
+                "images": 174,
+                "correct": 150,
+                "wrong": 2,
+                "review": 22
+              },
+              "okra": {
+                "images": 68,
+                "correct": 58,
+                "wrong": 1,
+                "review": 9
+              },
+              "onion": {
+                "images": 15,
+                "correct": 9,
+                "wrong": 2,
+                "review": 4
+              },
+              "orange": {
+                "images": 250,
+                "correct": 226,
+                "wrong": 4,
+                "review": 20
+              },
+              "papaya": {
+                "images": 91,
+                "correct": 89,
+                "wrong": 0,
+                "review": 2
+              },
+              "peach": {
+                "images": 15,
+                "correct": 15,
+                "wrong": 0,
+                "review": 0
+              },
+              "pear": {
+                "images": 14,
+                "correct": 11,
+                "wrong": 0,
+                "review": 3
+              },
+              "peas": {
+                "images": 19,
+                "correct": 13,
+                "wrong": 0,
+                "review": 6
+              },
+              "persimmon": {
+                "images": 10,
+                "correct": 10,
+                "wrong": 0,
+                "review": 0
+              },
+              "pineapple": {
+                "images": 13,
+                "correct": 9,
+                "wrong": 2,
+                "review": 2
+              },
+              "plum": {
+                "images": 26,
+                "correct": 26,
+                "wrong": 0,
+                "review": 0
+              },
+              "pomegranate": {
+                "images": 84,
+                "correct": 75,
+                "wrong": 2,
+                "review": 7
+              },
+              "potato": {
+                "images": 122,
+                "correct": 100,
+                "wrong": 4,
+                "review": 18
+              },
+              "pumpkin": {
+                "images": 95,
+                "correct": 93,
+                "wrong": 1,
+                "review": 1
+              },
+              "radish": {
+                "images": 108,
+                "correct": 98,
+                "wrong": 2,
+                "review": 8
+              },
+              "soybean": {
+                "images": 16,
+                "correct": 12,
+                "wrong": 2,
+                "review": 2
+              },
+              "spinach": {
+                "images": 14,
+                "correct": 9,
+                "wrong": 0,
+                "review": 5
+              },
+              "strawberry": {
+                "images": 153,
+                "correct": 152,
+                "wrong": 0,
+                "review": 1
+              },
+              "sweet potato": {
+                "images": 10,
+                "correct": 7,
+                "wrong": 1,
+                "review": 2
+              },
+              "tamarillo": {
+                "images": 248,
+                "correct": 243,
+                "wrong": 2,
+                "review": 3
+              },
+              "tomato": {
+                "images": 102,
+                "correct": 86,
+                "wrong": 1,
+                "review": 15
+              },
+              "turnip": {
+                "images": 13,
+                "correct": 7,
+                "wrong": 1,
+                "review": 5
+              },
+              "watermelon": {
+                "images": 11,
+                "correct": 9,
+                "wrong": 0,
+                "review": 2
+              }
+            },
+            "ensemble_only": {
+              "correct": 3942,
+              "wrong": 48,
+              "unknown_accepted": 1
+            },
+            "detector_rescues": {
+              "apple": {
+                "count": 0,
+                "correct": 0
+              },
+              "banana": {
+                "count": 0,
+                "correct": 0
+              },
+              "orange": {
+                "count": 0,
+                "correct": 0
+              },
+              "carrot": {
+                "count": 0,
+                "correct": 0
+              }
+            }
+          },
+          "test": {
+            "images": 4981,
+            "known": 4581,
+            "correct": 4230,
+            "wrong": 61,
+            "manual_reviews": 290,
+            "unknown": 400,
+            "unknown_rejected": 385,
+            "unknown_accepted": 15,
+            "by_type": {
+              "apple": {
+                "images": 251,
+                "correct": 226,
+                "wrong": 8,
+                "review": 17
+              },
+              "banana": {
+                "images": 269,
+                "correct": 260,
+                "wrong": 0,
+                "review": 9
+              },
+              "beetroot": {
+                "images": 15,
+                "correct": 12,
+                "wrong": 0,
+                "review": 3
+              },
+              "bell pepper": {
+                "images": 148,
+                "correct": 127,
+                "wrong": 3,
+                "review": 18
+              },
+              "bitter gourd": {
+                "images": 99,
+                "correct": 96,
+                "wrong": 0,
+                "review": 3
+              },
+              "bottle gourd": {
+                "images": 98,
+                "correct": 96,
+                "wrong": 0,
+                "review": 2
+              },
+              "brinjal": {
+                "images": 112,
+                "correct": 104,
+                "wrong": 1,
+                "review": 7
+              },
+              "broccoli": {
+                "images": 100,
+                "correct": 99,
+                "wrong": 0,
+                "review": 1
+              },
+              "cabbage": {
+                "images": 114,
+                "correct": 112,
+                "wrong": 2,
+                "review": 0
+              },
+              "carrot": {
+                "images": 114,
+                "correct": 103,
+                "wrong": 1,
+                "review": 10
+              },
+              "cauliflower": {
+                "images": 113,
+                "correct": 111,
+                "wrong": 0,
+                "review": 2
+              },
+              "cherry": {
+                "images": 53,
+                "correct": 53,
+                "wrong": 0,
+                "review": 0
+              },
+              "chilli pepper": {
+                "images": 34,
+                "correct": 23,
+                "wrong": 3,
+                "review": 8
+              },
+              "corn": {
+                "images": 31,
+                "correct": 30,
+                "wrong": 0,
+                "review": 1
+              },
+              "cucumber": {
+                "images": 96,
+                "correct": 82,
+                "wrong": 2,
+                "review": 12
+              },
+              "dragon fruit": {
+                "images": 106,
+                "correct": 106,
+                "wrong": 0,
+                "review": 0
+              },
+              "garlic": {
+                "images": 16,
+                "correct": 14,
+                "wrong": 1,
+                "review": 1
+              },
+              "ginger": {
+                "images": 15,
+                "correct": 11,
+                "wrong": 2,
+                "review": 2
+              },
+              "grape": {
+                "images": 102,
+                "correct": 100,
+                "wrong": 0,
+                "review": 2
+              },
+              "green bean": {
+                "images": 99,
+                "correct": 98,
+                "wrong": 0,
+                "review": 1
+              },
+              "guava": {
+                "images": 78,
+                "correct": 76,
+                "wrong": 0,
+                "review": 2
+              },
+              "jujube": {
+                "images": 79,
+                "correct": 62,
+                "wrong": 0,
+                "review": 17
+              },
+              "kiwi": {
+                "images": 15,
+                "correct": 13,
+                "wrong": 0,
+                "review": 2
+              },
+              "lemon": {
+                "images": 241,
+                "correct": 230,
+                "wrong": 3,
+                "review": 8
+              },
+              "lettuce": {
+                "images": 19,
+                "correct": 17,
+                "wrong": 0,
+                "review": 2
+              },
+              "lime": {
+                "images": 109,
+                "correct": 109,
+                "wrong": 0,
+                "review": 0
+              },
+              "lulo": {
+                "images": 223,
+                "correct": 218,
+                "wrong": 0,
+                "review": 5
+              },
+              "mango": {
+                "images": 176,
+                "correct": 150,
+                "wrong": 8,
+                "review": 18
+              },
+              "okra": {
+                "images": 98,
+                "correct": 86,
+                "wrong": 0,
+                "review": 12
+              },
+              "onion": {
+                "images": 19,
+                "correct": 12,
+                "wrong": 3,
+                "review": 4
+              },
+              "orange": {
+                "images": 256,
+                "correct": 230,
+                "wrong": 7,
+                "review": 19
+              },
+              "papaya": {
+                "images": 100,
+                "correct": 99,
+                "wrong": 0,
+                "review": 1
+              },
+              "peach": {
+                "images": 44,
+                "correct": 44,
+                "wrong": 0,
+                "review": 0
+              },
+              "pear": {
+                "images": 16,
+                "correct": 12,
+                "wrong": 0,
+                "review": 4
+              },
+              "peas": {
+                "images": 18,
+                "correct": 13,
+                "wrong": 1,
+                "review": 4
+              },
+              "persimmon": {
+                "images": 15,
+                "correct": 15,
+                "wrong": 0,
+                "review": 0
+              },
+              "pineapple": {
+                "images": 18,
+                "correct": 16,
+                "wrong": 0,
+                "review": 2
+              },
+              "plum": {
+                "images": 39,
+                "correct": 39,
+                "wrong": 0,
+                "review": 0
+              },
+              "pomegranate": {
+                "images": 89,
+                "correct": 77,
+                "wrong": 0,
+                "review": 12
+              },
+              "potato": {
+                "images": 121,
+                "correct": 97,
+                "wrong": 4,
+                "review": 20
+              },
+              "pumpkin": {
+                "images": 98,
+                "correct": 95,
+                "wrong": 0,
+                "review": 3
+              },
+              "radish": {
+                "images": 116,
+                "correct": 107,
+                "wrong": 1,
+                "review": 8
+              },
+              "soybean": {
+                "images": 19,
+                "correct": 12,
+                "wrong": 0,
+                "review": 7
+              },
+              "spinach": {
+                "images": 26,
+                "correct": 18,
+                "wrong": 0,
+                "review": 8
+              },
+              "strawberry": {
+                "images": 154,
+                "correct": 152,
+                "wrong": 0,
+                "review": 2
+              },
+              "sweet potato": {
+                "images": 13,
+                "correct": 9,
+                "wrong": 1,
+                "review": 3
+              },
+              "tamarillo": {
+                "images": 254,
+                "correct": 245,
+                "wrong": 0,
+                "review": 9
+              },
+              "tomato": {
+                "images": 104,
+                "correct": 82,
+                "wrong": 8,
+                "review": 14
+              },
+              "turnip": {
+                "images": 16,
+                "correct": 12,
+                "wrong": 1,
+                "review": 3
+              },
+              "watermelon": {
+                "images": 23,
+                "correct": 20,
+                "wrong": 1,
+                "review": 2
+              }
+            },
+            "ensemble_only": {
+              "correct": 4236,
+              "wrong": 62,
+              "unknown_accepted": 15
+            },
+            "detector_rescues": {
+              "apple": {
+                "count": 0,
+                "correct": 0
+              },
+              "banana": {
+                "count": 0,
+                "correct": 0
+              },
+              "orange": {
+                "count": 0,
+                "correct": 0
+              },
+              "carrot": {
+                "count": 0,
+                "correct": 0
+              }
+            }
+          },
+          "external": {
+            "images": 677,
+            "known": 677,
+            "correct": 649,
+            "wrong": 5,
+            "manual_reviews": 23,
+            "unknown": 0,
+            "unknown_rejected": 0,
+            "unknown_accepted": 0,
+            "by_type": {
+              "apple": {
+                "images": 300,
+                "correct": 287,
+                "wrong": 3,
+                "review": 10
+              },
+              "banana": {
+                "images": 167,
+                "correct": 166,
+                "wrong": 0,
+                "review": 1
+              },
+              "orange": {
+                "images": 210,
+                "correct": 196,
+                "wrong": 2,
+                "review": 12
+              }
+            },
+            "ensemble_only": {
+              "correct": 649,
+              "wrong": 5,
+              "unknown_accepted": 0
+            },
+            "detector_rescues": {
+              "apple": {
+                "count": 0,
+                "correct": 0
+              },
+              "banana": {
+                "count": 0,
+                "correct": 0
+              },
+              "orange": {
+                "count": 0,
+                "correct": 0
+              },
+              "carrot": {
+                "count": 0,
+                "correct": 0
+              }
+            }
+          }
+        },
+        "prior_v5_1_runtime_evaluation": {
+          "method": "deterministic stratified sample of actual held-out photos, five per identity plus five per condition label where available, 30 unknown objects",
+          "totals": {
+            "images": 450,
+            "identity_correct": 393,
+            "condition_labelled": 257,
+            "condition_correct": 167,
+            "condition_review": 81,
+            "condition_wrong": 9,
+            "identity_review": 41,
+            "provisional": 13,
+            "identity_wrong": 16,
+            "unknown_accepted": 1
+          },
+          "by_type": {
+            "apple": {
+              "images": 15,
+              "identity_correct": 14,
+              "condition_labelled": 14,
+              "condition_correct": 11,
+              "condition_review": 2,
+              "condition_wrong": 1,
+              "identity_review": 1
+            },
+            "banana": {
+              "images": 15,
+              "identity_correct": 14,
+              "condition_labelled": 14,
+              "condition_correct": 11,
+              "identity_review": 1,
+              "condition_review": 3
+            },
+            "beetroot": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_review": 1,
+              "provisional": 1
+            },
+            "bell pepper": {
+              "images": 15,
+              "identity_wrong": 1,
+              "condition_labelled": 15,
+              "condition_wrong": 1,
+              "identity_correct": 14,
+              "condition_correct": 14
+            },
+            "bitter gourd": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "bottle gourd": {
+              "images": 5,
+              "identity_review": 1,
+              "identity_correct": 4
+            },
+            "brinjal": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "broccoli": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "cabbage": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "carrot": {
+              "images": 15,
+              "identity_correct": 13,
+              "condition_labelled": 15,
+              "condition_review": 8,
+              "condition_correct": 6,
+              "identity_wrong": 1,
+              "condition_wrong": 1,
+              "identity_review": 1
+            },
+            "cauliflower": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "cherry": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "chilli pepper": {
+              "images": 5,
+              "identity_correct": 2,
+              "identity_wrong": 1,
+              "identity_review": 2
+            },
+            "corn": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "cucumber": {
+              "images": 15,
+              "identity_correct": 14,
+              "condition_labelled": 15,
+              "condition_correct": 14,
+              "identity_wrong": 1,
+              "condition_wrong": 1
+            },
+            "dragon fruit": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "garlic": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "ginger": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_wrong": 1
+            },
+            "grape": {
+              "images": 15,
+              "identity_review": 1,
+              "identity_correct": 14,
+              "condition_labelled": 13,
+              "condition_correct": 12,
+              "condition_review": 1
+            },
+            "green bean": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "guava": {
+              "images": 15,
+              "identity_correct": 15,
+              "condition_labelled": 15,
+              "condition_correct": 15
+            },
+            "jujube": {
+              "images": 15,
+              "identity_correct": 10,
+              "condition_labelled": 15,
+              "condition_correct": 9,
+              "identity_review": 5,
+              "provisional": 3,
+              "condition_review": 6
+            },
+            "kiwi": {
+              "images": 5,
+              "identity_review": 2,
+              "identity_correct": 3
+            },
+            "lemon": {
+              "images": 15,
+              "identity_correct": 15,
+              "condition_labelled": 14,
+              "condition_correct": 8,
+              "condition_review": 5,
+              "condition_wrong": 1
+            },
+            "lettuce": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "lime": {
+              "images": 5,
+              "identity_correct": 5,
+              "condition_labelled": 5,
+              "condition_review": 5
+            },
+            "lulo": {
+              "images": 15,
+              "identity_correct": 14,
+              "condition_labelled": 15,
+              "condition_review": 10,
+              "condition_correct": 5,
+              "identity_review": 1
+            },
+            "mango": {
+              "images": 15,
+              "identity_correct": 13,
+              "condition_labelled": 15,
+              "condition_correct": 12,
+              "identity_review": 2,
+              "provisional": 1,
+              "condition_review": 3
+            },
+            "okra": {
+              "images": 5,
+              "identity_correct": 5,
+              "condition_labelled": 5,
+              "condition_review": 5
+            },
+            "onion": {
+              "images": 5,
+              "identity_correct": 2,
+              "identity_wrong": 1,
+              "identity_review": 2,
+              "provisional": 1
+            },
+            "orange": {
+              "images": 15,
+              "identity_correct": 10,
+              "condition_labelled": 14,
+              "condition_correct": 8,
+              "identity_wrong": 3,
+              "condition_review": 6,
+              "identity_review": 2,
+              "provisional": 1
+            },
+            "papaya": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "peach": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "pear": {
+              "images": 5,
+              "identity_correct": 3,
+              "identity_review": 2,
+              "provisional": 1
+            },
+            "peas": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_review": 1
+            },
+            "persimmon": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "pineapple": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_review": 1
+            },
+            "plum": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "pomegranate": {
+              "images": 15,
+              "identity_correct": 11,
+              "condition_labelled": 14,
+              "condition_correct": 10,
+              "identity_review": 4,
+              "provisional": 3,
+              "condition_review": 4
+            },
+            "potato": {
+              "images": 15,
+              "identity_wrong": 1,
+              "condition_labelled": 15,
+              "condition_wrong": 1,
+              "identity_correct": 12,
+              "condition_review": 14,
+              "identity_review": 2
+            },
+            "pumpkin": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_review": 1
+            },
+            "radish": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "soybean": {
+              "images": 5,
+              "identity_correct": 3,
+              "identity_review": 2
+            },
+            "spinach": {
+              "images": 5,
+              "identity_correct": 3,
+              "identity_review": 2
+            },
+            "strawberry": {
+              "images": 15,
+              "identity_correct": 15,
+              "condition_labelled": 15,
+              "condition_correct": 15
+            },
+            "sweet potato": {
+              "images": 5,
+              "identity_review": 1,
+              "provisional": 1,
+              "identity_correct": 3,
+              "identity_wrong": 1
+            },
+            "tamarillo": {
+              "images": 15,
+              "identity_correct": 15,
+              "condition_labelled": 15,
+              "condition_correct": 9,
+              "condition_review": 6
+            },
+            "tomato": {
+              "images": 15,
+              "identity_correct": 9,
+              "condition_labelled": 14,
+              "condition_correct": 8,
+              "identity_review": 3,
+              "condition_review": 3,
+              "identity_wrong": 3,
+              "condition_wrong": 3,
+              "provisional": 1
+            },
+            "turnip": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_wrong": 1
+            },
+            "unknown": {
+              "images": 30,
+              "identity_correct": 29,
+              "identity_wrong": 1,
+              "unknown_accepted": 1
+            },
+            "watermelon": {
+              "images": 5,
+              "identity_correct": 5
+            }
+          }
+        },
+        "spatial_condition": {
+          "totals": {
+            "validation": {
+              "baseline": {
+                "images": 2612,
+                "fresh": 1207,
+                "spoiled": 1405,
+                "correct": 1991,
+                "wrong": 20,
+                "review": 601,
+                "false_fresh": 8,
+                "false_spoiled": 12,
+                "fresh_correct": 743,
+                "spoiled_correct": 1248,
+                "raw_correct": 2548
+              },
+              "enhanced": {
+                "images": 2612,
+                "fresh": 1207,
+                "spoiled": 1405,
+                "correct": 2116,
+                "wrong": 11,
+                "review": 485,
+                "false_fresh": 4,
+                "false_spoiled": 7,
+                "fresh_correct": 745,
+                "spoiled_correct": 1371,
+                "raw_correct": 2558
+              }
+            },
+            "test": {
+              "baseline": {
+                "images": 2596,
+                "fresh": 1231,
+                "spoiled": 1365,
+                "correct": 1925,
+                "wrong": 27,
+                "review": 644,
+                "false_fresh": 7,
+                "false_spoiled": 20,
+                "fresh_correct": 731,
+                "spoiled_correct": 1194,
+                "raw_correct": 2524
+              },
+              "enhanced": {
+                "images": 2596,
+                "fresh": 1231,
+                "spoiled": 1365,
+                "correct": 2038,
+                "wrong": 27,
+                "review": 531,
+                "false_fresh": 5,
+                "false_spoiled": 22,
+                "fresh_correct": 729,
+                "spoiled_correct": 1309,
+                "raw_correct": 2531
+              }
+            },
+            "external": {
+              "baseline": {
+                "images": 677,
+                "fresh": 335,
+                "spoiled": 342,
+                "correct": 622,
+                "wrong": 19,
+                "review": 36,
+                "false_fresh": 1,
+                "false_spoiled": 18,
+                "fresh_correct": 281,
+                "spoiled_correct": 341,
+                "raw_correct": 657
+              },
+              "enhanced": {
+                "images": 677,
+                "fresh": 335,
+                "spoiled": 342,
+                "correct": 618,
+                "wrong": 7,
+                "review": 52,
+                "false_fresh": 1,
+                "false_spoiled": 6,
+                "fresh_correct": 280,
+                "spoiled_correct": 338,
+                "raw_correct": 661
+              }
+            }
+          },
+          "by_type": {
+            "validation": {
+              "apple": {
+                "baseline": {
+                  "images": 235,
+                  "fresh": 110,
+                  "spoiled": 125,
+                  "correct": 202,
+                  "wrong": 2,
+                  "review": 31,
+                  "false_fresh": 0,
+                  "false_spoiled": 2,
+                  "fresh_correct": 83,
+                  "spoiled_correct": 119,
+                  "raw_correct": 227
+                },
+                "enhanced": {
+                  "images": 235,
+                  "fresh": 110,
+                  "spoiled": 125,
+                  "correct": 206,
+                  "wrong": 0,
+                  "review": 29,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 83,
+                  "spoiled_correct": 123,
+                  "raw_correct": 232
+                }
+              },
+              "banana": {
+                "baseline": {
+                  "images": 254,
+                  "fresh": 126,
+                  "spoiled": 128,
+                  "correct": 244,
+                  "wrong": 1,
+                  "review": 9,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 116,
+                  "spoiled_correct": 128,
+                  "raw_correct": 253
+                },
+                "enhanced": {
+                  "images": 254,
+                  "fresh": 126,
+                  "spoiled": 128,
+                  "correct": 245,
+                  "wrong": 0,
+                  "review": 9,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 117,
+                  "spoiled_correct": 128,
+                  "raw_correct": 254
+                }
+              },
+              "bell pepper": {
+                "baseline": {
+                  "images": 131,
+                  "fresh": 63,
+                  "spoiled": 68,
+                  "correct": 110,
+                  "wrong": 4,
+                  "review": 17,
+                  "false_fresh": 3,
+                  "false_spoiled": 1,
+                  "fresh_correct": 55,
+                  "spoiled_correct": 55,
+                  "raw_correct": 122
+                },
+                "enhanced": {
+                  "images": 131,
+                  "fresh": 63,
+                  "spoiled": 68,
+                  "correct": 108,
+                  "wrong": 1,
+                  "review": 22,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 45,
+                  "spoiled_correct": 63,
+                  "raw_correct": 121
+                }
+              },
+              "carrot": {
+                "baseline": {
+                  "images": 106,
+                  "fresh": 49,
+                  "spoiled": 57,
+                  "correct": 36,
+                  "wrong": 1,
+                  "review": 69,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 36,
+                  "spoiled_correct": 0,
+                  "raw_correct": 94
+                },
+                "enhanced": {
+                  "images": 106,
+                  "fresh": 49,
+                  "spoiled": 57,
+                  "correct": 90,
+                  "wrong": 3,
+                  "review": 13,
+                  "false_fresh": 1,
+                  "false_spoiled": 2,
+                  "fresh_correct": 39,
+                  "spoiled_correct": 51,
+                  "raw_correct": 97
+                }
+              },
+              "cucumber": {
+                "baseline": {
+                  "images": 92,
+                  "fresh": 48,
+                  "spoiled": 44,
+                  "correct": 83,
+                  "wrong": 2,
+                  "review": 7,
+                  "false_fresh": 1,
+                  "false_spoiled": 1,
+                  "fresh_correct": 41,
+                  "spoiled_correct": 42,
+                  "raw_correct": 89
+                },
+                "enhanced": {
+                  "images": 92,
+                  "fresh": 48,
+                  "spoiled": 44,
+                  "correct": 83,
+                  "wrong": 1,
+                  "review": 8,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 41,
+                  "spoiled_correct": 42,
+                  "raw_correct": 90
+                }
+              },
+              "grape": {
+                "baseline": {
+                  "images": 79,
+                  "fresh": 39,
+                  "spoiled": 40,
+                  "correct": 77,
+                  "wrong": 1,
+                  "review": 1,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 39,
+                  "spoiled_correct": 38,
+                  "raw_correct": 77
+                },
+                "enhanced": {
+                  "images": 79,
+                  "fresh": 39,
+                  "spoiled": 40,
+                  "correct": 78,
+                  "wrong": 1,
+                  "review": 0,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 39,
+                  "spoiled_correct": 39,
+                  "raw_correct": 77
+                }
+              },
+              "guava": {
+                "baseline": {
+                  "images": 78,
+                  "fresh": 40,
+                  "spoiled": 38,
+                  "correct": 78,
+                  "wrong": 0,
+                  "review": 0,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 40,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                },
+                "enhanced": {
+                  "images": 78,
+                  "fresh": 40,
+                  "spoiled": 38,
+                  "correct": 78,
+                  "wrong": 0,
+                  "review": 0,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 40,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                }
+              },
+              "jujube": {
+                "baseline": {
+                  "images": 79,
+                  "fresh": 40,
+                  "spoiled": 39,
+                  "correct": 75,
+                  "wrong": 0,
+                  "review": 4,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 37,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                },
+                "enhanced": {
+                  "images": 79,
+                  "fresh": 40,
+                  "spoiled": 39,
+                  "correct": 76,
+                  "wrong": 0,
+                  "review": 3,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 38,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                }
+              },
+              "mango": {
+                "baseline": {
+                  "images": 159,
+                  "fresh": 77,
+                  "spoiled": 82,
+                  "correct": 139,
+                  "wrong": 0,
+                  "review": 20,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 58,
+                  "spoiled_correct": 81,
+                  "raw_correct": 158
+                },
+                "enhanced": {
+                  "images": 159,
+                  "fresh": 77,
+                  "spoiled": 82,
+                  "correct": 141,
+                  "wrong": 0,
+                  "review": 18,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 59,
+                  "spoiled_correct": 82,
+                  "raw_correct": 158
+                }
+              },
+              "orange": {
+                "baseline": {
+                  "images": 243,
+                  "fresh": 118,
+                  "spoiled": 125,
+                  "correct": 221,
+                  "wrong": 4,
+                  "review": 18,
+                  "false_fresh": 0,
+                  "false_spoiled": 4,
+                  "fresh_correct": 96,
+                  "spoiled_correct": 125,
+                  "raw_correct": 237
+                },
+                "enhanced": {
+                  "images": 243,
+                  "fresh": 118,
+                  "spoiled": 125,
+                  "correct": 221,
+                  "wrong": 1,
+                  "review": 21,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 98,
+                  "spoiled_correct": 123,
+                  "raw_correct": 237
+                }
+              },
+              "pomegranate": {
+                "baseline": {
+                  "images": 78,
+                  "fresh": 40,
+                  "spoiled": 38,
+                  "correct": 72,
+                  "wrong": 0,
+                  "review": 6,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 34,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                },
+                "enhanced": {
+                  "images": 78,
+                  "fresh": 40,
+                  "spoiled": 38,
+                  "correct": 74,
+                  "wrong": 0,
+                  "review": 4,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 36,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                }
+              },
+              "potato": {
+                "baseline": {
+                  "images": 117,
+                  "fresh": 54,
+                  "spoiled": 63,
+                  "correct": 0,
+                  "wrong": 0,
+                  "review": 117,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 0,
+                  "raw_correct": 109
+                },
+                "enhanced": {
+                  "images": 117,
+                  "fresh": 54,
+                  "spoiled": 63,
+                  "correct": 52,
+                  "wrong": 2,
+                  "review": 63,
+                  "false_fresh": 0,
+                  "false_spoiled": 2,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 52,
+                  "raw_correct": 107
+                }
+              },
+              "strawberry": {
+                "baseline": {
+                  "images": 153,
+                  "fresh": 76,
+                  "spoiled": 77,
+                  "correct": 148,
+                  "wrong": 1,
+                  "review": 4,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 73,
+                  "spoiled_correct": 75,
+                  "raw_correct": 151
+                },
+                "enhanced": {
+                  "images": 153,
+                  "fresh": 76,
+                  "spoiled": 77,
+                  "correct": 150,
+                  "wrong": 1,
+                  "review": 2,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 75,
+                  "spoiled_correct": 75,
+                  "raw_correct": 151
+                }
+              },
+              "tomato": {
+                "baseline": {
+                  "images": 93,
+                  "fresh": 48,
+                  "spoiled": 45,
+                  "correct": 79,
+                  "wrong": 1,
+                  "review": 13,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 35,
+                  "spoiled_correct": 44,
+                  "raw_correct": 92
+                },
+                "enhanced": {
+                  "images": 93,
+                  "fresh": 48,
+                  "spoiled": 45,
+                  "correct": 79,
+                  "wrong": 0,
+                  "review": 14,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 35,
+                  "spoiled_correct": 44,
+                  "raw_correct": 92
+                }
+              },
+              "lemon": {
+                "baseline": {
+                  "images": 217,
+                  "fresh": 77,
+                  "spoiled": 140,
+                  "correct": 134,
+                  "wrong": 3,
+                  "review": 80,
+                  "false_fresh": 0,
+                  "false_spoiled": 3,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 134,
+                  "raw_correct": 210
+                },
+                "enhanced": {
+                  "images": 217,
+                  "fresh": 77,
+                  "spoiled": 140,
+                  "correct": 140,
+                  "wrong": 1,
+                  "review": 76,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 140,
+                  "raw_correct": 213
+                }
+              },
+              "lulo": {
+                "baseline": {
+                  "images": 250,
+                  "fresh": 101,
+                  "spoiled": 149,
+                  "correct": 147,
+                  "wrong": 0,
+                  "review": 103,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 147,
+                  "raw_correct": 248
+                },
+                "enhanced": {
+                  "images": 250,
+                  "fresh": 101,
+                  "spoiled": 149,
+                  "correct": 148,
+                  "wrong": 0,
+                  "review": 102,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 148,
+                  "raw_correct": 248
+                }
+              },
+              "tamarillo": {
+                "baseline": {
+                  "images": 248,
+                  "fresh": 101,
+                  "spoiled": 147,
+                  "correct": 146,
+                  "wrong": 0,
+                  "review": 102,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 146,
+                  "raw_correct": 247
+                },
+                "enhanced": {
+                  "images": 248,
+                  "fresh": 101,
+                  "spoiled": 147,
+                  "correct": 147,
+                  "wrong": 0,
+                  "review": 101,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 147,
+                  "raw_correct": 247
+                }
+              }
+            },
+            "test": {
+              "apple": {
+                "baseline": {
+                  "images": 235,
+                  "fresh": 110,
+                  "spoiled": 125,
+                  "correct": 202,
+                  "wrong": 4,
+                  "review": 29,
+                  "false_fresh": 1,
+                  "false_spoiled": 3,
+                  "fresh_correct": 84,
+                  "spoiled_correct": 118,
+                  "raw_correct": 225
+                },
+                "enhanced": {
+                  "images": 235,
+                  "fresh": 110,
+                  "spoiled": 125,
+                  "correct": 202,
+                  "wrong": 1,
+                  "review": 32,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 83,
+                  "spoiled_correct": 119,
+                  "raw_correct": 229
+                }
+              },
+              "banana": {
+                "baseline": {
+                  "images": 252,
+                  "fresh": 125,
+                  "spoiled": 127,
+                  "correct": 241,
+                  "wrong": 1,
+                  "review": 10,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 115,
+                  "spoiled_correct": 126,
+                  "raw_correct": 251
+                },
+                "enhanced": {
+                  "images": 252,
+                  "fresh": 125,
+                  "spoiled": 127,
+                  "correct": 242,
+                  "wrong": 1,
+                  "review": 9,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 116,
+                  "spoiled_correct": 126,
+                  "raw_correct": 251
+                }
+              },
+              "bell pepper": {
+                "baseline": {
+                  "images": 131,
+                  "fresh": 63,
+                  "spoiled": 68,
+                  "correct": 116,
+                  "wrong": 3,
+                  "review": 12,
+                  "false_fresh": 2,
+                  "false_spoiled": 1,
+                  "fresh_correct": 59,
+                  "spoiled_correct": 57,
+                  "raw_correct": 125
+                },
+                "enhanced": {
+                  "images": 131,
+                  "fresh": 63,
+                  "spoiled": 68,
+                  "correct": 112,
+                  "wrong": 1,
+                  "review": 18,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 51,
+                  "spoiled_correct": 61,
+                  "raw_correct": 124
+                }
+              },
+              "carrot": {
+                "baseline": {
+                  "images": 106,
+                  "fresh": 49,
+                  "spoiled": 57,
+                  "correct": 36,
+                  "wrong": 1,
+                  "review": 69,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 36,
+                  "spoiled_correct": 0,
+                  "raw_correct": 100
+                },
+                "enhanced": {
+                  "images": 106,
+                  "fresh": 49,
+                  "spoiled": 57,
+                  "correct": 91,
+                  "wrong": 4,
+                  "review": 11,
+                  "false_fresh": 1,
+                  "false_spoiled": 3,
+                  "fresh_correct": 38,
+                  "spoiled_correct": 53,
+                  "raw_correct": 99
+                }
+              },
+              "cucumber": {
+                "baseline": {
+                  "images": 92,
+                  "fresh": 48,
+                  "spoiled": 44,
+                  "correct": 76,
+                  "wrong": 0,
+                  "review": 16,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 37,
+                  "spoiled_correct": 39,
+                  "raw_correct": 89
+                },
+                "enhanced": {
+                  "images": 92,
+                  "fresh": 48,
+                  "spoiled": 44,
+                  "correct": 76,
+                  "wrong": 0,
+                  "review": 16,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 36,
+                  "spoiled_correct": 40,
+                  "raw_correct": 89
+                }
+              },
+              "grape": {
+                "baseline": {
+                  "images": 80,
+                  "fresh": 40,
+                  "spoiled": 40,
+                  "correct": 76,
+                  "wrong": 0,
+                  "review": 4,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 38,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                },
+                "enhanced": {
+                  "images": 80,
+                  "fresh": 40,
+                  "spoiled": 40,
+                  "correct": 76,
+                  "wrong": 1,
+                  "review": 3,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 37,
+                  "spoiled_correct": 39,
+                  "raw_correct": 78
+                }
+              },
+              "guava": {
+                "baseline": {
+                  "images": 78,
+                  "fresh": 40,
+                  "spoiled": 38,
+                  "correct": 75,
+                  "wrong": 0,
+                  "review": 3,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 37,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                },
+                "enhanced": {
+                  "images": 78,
+                  "fresh": 40,
+                  "spoiled": 38,
+                  "correct": 75,
+                  "wrong": 0,
+                  "review": 3,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 37,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                }
+              },
+              "jujube": {
+                "baseline": {
+                  "images": 79,
+                  "fresh": 40,
+                  "spoiled": 39,
+                  "correct": 67,
+                  "wrong": 0,
+                  "review": 12,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 29,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                },
+                "enhanced": {
+                  "images": 79,
+                  "fresh": 40,
+                  "spoiled": 39,
+                  "correct": 69,
+                  "wrong": 0,
+                  "review": 10,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 31,
+                  "spoiled_correct": 38,
+                  "raw_correct": 78
+                }
+              },
+              "mango": {
+                "baseline": {
+                  "images": 158,
+                  "fresh": 76,
+                  "spoiled": 82,
+                  "correct": 135,
+                  "wrong": 0,
+                  "review": 23,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 54,
+                  "spoiled_correct": 81,
+                  "raw_correct": 156
+                },
+                "enhanced": {
+                  "images": 158,
+                  "fresh": 76,
+                  "spoiled": 82,
+                  "correct": 138,
+                  "wrong": 1,
+                  "review": 19,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 57,
+                  "spoiled_correct": 81,
+                  "raw_correct": 156
+                }
+              },
+              "orange": {
+                "baseline": {
+                  "images": 243,
+                  "fresh": 118,
+                  "spoiled": 125,
+                  "correct": 221,
+                  "wrong": 2,
+                  "review": 20,
+                  "false_fresh": 1,
+                  "false_spoiled": 1,
+                  "fresh_correct": 99,
+                  "spoiled_correct": 122,
+                  "raw_correct": 239
+                },
+                "enhanced": {
+                  "images": 243,
+                  "fresh": 118,
+                  "spoiled": 125,
+                  "correct": 221,
+                  "wrong": 2,
+                  "review": 20,
+                  "false_fresh": 1,
+                  "false_spoiled": 1,
+                  "fresh_correct": 100,
+                  "spoiled_correct": 121,
+                  "raw_correct": 239
+                }
+              },
+              "pomegranate": {
+                "baseline": {
+                  "images": 78,
+                  "fresh": 40,
+                  "spoiled": 38,
+                  "correct": 66,
+                  "wrong": 1,
+                  "review": 11,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 32,
+                  "spoiled_correct": 34,
+                  "raw_correct": 76
+                },
+                "enhanced": {
+                  "images": 78,
+                  "fresh": 40,
+                  "spoiled": 38,
+                  "correct": 70,
+                  "wrong": 1,
+                  "review": 7,
+                  "false_fresh": 1,
+                  "false_spoiled": 0,
+                  "fresh_correct": 34,
+                  "spoiled_correct": 36,
+                  "raw_correct": 76
+                }
+              },
+              "potato": {
+                "baseline": {
+                  "images": 116,
+                  "fresh": 53,
+                  "spoiled": 63,
+                  "correct": 0,
+                  "wrong": 0,
+                  "review": 116,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 0,
+                  "raw_correct": 109
+                },
+                "enhanced": {
+                  "images": 116,
+                  "fresh": 53,
+                  "spoiled": 63,
+                  "correct": 47,
+                  "wrong": 0,
+                  "review": 69,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 47,
+                  "raw_correct": 107
+                }
+              },
+              "strawberry": {
+                "baseline": {
+                  "images": 154,
+                  "fresh": 76,
+                  "spoiled": 78,
+                  "correct": 143,
+                  "wrong": 3,
+                  "review": 8,
+                  "false_fresh": 1,
+                  "false_spoiled": 2,
+                  "fresh_correct": 68,
+                  "spoiled_correct": 75,
+                  "raw_correct": 148
+                },
+                "enhanced": {
+                  "images": 154,
+                  "fresh": 76,
+                  "spoiled": 78,
+                  "correct": 143,
+                  "wrong": 5,
+                  "review": 6,
+                  "false_fresh": 1,
+                  "false_spoiled": 4,
+                  "fresh_correct": 68,
+                  "spoiled_correct": 75,
+                  "raw_correct": 148
+                }
+              },
+              "tomato": {
+                "baseline": {
+                  "images": 94,
+                  "fresh": 49,
+                  "spoiled": 45,
+                  "correct": 88,
+                  "wrong": 0,
+                  "review": 6,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 43,
+                  "spoiled_correct": 45,
+                  "raw_correct": 94
+                },
+                "enhanced": {
+                  "images": 94,
+                  "fresh": 49,
+                  "spoiled": 45,
+                  "correct": 86,
+                  "wrong": 1,
+                  "review": 7,
+                  "false_fresh": 0,
+                  "false_spoiled": 1,
+                  "fresh_correct": 41,
+                  "spoiled_correct": 45,
+                  "raw_correct": 94
+                }
+              },
+              "lemon": {
+                "baseline": {
+                  "images": 223,
+                  "fresh": 92,
+                  "spoiled": 131,
+                  "correct": 123,
+                  "wrong": 12,
+                  "review": 88,
+                  "false_fresh": 0,
+                  "false_spoiled": 12,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 123,
+                  "raw_correct": 206
+                },
+                "enhanced": {
+                  "images": 223,
+                  "fresh": 92,
+                  "spoiled": 131,
+                  "correct": 127,
+                  "wrong": 6,
+                  "review": 90,
+                  "false_fresh": 0,
+                  "false_spoiled": 6,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 127,
+                  "raw_correct": 213
+                }
+              },
+              "lulo": {
+                "baseline": {
+                  "images": 223,
+                  "fresh": 103,
+                  "spoiled": 120,
+                  "correct": 118,
+                  "wrong": 0,
+                  "review": 105,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 118,
+                  "raw_correct": 221
+                },
+                "enhanced": {
+                  "images": 223,
+                  "fresh": 103,
+                  "spoiled": 120,
+                  "correct": 119,
+                  "wrong": 0,
+                  "review": 104,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 119,
+                  "raw_correct": 221
+                }
+              },
+              "tamarillo": {
+                "baseline": {
+                  "images": 254,
+                  "fresh": 109,
+                  "spoiled": 145,
+                  "correct": 142,
+                  "wrong": 0,
+                  "review": 112,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 142,
+                  "raw_correct": 251
+                },
+                "enhanced": {
+                  "images": 254,
+                  "fresh": 109,
+                  "spoiled": 145,
+                  "correct": 144,
+                  "wrong": 3,
+                  "review": 107,
+                  "false_fresh": 0,
+                  "false_spoiled": 3,
+                  "fresh_correct": 0,
+                  "spoiled_correct": 144,
+                  "raw_correct": 251
+                }
+              }
+            },
+            "external": {
+              "apple": {
+                "baseline": {
+                  "images": 300,
+                  "fresh": 184,
+                  "spoiled": 116,
+                  "correct": 285,
+                  "wrong": 6,
+                  "review": 9,
+                  "false_fresh": 1,
+                  "false_spoiled": 5,
+                  "fresh_correct": 170,
+                  "spoiled_correct": 115,
+                  "raw_correct": 294
+                },
+                "enhanced": {
+                  "images": 300,
+                  "fresh": 184,
+                  "spoiled": 116,
+                  "correct": 280,
+                  "wrong": 2,
+                  "review": 18,
+                  "false_fresh": 1,
+                  "false_spoiled": 1,
+                  "fresh_correct": 168,
+                  "spoiled_correct": 112,
+                  "raw_correct": 295
+                }
+              },
+              "banana": {
+                "baseline": {
+                  "images": 167,
+                  "fresh": 86,
+                  "spoiled": 81,
+                  "correct": 139,
+                  "wrong": 3,
+                  "review": 25,
+                  "false_fresh": 0,
+                  "false_spoiled": 3,
+                  "fresh_correct": 58,
+                  "spoiled_correct": 81,
+                  "raw_correct": 164
+                },
+                "enhanced": {
+                  "images": 167,
+                  "fresh": 86,
+                  "spoiled": 81,
+                  "correct": 140,
+                  "wrong": 0,
+                  "review": 27,
+                  "false_fresh": 0,
+                  "false_spoiled": 0,
+                  "fresh_correct": 59,
+                  "spoiled_correct": 81,
+                  "raw_correct": 167
+                }
+              },
+              "orange": {
+                "baseline": {
+                  "images": 210,
+                  "fresh": 65,
+                  "spoiled": 145,
+                  "correct": 198,
+                  "wrong": 10,
+                  "review": 2,
+                  "false_fresh": 0,
+                  "false_spoiled": 10,
+                  "fresh_correct": 53,
+                  "spoiled_correct": 145,
+                  "raw_correct": 199
+                },
+                "enhanced": {
+                  "images": 210,
+                  "fresh": 65,
+                  "spoiled": 145,
+                  "correct": 198,
+                  "wrong": 5,
+                  "review": 7,
+                  "false_fresh": 0,
+                  "false_spoiled": 5,
+                  "fresh_correct": 53,
+                  "spoiled_correct": 145,
+                  "raw_correct": 199
+                }
+              }
+            }
+          },
+          "training": {
+            "identity_originals": 13467,
+            "condition_originals": 7940,
+            "identity_views": 53868,
+            "condition_views": 31760
+          }
+        },
+        "full_condition_runtime": {
+          "baseline": {
+            "method": "All reserved condition-labelled test and source-held-out photos plus unknown-test photos, actual inspect(auto) with original input files",
+            "totals": {
+              "test": {
+                "images": 2596,
+                "identity_correct": 2402,
+                "condition_labelled": 2596,
+                "fresh_total": 1231,
+                "condition_review": 725,
+                "condition_wrong": 50,
+                "false_spoiled": 20,
+                "spoiled_total": 1365,
+                "condition_correct": 1821,
+                "spoiled_correct": 1096,
+                "identity_review": 159,
+                "provisional": 33,
+                "fresh_correct": 725,
+                "identity_wrong": 35,
+                "false_fresh": 7
+              },
+              "unknown": {
+                "images": 400,
+                "unknown_rejected": 385,
+                "unknown_accepted": 15,
+                "unknown_spoiled": 6,
+                "provisional": 1
+              },
+              "external": {
+                "images": 677,
+                "identity_correct": 649,
+                "condition_labelled": 677,
+                "fresh_total": 335,
+                "condition_correct": 601,
+                "fresh_correct": 281,
+                "spoiled_total": 342,
+                "spoiled_correct": 320,
+                "condition_wrong": 21,
+                "false_fresh": 1,
+                "identity_review": 23,
+                "condition_review": 55,
+                "identity_wrong": 5,
+                "provisional": 5,
+                "false_spoiled": 15
+              }
+            },
+            "by_type": {
+              "test": {
+                "lemon": {
+                  "images": 223,
+                  "identity_correct": 222,
+                  "condition_labelled": 223,
+                  "fresh_total": 92,
+                  "condition_review": 88,
+                  "condition_wrong": 12,
+                  "false_spoiled": 12,
+                  "spoiled_total": 131,
+                  "condition_correct": 123,
+                  "spoiled_correct": 123,
+                  "identity_review": 1
+                },
+                "lulo": {
+                  "images": 223,
+                  "identity_correct": 218,
+                  "condition_labelled": 223,
+                  "fresh_total": 103,
+                  "condition_review": 110,
+                  "spoiled_total": 120,
+                  "condition_correct": 113,
+                  "spoiled_correct": 113,
+                  "identity_review": 5,
+                  "provisional": 1
+                },
+                "tamarillo": {
+                  "images": 254,
+                  "identity_correct": 245,
+                  "condition_labelled": 254,
+                  "fresh_total": 109,
+                  "condition_review": 115,
+                  "identity_review": 9,
+                  "provisional": 3,
+                  "spoiled_total": 145,
+                  "condition_correct": 139,
+                  "spoiled_correct": 139
+                },
+                "apple": {
+                  "images": 235,
+                  "identity_correct": 216,
+                  "condition_labelled": 235,
+                  "fresh_total": 110,
+                  "condition_correct": 187,
+                  "fresh_correct": 84,
+                  "condition_review": 42,
+                  "condition_wrong": 6,
+                  "false_spoiled": 3,
+                  "identity_review": 13,
+                  "provisional": 3,
+                  "spoiled_total": 125,
+                  "spoiled_correct": 103,
+                  "identity_wrong": 6,
+                  "false_fresh": 1
+                },
+                "banana": {
+                  "images": 252,
+                  "identity_correct": 247,
+                  "condition_labelled": 252,
+                  "fresh_total": 125,
+                  "condition_correct": 238,
+                  "fresh_correct": 114,
+                  "identity_review": 5,
+                  "condition_review": 13,
+                  "provisional": 3,
+                  "condition_wrong": 1,
+                  "false_spoiled": 1,
+                  "spoiled_total": 127,
+                  "spoiled_correct": 124
+                },
+                "grape": {
+                  "images": 80,
+                  "identity_correct": 80,
+                  "condition_labelled": 80,
+                  "fresh_total": 40,
+                  "condition_correct": 76,
+                  "fresh_correct": 38,
+                  "condition_review": 4,
+                  "spoiled_total": 40,
+                  "spoiled_correct": 38
+                },
+                "guava": {
+                  "images": 78,
+                  "identity_correct": 76,
+                  "condition_labelled": 78,
+                  "fresh_total": 40,
+                  "condition_correct": 74,
+                  "fresh_correct": 37,
+                  "identity_review": 2,
+                  "condition_review": 4,
+                  "spoiled_total": 38,
+                  "spoiled_correct": 37
+                },
+                "jujube": {
+                  "images": 79,
+                  "identity_correct": 62,
+                  "condition_labelled": 79,
+                  "fresh_total": 40,
+                  "condition_correct": 58,
+                  "fresh_correct": 29,
+                  "condition_review": 21,
+                  "identity_review": 17,
+                  "provisional": 6,
+                  "spoiled_total": 39,
+                  "spoiled_correct": 29
+                },
+                "orange": {
+                  "images": 243,
+                  "identity_correct": 223,
+                  "condition_labelled": 243,
+                  "fresh_total": 118,
+                  "condition_correct": 210,
+                  "fresh_correct": 99,
+                  "condition_review": 30,
+                  "identity_review": 14,
+                  "spoiled_total": 125,
+                  "spoiled_correct": 111,
+                  "identity_wrong": 6,
+                  "condition_wrong": 3,
+                  "provisional": 4,
+                  "false_fresh": 1
+                },
+                "pomegranate": {
+                  "images": 78,
+                  "identity_correct": 67,
+                  "condition_labelled": 78,
+                  "fresh_total": 40,
+                  "condition_correct": 61,
+                  "fresh_correct": 32,
+                  "condition_review": 16,
+                  "identity_review": 11,
+                  "provisional": 6,
+                  "spoiled_total": 38,
+                  "spoiled_correct": 29,
+                  "condition_wrong": 1,
+                  "false_fresh": 1
+                },
+                "strawberry": {
+                  "images": 154,
+                  "identity_correct": 152,
+                  "condition_labelled": 154,
+                  "fresh_total": 76,
+                  "condition_review": 9,
+                  "condition_correct": 143,
+                  "fresh_correct": 68,
+                  "identity_review": 2,
+                  "condition_wrong": 2,
+                  "false_spoiled": 1,
+                  "spoiled_total": 78,
+                  "spoiled_correct": 75,
+                  "false_fresh": 1
+                },
+                "carrot": {
+                  "images": 106,
+                  "identity_correct": 95,
+                  "condition_labelled": 106,
+                  "fresh_total": 49,
+                  "condition_correct": 35,
+                  "fresh_correct": 35,
+                  "identity_review": 10,
+                  "condition_review": 69,
+                  "spoiled_total": 57,
+                  "identity_wrong": 1,
+                  "condition_wrong": 2,
+                  "provisional": 1,
+                  "false_fresh": 1
+                },
+                "cucumber": {
+                  "images": 92,
+                  "identity_correct": 80,
+                  "condition_labelled": 92,
+                  "fresh_total": 48,
+                  "condition_correct": 71,
+                  "fresh_correct": 34,
+                  "identity_review": 10,
+                  "condition_review": 20,
+                  "provisional": 1,
+                  "spoiled_total": 44,
+                  "spoiled_correct": 37,
+                  "identity_wrong": 2,
+                  "condition_wrong": 1
+                },
+                "mango": {
+                  "images": 158,
+                  "identity_correct": 142,
+                  "condition_labelled": 158,
+                  "fresh_total": 76,
+                  "condition_correct": 125,
+                  "fresh_correct": 54,
+                  "identity_review": 11,
+                  "condition_review": 28,
+                  "provisional": 1,
+                  "spoiled_total": 82,
+                  "spoiled_correct": 71,
+                  "identity_wrong": 5,
+                  "condition_wrong": 5,
+                  "false_spoiled": 1
+                },
+                "bell pepper": {
+                  "images": 131,
+                  "identity_correct": 111,
+                  "condition_labelled": 131,
+                  "fresh_total": 63,
+                  "condition_correct": 98,
+                  "fresh_correct": 58,
+                  "spoiled_total": 68,
+                  "spoiled_correct": 40,
+                  "condition_review": 28,
+                  "identity_review": 17,
+                  "identity_wrong": 3,
+                  "condition_wrong": 5,
+                  "false_spoiled": 1,
+                  "false_fresh": 2
+                },
+                "potato": {
+                  "images": 116,
+                  "identity_correct": 93,
+                  "condition_labelled": 116,
+                  "fresh_total": 53,
+                  "condition_review": 112,
+                  "identity_review": 19,
+                  "provisional": 2,
+                  "spoiled_total": 63,
+                  "identity_wrong": 4,
+                  "condition_wrong": 4,
+                  "false_spoiled": 1
+                },
+                "tomato": {
+                  "images": 94,
+                  "identity_correct": 73,
+                  "condition_labelled": 94,
+                  "fresh_total": 49,
+                  "condition_correct": 70,
+                  "fresh_correct": 43,
+                  "condition_review": 16,
+                  "identity_review": 13,
+                  "provisional": 2,
+                  "spoiled_total": 45,
+                  "spoiled_correct": 27,
+                  "identity_wrong": 8,
+                  "condition_wrong": 8
+                }
+              },
+              "unknown": {
+                "unknown": {
+                  "images": 400,
+                  "unknown_rejected": 385,
+                  "unknown_accepted": 15,
+                  "unknown_spoiled": 6,
+                  "provisional": 1
+                }
+              },
+              "external": {
+                "apple": {
+                  "images": 300,
+                  "identity_correct": 287,
+                  "condition_labelled": 300,
+                  "fresh_total": 184,
+                  "condition_correct": 276,
+                  "fresh_correct": 170,
+                  "spoiled_total": 116,
+                  "spoiled_correct": 106,
+                  "condition_wrong": 7,
+                  "false_fresh": 1,
+                  "identity_review": 10,
+                  "condition_review": 17,
+                  "identity_wrong": 3,
+                  "provisional": 3,
+                  "false_spoiled": 3
+                },
+                "orange": {
+                  "images": 210,
+                  "identity_correct": 196,
+                  "condition_labelled": 210,
+                  "spoiled_total": 145,
+                  "condition_correct": 186,
+                  "spoiled_correct": 133,
+                  "identity_review": 12,
+                  "condition_review": 13,
+                  "identity_wrong": 2,
+                  "condition_wrong": 11,
+                  "provisional": 1,
+                  "fresh_total": 65,
+                  "fresh_correct": 53,
+                  "false_spoiled": 9
+                },
+                "banana": {
+                  "images": 167,
+                  "identity_correct": 166,
+                  "condition_labelled": 167,
+                  "spoiled_total": 81,
+                  "condition_correct": 139,
+                  "spoiled_correct": 81,
+                  "fresh_total": 86,
+                  "fresh_correct": 58,
+                  "condition_wrong": 3,
+                  "false_spoiled": 3,
+                  "condition_review": 25,
+                  "identity_review": 1,
+                  "provisional": 1
+                }
+              }
+            }
+          },
+          "enhanced": {
+            "method": "All reserved condition-labelled test and source-held-out photos plus unknown-test photos, actual inspect(auto) with original input files",
+            "totals": {
+              "test": {
+                "images": 2596,
+                "identity_correct": 2421,
+                "condition_labelled": 2596,
+                "fresh_total": 1231,
+                "condition_review": 626,
+                "condition_wrong": 46,
+                "false_spoiled": 21,
+                "spoiled_total": 1365,
+                "condition_correct": 1924,
+                "spoiled_correct": 1199,
+                "identity_review": 145,
+                "provisional": 35,
+                "fresh_correct": 725,
+                "identity_wrong": 30,
+                "false_fresh": 5
+              },
+              "unknown": {
+                "images": 400,
+                "unknown_rejected": 391,
+                "unknown_accepted": 9,
+                "unknown_spoiled": 5,
+                "provisional": 1
+              },
+              "external": {
+                "images": 677,
+                "identity_correct": 653,
+                "condition_labelled": 677,
+                "fresh_total": 335,
+                "condition_correct": 603,
+                "fresh_correct": 280,
+                "condition_review": 65,
+                "spoiled_total": 342,
+                "spoiled_correct": 323,
+                "condition_wrong": 9,
+                "false_fresh": 1,
+                "identity_review": 20,
+                "identity_wrong": 4,
+                "provisional": 4,
+                "false_spoiled": 4
+              }
+            },
+            "by_type": {
+              "test": {
+                "lemon": {
+                  "images": 223,
+                  "identity_correct": 223,
+                  "condition_labelled": 223,
+                  "fresh_total": 92,
+                  "condition_review": 90,
+                  "condition_wrong": 6,
+                  "false_spoiled": 6,
+                  "spoiled_total": 131,
+                  "condition_correct": 127,
+                  "spoiled_correct": 127
+                },
+                "lulo": {
+                  "images": 223,
+                  "identity_correct": 218,
+                  "condition_labelled": 223,
+                  "fresh_total": 103,
+                  "condition_review": 109,
+                  "spoiled_total": 120,
+                  "condition_correct": 114,
+                  "spoiled_correct": 114,
+                  "identity_review": 5,
+                  "provisional": 1
+                },
+                "tamarillo": {
+                  "images": 254,
+                  "identity_correct": 249,
+                  "condition_labelled": 254,
+                  "fresh_total": 109,
+                  "condition_review": 108,
+                  "identity_review": 5,
+                  "provisional": 3,
+                  "condition_wrong": 3,
+                  "false_spoiled": 3,
+                  "spoiled_total": 145,
+                  "condition_correct": 143,
+                  "spoiled_correct": 143
+                },
+                "apple": {
+                  "images": 235,
+                  "identity_correct": 217,
+                  "condition_labelled": 235,
+                  "fresh_total": 110,
+                  "condition_correct": 187,
+                  "fresh_correct": 83,
+                  "condition_review": 44,
+                  "identity_review": 14,
+                  "provisional": 2,
+                  "spoiled_total": 125,
+                  "spoiled_correct": 104,
+                  "identity_wrong": 4,
+                  "condition_wrong": 4,
+                  "false_spoiled": 1
+                },
+                "banana": {
+                  "images": 252,
+                  "identity_correct": 249,
+                  "condition_labelled": 252,
+                  "fresh_total": 125,
+                  "condition_correct": 240,
+                  "fresh_correct": 115,
+                  "identity_review": 3,
+                  "condition_review": 11,
+                  "provisional": 2,
+                  "spoiled_total": 127,
+                  "spoiled_correct": 125,
+                  "condition_wrong": 1,
+                  "false_fresh": 1
+                },
+                "grape": {
+                  "images": 80,
+                  "identity_correct": 80,
+                  "condition_labelled": 80,
+                  "fresh_total": 40,
+                  "condition_correct": 76,
+                  "fresh_correct": 37,
+                  "condition_wrong": 1,
+                  "false_spoiled": 1,
+                  "condition_review": 3,
+                  "spoiled_total": 40,
+                  "spoiled_correct": 39
+                },
+                "guava": {
+                  "images": 78,
+                  "identity_correct": 76,
+                  "condition_labelled": 78,
+                  "fresh_total": 40,
+                  "condition_correct": 74,
+                  "fresh_correct": 37,
+                  "identity_review": 2,
+                  "condition_review": 4,
+                  "spoiled_total": 38,
+                  "spoiled_correct": 37
+                },
+                "jujube": {
+                  "images": 79,
+                  "identity_correct": 63,
+                  "condition_labelled": 79,
+                  "fresh_total": 40,
+                  "condition_correct": 60,
+                  "fresh_correct": 31,
+                  "identity_review": 15,
+                  "condition_review": 19,
+                  "provisional": 6,
+                  "spoiled_total": 39,
+                  "spoiled_correct": 29,
+                  "identity_wrong": 1
+                },
+                "orange": {
+                  "images": 243,
+                  "identity_correct": 223,
+                  "condition_labelled": 243,
+                  "fresh_total": 118,
+                  "condition_correct": 211,
+                  "fresh_correct": 100,
+                  "condition_review": 29,
+                  "identity_review": 14,
+                  "spoiled_total": 125,
+                  "spoiled_correct": 111,
+                  "identity_wrong": 6,
+                  "provisional": 5,
+                  "condition_wrong": 3,
+                  "false_fresh": 1
+                },
+                "pomegranate": {
+                  "images": 78,
+                  "identity_correct": 66,
+                  "condition_labelled": 78,
+                  "fresh_total": 40,
+                  "condition_correct": 64,
+                  "fresh_correct": 34,
+                  "identity_review": 12,
+                  "condition_review": 13,
+                  "provisional": 6,
+                  "spoiled_total": 38,
+                  "spoiled_correct": 30,
+                  "condition_wrong": 1,
+                  "false_fresh": 1
+                },
+                "strawberry": {
+                  "images": 154,
+                  "identity_correct": 153,
+                  "condition_labelled": 154,
+                  "fresh_total": 76,
+                  "condition_review": 7,
+                  "condition_correct": 143,
+                  "fresh_correct": 68,
+                  "condition_wrong": 4,
+                  "false_spoiled": 3,
+                  "identity_review": 1,
+                  "spoiled_total": 78,
+                  "spoiled_correct": 75,
+                  "false_fresh": 1
+                },
+                "carrot": {
+                  "images": 106,
+                  "identity_correct": 95,
+                  "condition_labelled": 106,
+                  "fresh_total": 49,
+                  "condition_correct": 83,
+                  "fresh_correct": 37,
+                  "identity_review": 10,
+                  "condition_review": 18,
+                  "spoiled_total": 57,
+                  "spoiled_correct": 46,
+                  "identity_wrong": 1,
+                  "condition_wrong": 5,
+                  "false_spoiled": 3,
+                  "provisional": 1,
+                  "false_fresh": 1
+                },
+                "cucumber": {
+                  "images": 92,
+                  "identity_correct": 84,
+                  "condition_labelled": 92,
+                  "fresh_total": 48,
+                  "condition_correct": 72,
+                  "fresh_correct": 34,
+                  "condition_review": 20,
+                  "identity_review": 7,
+                  "provisional": 2,
+                  "spoiled_total": 44,
+                  "spoiled_correct": 38,
+                  "identity_wrong": 1
+                },
+                "mango": {
+                  "images": 158,
+                  "identity_correct": 143,
+                  "condition_labelled": 158,
+                  "fresh_total": 76,
+                  "condition_correct": 128,
+                  "fresh_correct": 57,
+                  "condition_review": 26,
+                  "spoiled_total": 82,
+                  "spoiled_correct": 71,
+                  "identity_review": 11,
+                  "identity_wrong": 4,
+                  "condition_wrong": 4,
+                  "false_spoiled": 2,
+                  "provisional": 1
+                },
+                "bell pepper": {
+                  "images": 131,
+                  "identity_correct": 111,
+                  "condition_labelled": 131,
+                  "fresh_total": 63,
+                  "condition_correct": 93,
+                  "fresh_correct": 51,
+                  "condition_review": 34,
+                  "spoiled_total": 68,
+                  "spoiled_correct": 42,
+                  "identity_review": 17,
+                  "identity_wrong": 3,
+                  "condition_wrong": 4,
+                  "false_spoiled": 1
+                },
+                "potato": {
+                  "images": 116,
+                  "identity_correct": 96,
+                  "condition_labelled": 116,
+                  "fresh_total": 53,
+                  "condition_review": 74,
+                  "identity_review": 17,
+                  "provisional": 3,
+                  "spoiled_total": 63,
+                  "condition_correct": 39,
+                  "spoiled_correct": 39,
+                  "identity_wrong": 3,
+                  "condition_wrong": 3
+                },
+                "tomato": {
+                  "images": 94,
+                  "identity_correct": 75,
+                  "condition_labelled": 94,
+                  "fresh_total": 49,
+                  "condition_correct": 70,
+                  "fresh_correct": 41,
+                  "condition_wrong": 7,
+                  "false_spoiled": 1,
+                  "condition_review": 17,
+                  "identity_review": 12,
+                  "identity_wrong": 7,
+                  "provisional": 3,
+                  "spoiled_total": 45,
+                  "spoiled_correct": 29
+                }
+              },
+              "unknown": {
+                "unknown": {
+                  "images": 400,
+                  "unknown_rejected": 391,
+                  "unknown_accepted": 9,
+                  "unknown_spoiled": 5,
+                  "provisional": 1
+                }
+              },
+              "external": {
+                "apple": {
+                  "images": 300,
+                  "identity_correct": 287,
+                  "condition_labelled": 300,
+                  "fresh_total": 184,
+                  "condition_correct": 272,
+                  "fresh_correct": 168,
+                  "condition_review": 24,
+                  "spoiled_total": 116,
+                  "spoiled_correct": 104,
+                  "condition_wrong": 4,
+                  "false_fresh": 1,
+                  "identity_review": 10,
+                  "identity_wrong": 3,
+                  "provisional": 2
+                },
+                "orange": {
+                  "images": 210,
+                  "identity_correct": 200,
+                  "condition_labelled": 210,
+                  "spoiled_total": 145,
+                  "condition_correct": 191,
+                  "spoiled_correct": 138,
+                  "identity_review": 9,
+                  "condition_review": 14,
+                  "provisional": 1,
+                  "identity_wrong": 1,
+                  "condition_wrong": 5,
+                  "fresh_total": 65,
+                  "fresh_correct": 53,
+                  "false_spoiled": 4
+                },
+                "banana": {
+                  "images": 167,
+                  "identity_correct": 166,
+                  "condition_labelled": 167,
+                  "spoiled_total": 81,
+                  "condition_correct": 140,
+                  "spoiled_correct": 81,
+                  "fresh_total": 86,
+                  "fresh_correct": 59,
+                  "condition_review": 27,
+                  "identity_review": 1,
+                  "provisional": 1
+                }
+              }
+            }
+          }
+        },
+        "spatial_artifact_sha256": {
+          "condition_sha256": "71d9ef9193c1d8b1dda32640c20fc9a7ec03cd01b10018e11d826daf164e42ab",
+          "identity_sha256": "fecdbc54f7cdacd62db9d6aec2d096c5515964a1c4be995be3c9f739f742c0f8"
         }
       }
     }

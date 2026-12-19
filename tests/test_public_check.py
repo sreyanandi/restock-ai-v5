@@ -3,10 +3,10 @@ from unittest.mock import patch
 import json,io
 from verify_public import verify
 class PublicCheck(TestCase):
-    def run_check(self,db='postgresql',inventory_status=401,version='5.1.0'):
+    def run_check(self,db='postgresql',inventory_status=401,version='5.2.0'):
         def fake(url,timeout):
             data={'/api/health':dict(database=db,status='ok',ocr=True,forecast_model=True,vision_model=True),
-                  '/api/model-health':dict(status='ok',version=version,policy='produce-4',execution_probe=dict(forecast=True,rf=True,mlp=True,cnn=True,transfer=True)),
+                  '/api/model-health':dict(status='ok',version=version,policy='produce-5',execution_probe=dict(forecast=True,rf=True,mlp=True,cnn=True,transfer=True)),
                   '/api/public-config':dict(production=True,demo_enabled=False,registration='verified',verification_available=True),
                   '/':'/static/app.js','/static/app.js':'code'}
             path=url.split('.com')[1]

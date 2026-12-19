@@ -38,7 +38,7 @@ with tempfile.TemporaryDirectory() as td:
    page.get_by_role('button',name='Analyze image').click()
    page.get_by_text('Two-view model scores').wait_for(timeout=25000)
    assert page.locator('#vision-result h2').inner_text()==outcome
-   print('Freshness Scanner: V5.1 identity and condition head and CAM, unchanged result across focus selection, and result rendering passed',flush=True)
+   print('Freshness Scanner: V5.2 identity and condition head and CAM, unchanged result across focus selection, and result rendering passed',flush=True)
    # Optional private regression crop supplied by operator; no photo bundled.
    private_fixture=os.getenv('RESTOCK_REPORTED_PHOTO')
    if private_fixture:

@@ -2,14 +2,14 @@
   "method": "deterministic stratified sample of actual held-out photos, five per identity plus five per condition label where available, 30 unknown objects",
   "totals": {
     "images": 450,
-    "identity_correct": 393,
+    "identity_correct": 400,
     "condition_labelled": 257,
-    "condition_correct": 167,
-    "condition_review": 81,
-    "condition_wrong": 9,
-    "identity_review": 41,
-    "provisional": 13,
-    "identity_wrong": 16,
+    "condition_correct": 180,
+    "condition_review": 72,
+    "identity_review": 39,
+    "provisional": 11,
+    "identity_wrong": 11,
+    "condition_wrong": 5,
     "unknown_accepted": 1
   },
   "by_type": {
@@ -18,17 +18,15 @@
       "identity_correct": 14,
       "condition_labelled": 14,
       "condition_correct": 11,
-      "condition_review": 2,
-      "condition_wrong": 1,
+      "condition_review": 3,
       "identity_review": 1
     },
     "banana": {
       "images": 15,
-      "identity_correct": 14,
+      "identity_correct": 15,
       "condition_labelled": 14,
-      "condition_correct": 11,
-      "identity_review": 1,
-      "condition_review": 3
+      "condition_correct": 13,
+      "condition_review": 1
     },
     "beetroot": {
       "images": 5,
@@ -38,11 +36,11 @@
     },
     "bell pepper": {
       "images": 15,
-      "identity_wrong": 1,
+      "identity_review": 1,
       "condition_labelled": 15,
-      "condition_wrong": 1,
+      "condition_review": 2,
       "identity_correct": 14,
-      "condition_correct": 14
+      "condition_correct": 13
     },
     "bitter gourd": {
       "images": 5,
@@ -50,8 +48,7 @@
     },
     "bottle gourd": {
       "images": 5,
-      "identity_review": 1,
-      "identity_correct": 4
+      "identity_correct": 5
     },
     "brinjal": {
       "images": 5,
@@ -69,10 +66,10 @@
       "images": 15,
       "identity_correct": 13,
       "condition_labelled": 15,
-      "condition_review": 8,
-      "condition_correct": 6,
+      "condition_correct": 10,
       "identity_wrong": 1,
-      "condition_wrong": 1,
+      "condition_wrong": 2,
+      "condition_review": 3,
       "identity_review": 1
     },
     "cauliflower": {
@@ -85,8 +82,7 @@
     },
     "chilli pepper": {
       "images": 5,
-      "identity_correct": 2,
-      "identity_wrong": 1,
+      "identity_correct": 3,
       "identity_review": 2
     },
     "corn": {
@@ -98,8 +94,9 @@
       "identity_correct": 14,
       "condition_labelled": 15,
       "condition_correct": 14,
-      "identity_wrong": 1,
-      "condition_wrong": 1
+      "identity_review": 1,
+      "provisional": 1,
+      "condition_review": 1
     },
     "dragon fruit": {
       "images": 5,
@@ -119,8 +116,7 @@
       "identity_review": 1,
       "identity_correct": 14,
       "condition_labelled": 13,
-      "condition_correct": 12,
-      "condition_review": 1
+      "condition_correct": 13
     },
     "green bean": {
       "images": 5,
@@ -136,10 +132,10 @@
       "images": 15,
       "identity_correct": 10,
       "condition_labelled": 15,
-      "condition_correct": 9,
+      "condition_correct": 10,
       "identity_review": 5,
       "provisional": 3,
-      "condition_review": 6
+      "condition_review": 5
     },
     "kiwi": {
       "images": 5,
@@ -150,13 +146,14 @@
       "images": 15,
       "identity_correct": 15,
       "condition_labelled": 14,
-      "condition_correct": 8,
-      "condition_review": 5,
+      "condition_correct": 9,
+      "condition_review": 4,
       "condition_wrong": 1
     },
     "lettuce": {
       "images": 5,
-      "identity_correct": 5
+      "identity_correct": 4,
+      "identity_review": 1
     },
     "lime": {
       "images": 5,
@@ -174,12 +171,10 @@
     },
     "mango": {
       "images": 15,
-      "identity_correct": 13,
+      "identity_correct": 15,
       "condition_labelled": 15,
-      "condition_correct": 12,
-      "identity_review": 2,
-      "provisional": 1,
-      "condition_review": 3
+      "condition_correct": 13,
+      "condition_review": 2
     },
     "okra": {
       "images": 5,
@@ -189,19 +184,17 @@
     },
     "onion": {
       "images": 5,
-      "identity_correct": 2,
-      "identity_wrong": 1,
-      "identity_review": 2,
-      "provisional": 1
+      "identity_correct": 4,
+      "identity_wrong": 1
     },
     "orange": {
       "images": 15,
       "identity_correct": 10,
       "condition_labelled": 14,
       "condition_correct": 8,
-      "identity_wrong": 3,
+      "identity_wrong": 2,
       "condition_review": 6,
-      "identity_review": 2,
+      "identity_review": 3,
       "provisional": 1
     },
     "papaya": {
@@ -214,8 +207,8 @@
     },
     "pear": {
       "images": 5,
-      "identity_correct": 3,
-      "identity_review": 2,
+      "identity_correct": 4,
+      "identity_review": 1,
       "provisional": 1
     },
     "peas": {
@@ -238,21 +231,20 @@
     },
     "pomegranate": {
       "images": 15,
-      "identity_correct": 11,
+      "identity_correct": 12,
       "condition_labelled": 14,
-      "condition_correct": 10,
-      "identity_review": 4,
-      "provisional": 3,
-      "condition_review": 4
+      "condition_correct": 11,
+      "identity_review": 3,
+      "provisional": 2,
+      "condition_review": 3
     },
     "potato": {
       "images": 15,
-      "identity_wrong": 1,
+      "identity_review": 3,
       "condition_labelled": 15,
-      "condition_wrong": 1,
+      "condition_review": 13,
       "identity_correct": 12,
-      "condition_review": 14,
-      "identity_review": 2
+      "condition_correct": 2
     },
     "pumpkin": {
       "images": 5,
@@ -270,8 +262,8 @@
     },
     "spinach": {
       "images": 5,
-      "identity_correct": 3,
-      "identity_review": 2
+      "identity_review": 3,
+      "identity_correct": 2
     },
     "strawberry": {
       "images": 15,
@@ -295,19 +287,20 @@
     },
     "tomato": {
       "images": 15,
-      "identity_correct": 9,
+      "identity_correct": 10,
       "condition_labelled": 14,
-      "condition_correct": 8,
-      "identity_review": 3,
-      "condition_review": 3,
+      "condition_correct": 9,
       "identity_wrong": 3,
-      "condition_wrong": 3,
+      "condition_review": 3,
+      "condition_wrong": 2,
+      "identity_review": 2,
       "provisional": 1
     },
     "turnip": {
       "images": 5,
-      "identity_correct": 4,
-      "identity_wrong": 1
+      "identity_correct": 3,
+      "identity_wrong": 1,
+      "identity_review": 1
     },
     "unknown": {
       "images": 30,

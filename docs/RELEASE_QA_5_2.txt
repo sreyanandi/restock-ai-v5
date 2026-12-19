@@ -1,0 +1,49 @@
+ReStock AI 5.2.0 local release verification
+Unit / API / regression tests:
+ok
+
+----------------------------------------------------------------------
+Ran 42 tests in 6.080s
+
+OK
+NumPy CNN reproduced original held-out confusion matrix: [[44, 4], [5, 43]]
+Consensus original holdout: {'images': 96, 'matrix': [[6, 0, 42], [0, 39, 9]], 'coverage': 0.4688, 'accuracy_among_decided': 1.0, 'correct_decisions': 45, 'abstentions': 51, 'spoiled_misclassified_fresh': 0, 'spoiled_total': 48}
+
+Release assets and Python syntax passed
+
+Browser smoke:
+Inventory OK
+Sales & Billing OK
+Demand Forecast OK
+Restock Planner OK
+Freshness Scanner OK
+Label Scanner OK
+Expiry & Waste OK
+Smart Discounts OK
+ReStock Copilot OK
+Supplier Hub OK
+Food Donations OK
+Reports OK
+Model Lab OK
+Team & Activity OK
+Business Operations OK
+Notifications OK
+Freshness Scanner: V5.2 identity and condition head and CAM, unchanged result across focus selection, and result rendering passed
+Private reported photo browser upload: likely apple, visible spoilage suspected
+Basket checkout UI passed
+Desktop/mobile navigation and create-product smoke passed
+
+PASS: real-account registration
+PASS: product create/edit, batch receipt, physical count
+PASS: single sale, FEFO basket, actual totals and receipt
+PASS: CSV import, 7-day forecast, restock view, markdown and waste
+PASS: supplier, PO, private partner acceptance, receipt, donation handover
+PASS: Tesseract OCR browser image upload and date candidates
+PASS: grounded copilot, CSV download, notification read, model metrics
+PASS: new branch, branch switch/isolation, integration key, staff onboarding
+PASS: employee sign-in, role-appropriate controls, self-service password change
+ALL BUSINESS BROWSER WORKFLOWS PASSED
+
+Automatic condition benchmark: see runtime_condition_5_1.json and runtime_condition_5_2.json
+Prior private apple image: 19 correlated regression cases passed, see reported_apple_regression_5_2.json (original photos excluded)
+Not verified: live Render deployment, managed PostgreSQL, real Brevo email, real retailer field validation.
