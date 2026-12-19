@@ -86,7 +86,7 @@ class Workflows(unittest.TestCase):
     img=next(Path('data/vision_samples').glob('apple_*.jpg'))
     with img.open('rb') as stream:r=self.s.post('/api/vision?fruit=apple',files={'file':('sample.jpg',stream,'image/jpeg')})
     self.assertEqual(r.status_code,200,r.text);self.assertIn(r.json()['result'],['fresh-looking','visibly spoiled','uncertain'])
-    self.assertEqual(r.json()['decision_policy'],'produce-3');self.assertIn(len(r.json()['model_scores']),(0,1,3))
+    self.assertEqual(r.json()['decision_policy'],'produce-4');self.assertIn(len(r.json()['model_scores']),(0,1,3))
     original=r.json()['result']
     for code in ('cnn','rf','mlp'):
         with img.open('rb') as stream:r=self.s.post('/api/vision?fruit=apple&model='+code,files={'file':('sample.jpg',stream,'image/jpeg')})

@@ -1,6 +1,6 @@
-# ReStock AI 5.0.0 — Final produce recognition
+# ReStock AI 5.1.0 — Final produce recognition
 
-**Start here:** [V5 broad recognition and evaluation](docs/WIDE_5.md). [Deployment instructions](START_HERE.md). All prior business modules and Neo-Brutalist design retained; 50 identity types, 17 condition-trained types, CPU-only inference. Earlier scanner benchmarks below are historical. No retraining required.
+**Start here:** [V5.1 recognition correction and validation](docs/IDENTITY_5_1.md) · [V5 datasets and class list](docs/WIDE_5.md). [Deployment instructions](START_HERE.md). All prior business modules and Neo-Brutalist design retained; 50 identity types, 17 condition-trained types, CPU-only inference. Earlier scanner benchmarks below are historical. No retraining required.
 
 # ReStock AI — Cloud & Student Edition 2.1
 

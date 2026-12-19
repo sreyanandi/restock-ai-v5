@@ -1,0 +1,182 @@
+[
+  {
+    "case": "reported screenshot crop",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9909,
+    "score": 0.8483
+  },
+  {
+    "case": "apple-full.jpg",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9702,
+    "score": 0.8417
+  },
+  {
+    "case": "apple-user-crop.jpg",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9271,
+    "score": 0.7149
+  },
+  {
+    "case": "resize 160",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9822,
+    "score": 0.8531
+  },
+  {
+    "case": "resize 240",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.991,
+    "score": 0.8468
+  },
+  {
+    "case": "resize 320",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9897,
+    "score": 0.8468
+  },
+  {
+    "case": "resize 480",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9888,
+    "score": 0.8486
+  },
+  {
+    "case": "resize 720",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9903,
+    "score": 0.8496
+  },
+  {
+    "case": "resize 1024",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9908,
+    "score": 0.8494
+  },
+  {
+    "case": "jpeg 45",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9623,
+    "score": 0.7928
+  },
+  {
+    "case": "jpeg 60",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9918,
+    "score": 0.8307
+  },
+  {
+    "case": "jpeg 75",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9896,
+    "score": 0.8125
+  },
+  {
+    "case": "jpeg 90",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9827,
+    "score": 0.8435
+  },
+  {
+    "case": "jpeg 95",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9834,
+    "score": 0.8404
+  },
+  {
+    "case": "crop 1 px",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9894,
+    "score": 0.8524
+  },
+  {
+    "case": "crop 3 px",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9888,
+    "score": 0.8524
+  },
+  {
+    "case": "crop 5 px",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9904,
+    "score": 0.8525
+  },
+  {
+    "case": "crop 8 px",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9889,
+    "score": 0.8517
+  },
+  {
+    "case": "brightness 0.85",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9898,
+    "score": 0.846
+  },
+  {
+    "case": "brightness 1.15",
+    "accepted": "unknown",
+    "predicted": "apple",
+    "candidate": "apple",
+    "result": "uncertain",
+    "spoilage": 0.9939,
+    "score": 0.8537
+  }
+]

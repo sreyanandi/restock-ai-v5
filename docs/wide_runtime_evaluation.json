@@ -2,26 +2,25 @@
   "method": "deterministic stratified sample of actual held-out photos, five per identity plus five per condition label where available, 30 unknown objects",
   "totals": {
     "images": 450,
-    "identity_correct": 396,
+    "identity_correct": 393,
     "condition_labelled": 257,
-    "condition_correct": 166,
-    "condition_review": 83,
-    "condition_wrong": 8,
-    "identity_review": 35,
-    "identity_wrong": 19,
-    "provisional": 7,
-    "unknown_accepted": 3
+    "condition_correct": 167,
+    "condition_review": 81,
+    "condition_wrong": 9,
+    "identity_review": 41,
+    "provisional": 13,
+    "identity_wrong": 16,
+    "unknown_accepted": 1
   },
   "by_type": {
     "apple": {
       "images": 15,
-      "identity_correct": 13,
+      "identity_correct": 14,
       "condition_labelled": 14,
-      "condition_correct": 10,
+      "condition_correct": 11,
       "condition_review": 2,
-      "condition_wrong": 2,
-      "identity_review": 1,
-      "identity_wrong": 1
+      "condition_wrong": 1,
+      "identity_review": 1
     },
     "banana": {
       "images": 15,
@@ -33,7 +32,9 @@
     },
     "beetroot": {
       "images": 5,
-      "identity_correct": 5
+      "identity_correct": 4,
+      "identity_review": 1,
+      "provisional": 1
     },
     "bell pepper": {
       "images": 15,
@@ -49,7 +50,8 @@
     },
     "bottle gourd": {
       "images": 5,
-      "identity_correct": 5
+      "identity_review": 1,
+      "identity_correct": 4
     },
     "brinjal": {
       "images": 5,
@@ -67,9 +69,11 @@
       "images": 15,
       "identity_correct": 13,
       "condition_labelled": 15,
-      "condition_review": 9,
+      "condition_review": 8,
       "condition_correct": 6,
-      "identity_review": 2
+      "identity_wrong": 1,
+      "condition_wrong": 1,
+      "identity_review": 1
     },
     "cauliflower": {
       "images": 5,
@@ -81,7 +85,8 @@
     },
     "chilli pepper": {
       "images": 5,
-      "identity_correct": 3,
+      "identity_correct": 2,
+      "identity_wrong": 1,
       "identity_review": 2
     },
     "corn": {
@@ -132,10 +137,9 @@
       "identity_correct": 10,
       "condition_labelled": 15,
       "condition_correct": 9,
-      "identity_review": 4,
-      "provisional": 2,
-      "condition_review": 6,
-      "identity_wrong": 1
+      "identity_review": 5,
+      "provisional": 3,
+      "condition_review": 6
     },
     "kiwi": {
       "images": 5,
@@ -152,8 +156,7 @@
     },
     "lettuce": {
       "images": 5,
-      "identity_correct": 4,
-      "identity_review": 1
+      "identity_correct": 5
     },
     "lime": {
       "images": 5,
@@ -186,17 +189,19 @@
     },
     "onion": {
       "images": 5,
-      "identity_correct": 4,
-      "identity_wrong": 1
+      "identity_correct": 2,
+      "identity_wrong": 1,
+      "identity_review": 2,
+      "provisional": 1
     },
     "orange": {
       "images": 15,
-      "identity_correct": 9,
+      "identity_correct": 10,
       "condition_labelled": 14,
       "condition_correct": 8,
       "identity_wrong": 3,
       "condition_review": 6,
-      "identity_review": 3,
+      "identity_review": 2,
       "provisional": 1
     },
     "papaya": {
@@ -209,8 +214,9 @@
     },
     "pear": {
       "images": 5,
-      "identity_correct": 4,
-      "identity_wrong": 1
+      "identity_correct": 3,
+      "identity_review": 2,
+      "provisional": 1
     },
     "peas": {
       "images": 5,
@@ -232,23 +238,26 @@
     },
     "pomegranate": {
       "images": 15,
-      "identity_correct": 12,
+      "identity_correct": 11,
       "condition_labelled": 14,
       "condition_correct": 10,
-      "identity_review": 3,
-      "provisional": 2,
+      "identity_review": 4,
+      "provisional": 3,
       "condition_review": 4
     },
     "potato": {
       "images": 15,
-      "identity_review": 2,
+      "identity_wrong": 1,
       "condition_labelled": 15,
-      "condition_review": 15,
-      "identity_correct": 13
+      "condition_wrong": 1,
+      "identity_correct": 12,
+      "condition_review": 14,
+      "identity_review": 2
     },
     "pumpkin": {
       "images": 5,
-      "identity_correct": 5
+      "identity_correct": 4,
+      "identity_review": 1
     },
     "radish": {
       "images": 5,
@@ -261,8 +270,8 @@
     },
     "spinach": {
       "images": 5,
-      "identity_review": 2,
-      "identity_correct": 3
+      "identity_correct": 3,
+      "identity_review": 2
     },
     "strawberry": {
       "images": 15,
@@ -289,22 +298,22 @@
       "identity_correct": 9,
       "condition_labelled": 14,
       "condition_correct": 8,
-      "identity_review": 2,
+      "identity_review": 3,
       "condition_review": 3,
-      "identity_wrong": 4,
-      "condition_wrong": 3
+      "identity_wrong": 3,
+      "condition_wrong": 3,
+      "provisional": 1
     },
     "turnip": {
       "images": 5,
-      "identity_correct": 3,
-      "identity_wrong": 1,
-      "identity_review": 1
+      "identity_correct": 4,
+      "identity_wrong": 1
     },
     "unknown": {
       "images": 30,
-      "identity_correct": 27,
-      "identity_wrong": 3,
-      "unknown_accepted": 3
+      "identity_correct": 29,
+      "identity_wrong": 1,
+      "unknown_accepted": 1
     },
     "watermelon": {
       "images": 5,

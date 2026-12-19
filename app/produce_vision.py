@@ -8,9 +8,10 @@ from PIL import Image,ImageOps
 from .transfer_common import input_views,FRUITS, sigmoid
 from .produce_common import identity,condition,decide
 from .produce_detector import consistent_detect as detect, load_detector
+from .identity_ensemble import identify,load_identity,route_identity
 from .transfer_vision import evidence_image,DIAGNOSTIC_FOCUS
 from .vision import image_issue,InvalidScan,ModelUnavailable,inspect as legacy_inspect
-ROOT=Path(__file__).resolve().parents[1]; POLICY_VERSION='produce-3';LOAD_LOCK=Lock()
+ROOT=Path(__file__).resolve().parents[1]; POLICY_VERSION='produce-4';LOAD_LOCK=Lock()
 @lru_cache(maxsize=1)
 def load():
  import onnxruntime as ort
@@ -36,7 +37,7 @@ def load_wide():
  return h,m
 
 def wide_identity(emb,h,m):
- return identity(emb,h,dict(m,produce=m['species']))
+ return identify(emb,h,m)
 
 def inspect(img,fruit='auto',focus='auto'):
  with LOAD_LOCK:sess,h,m=load();wh,wm=load_wide()
@@ -44,20 +45,20 @@ def inspect(img,fruit='auto',focus='auto'):
  if focus not in DIAGNOSTIC_FOCUS:raise InvalidScan('Unknown diagnostic model')
  img=ImageOps.exif_transpose(img).convert('RGB')
  issue=image_issue(img);warning='Visual quality only; no food-safety certification. Model outputs are uncalibrated. Always inspect manually. Hidden spoilage and contamination cannot be ruled out.'
- base=dict(model='MobileNetV3-Small + YOLOX-Tiny',result='uncertain',confidence=None,reason=issue,decision_policy=POLICY_VERSION,focus=focus,fruits=wm['species'],model_scores=[],legacy_model_scores=[],species=None,heatmap=None,view_count=0,warning=warning,identified_produce='unknown',condition_scores=None)
+ base=dict(model='MobileNetV3-Small · linear + MLP · YOLOX-Tiny',result='uncertain',confidence=None,reason=issue,decision_policy=POLICY_VERSION,focus=focus,fruits=wm['species'],model_scores=[],legacy_model_scores=[],species=None,heatmap=None,view_count=0,warning=warning,identified_produce='unknown',condition_scores=None)
  if issue:return base
  if fruit=='unknown':base['reason']='Unsupported produce selected. Manual inspection required.';return base
  inputs,box=input_views(img);f=sess.run(['features'],{'image':inputs})[0]
  if f.ndim!=4 or f.shape[:2]!=(2,576) or not np.isfinite(f).all():raise ModelUnavailable('Invalid model feature tensor')
- emb=f.mean((2,3));name,score,sim,accepted,_=wide_identity(emb,wh,wm)
- source='classifier' if accepted else 'rejected';provisional=False
- detection=None
- if not accepted:
-  candidates=detect(img)
-  if candidates and candidates[0]['score']>=.65:
-   # A consistent but below-gate detection is a suggested identity, never an accepted classification.
-   detection=candidates[0];name=detection['name'];score=detection['score'];provisional=True;source='detector-candidate';sim=None
- base.update(species=dict(predicted=name if accepted or provisional else 'unknown',score=round(score,4) if accepted or provisional else None,similarity=None if sim is None or not accepted else round(sim,4),selected=fruit,mismatch=fruit!='auto' and accepted and name!=fruit,accepted=accepted,source=source,localized_box=detection['box'] if detection else None),view_count=2)
+ emb=f.mean((2,3));name,score,sim,accepted,head_agreement=wide_identity(emb,wh,wm)
+ # Always run the independent object detector, even when the broad
+ # classifier accepts. This closes the V5 early-return bypass.
+ _,policy=load_identity()
+ broad_name,broad_score,broad_accepted=name,score,accepted
+ candidates=detect(img)
+ detection=candidates[0] if candidates else None
+ name,score,sim,accepted,source,provisional=route_identity(name,score,sim,accepted,detection,policy,head_agreement)
+ base.update(species=dict(predicted=name if accepted or provisional else 'unknown',score=round(score,4) if accepted or provisional else None,similarity=None if sim is None or not accepted else round(sim,4),selected=fruit,mismatch=fruit!='auto' and (accepted or provisional) and name!=fruit,accepted=accepted,source=source,localized_box=detection['box'] if detection and detection['name']==name else None,model_disagreement=bool(detection and detection['name']!=broad_name and (broad_accepted or detection['score']>=policy['conflict_floor']))),view_count=2)
  if not accepted and not provisional:base['reason']='Produce could not be confidently identified by either recognition model. Photograph one item closer, in good light, or request manual review.';return base
  if fruit!='auto' and name!=fruit:base['species']['accepted']=False;base['reason']='Selected produce disagrees with the detected identity. Verify the photograph or selection.';return base
  sp=name
@@ -78,7 +79,7 @@ def inspect(img,fruit='auto',focus='auto'):
  if provisional:d=2
  reason=['Both views meet the validated low visible-spoilage threshold.','At least one view meets the visible-spoilage threshold.','Uncertain condition or release safeguard; inspect manually.'][d]
  if provisional:reason='Likely '+sp+' from consistent object detections. '+('Visible spoilage is suspected for this candidate. ' if specific.max()>=lim[1] else 'The condition estimate is provisional. ')+'Confirm the produce type and inspect manually.'
- elif source=='detector' and d==2:reason='Object identity accepted; the condition requires manual inspection. Detector-only identification cannot issue a fresh-looking decision.'
+ elif source=='detector':reason='Object identity accepted by the independently localized detector. '+('Visible spoilage is suspected; confirm manually.' if d==1 else 'Condition requires manual inspection; detector-only identification cannot issue a fresh-looking decision.')
  rows=[]
  for code,title,s in ([('transfer','Selected produce head',specific),('pooled','Shared condition head',pooled),('fruit',sp.title()+'-specific head',specific)] if sp in m['produce'] else [('fruit',sp.title()+'-specific head',specific)]):
   rows.append(dict(id=code,name=title,whole_spoilage=round(float(s[0]),4),close_spoilage=round(float(s[1]),4),fresh_score=round(1-float(s[0]),4),spoilage_score=round(float(s[0]),4),whole_photo_spoilage_score=round(float(s[0]),4)))
@@ -88,7 +89,7 @@ def inspect(img,fruit='auto',focus='auto'):
  cam_heads={'pooled_w':h['pooled_w'],'fruit_w':np.repeat(weight[None,:],len(FRUITS),axis=0),'scale':scale}
  heat=evidence_image(img,f[0],box,cam_heads,'apple','fruit')
  legacy=legacy_inspect(img,sp,focus)['model_scores'] if focus in ('rf','mlp','cnn') and sp in FRUITS else []
- base.update(result=['fresh-looking','visibly spoiled','uncertain'][d],confidence=round(float(1-specific.max() if d==0 else specific.max()),4) if d!=2 else None,reason=reason,model_scores=rows,legacy_model_scores=legacy,heatmap=heat,identified_produce=sp if not provisional else 'unknown',candidate_produce=sp if provisional else None,candidate_condition=('visible spoilage suspected' if specific.max()>=lim[1] else 'fresh-looking evidence' if specific.max()<=lim[0] else 'uncertain condition') if provisional else None,thresholds={'fresh_at_most':lim[0],'suspected_at_least':lim[1]},fresh_enabled=not disabled,condition_scores={'fresh_looking':round(float(1-specific.max()),4),'visible_spoilage':round(float(specific.max()),4),'basis':'maximum of the two produce-specific view scores; not physical spoilage percentage'})
+ base.update(result=['fresh-looking','visibly spoiled','uncertain'][d],confidence=round(float(1-specific.max() if d==0 else specific.max()),4) if d!=2 else None,reason=reason,model_scores=rows,legacy_model_scores=legacy,heatmap=heat,identified_produce=sp if not provisional else 'unknown',candidate_produce=sp if provisional else None,candidate_condition=('visible spoilage suspected' if specific.max()>=lim[1] else 'fresh-looking evidence' if specific.max()<=lim[0] else 'uncertain condition') if provisional else None,thresholds={'fresh_at_most':lim[0],'suspected_at_least':lim[1]},fresh_enabled=not disabled and not provisional and source!='detector',condition_scores={'fresh_looking':round(float(1-specific.max()),4),'visible_spoilage':round(float(specific.max()),4),'basis':'maximum of the two produce-specific view scores; not physical spoilage percentage'})
  return base
 
 def probe():

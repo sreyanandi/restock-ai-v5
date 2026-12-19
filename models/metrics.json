@@ -3236,6 +3236,1060 @@
           "validation": {
             "images": 4538,
             "known": 4243,
+            "correct": 3931,
+            "wrong": 46,
+            "manual_reviews": 266,
+            "unknown": 295,
+            "unknown_rejected": 294,
+            "unknown_accepted": 1,
+            "by_type": {
+              "apple": {
+                "images": 252,
+                "correct": 221,
+                "wrong": 5,
+                "review": 26
+              },
+              "banana": {
+                "images": 266,
+                "correct": 261,
+                "wrong": 0,
+                "review": 5
+              },
+              "beetroot": {
+                "images": 12,
+                "correct": 9,
+                "wrong": 0,
+                "review": 3
+              },
+              "bell pepper": {
+                "images": 143,
+                "correct": 115,
+                "wrong": 3,
+                "review": 25
+              },
+              "bitter gourd": {
+                "images": 90,
+                "correct": 90,
+                "wrong": 0,
+                "review": 0
+              },
+              "bottle gourd": {
+                "images": 95,
+                "correct": 92,
+                "wrong": 1,
+                "review": 2
+              },
+              "brinjal": {
+                "images": 102,
+                "correct": 96,
+                "wrong": 0,
+                "review": 6
+              },
+              "broccoli": {
+                "images": 97,
+                "correct": 97,
+                "wrong": 0,
+                "review": 0
+              },
+              "cabbage": {
+                "images": 112,
+                "correct": 111,
+                "wrong": 0,
+                "review": 1
+              },
+              "carrot": {
+                "images": 111,
+                "correct": 100,
+                "wrong": 1,
+                "review": 10
+              },
+              "cauliflower": {
+                "images": 111,
+                "correct": 108,
+                "wrong": 1,
+                "review": 2
+              },
+              "cherry": {
+                "images": 13,
+                "correct": 13,
+                "wrong": 0,
+                "review": 0
+              },
+              "chilli pepper": {
+                "images": 26,
+                "correct": 15,
+                "wrong": 3,
+                "review": 8
+              },
+              "corn": {
+                "images": 24,
+                "correct": 22,
+                "wrong": 0,
+                "review": 2
+              },
+              "cucumber": {
+                "images": 98,
+                "correct": 85,
+                "wrong": 2,
+                "review": 11
+              },
+              "dragon fruit": {
+                "images": 23,
+                "correct": 23,
+                "wrong": 0,
+                "review": 0
+              },
+              "garlic": {
+                "images": 15,
+                "correct": 13,
+                "wrong": 1,
+                "review": 1
+              },
+              "ginger": {
+                "images": 8,
+                "correct": 7,
+                "wrong": 0,
+                "review": 1
+              },
+              "grape": {
+                "images": 94,
+                "correct": 90,
+                "wrong": 0,
+                "review": 4
+              },
+              "green bean": {
+                "images": 94,
+                "correct": 94,
+                "wrong": 0,
+                "review": 0
+              },
+              "guava": {
+                "images": 78,
+                "correct": 77,
+                "wrong": 0,
+                "review": 1
+              },
+              "jujube": {
+                "images": 79,
+                "correct": 74,
+                "wrong": 1,
+                "review": 4
+              },
+              "kiwi": {
+                "images": 20,
+                "correct": 17,
+                "wrong": 0,
+                "review": 3
+              },
+              "lemon": {
+                "images": 228,
+                "correct": 220,
+                "wrong": 0,
+                "review": 8
+              },
+              "lettuce": {
+                "images": 13,
+                "correct": 9,
+                "wrong": 1,
+                "review": 3
+              },
+              "lime": {
+                "images": 118,
+                "correct": 118,
+                "wrong": 0,
+                "review": 0
+              },
+              "lulo": {
+                "images": 250,
+                "correct": 247,
+                "wrong": 0,
+                "review": 3
+              },
+              "mango": {
+                "images": 174,
+                "correct": 150,
+                "wrong": 2,
+                "review": 22
+              },
+              "okra": {
+                "images": 68,
+                "correct": 58,
+                "wrong": 1,
+                "review": 9
+              },
+              "onion": {
+                "images": 15,
+                "correct": 9,
+                "wrong": 2,
+                "review": 4
+              },
+              "orange": {
+                "images": 250,
+                "correct": 226,
+                "wrong": 4,
+                "review": 20
+              },
+              "papaya": {
+                "images": 91,
+                "correct": 89,
+                "wrong": 0,
+                "review": 2
+              },
+              "peach": {
+                "images": 15,
+                "correct": 15,
+                "wrong": 0,
+                "review": 0
+              },
+              "pear": {
+                "images": 14,
+                "correct": 11,
+                "wrong": 0,
+                "review": 3
+              },
+              "peas": {
+                "images": 19,
+                "correct": 13,
+                "wrong": 0,
+                "review": 6
+              },
+              "persimmon": {
+                "images": 10,
+                "correct": 10,
+                "wrong": 0,
+                "review": 0
+              },
+              "pineapple": {
+                "images": 13,
+                "correct": 9,
+                "wrong": 2,
+                "review": 2
+              },
+              "plum": {
+                "images": 26,
+                "correct": 26,
+                "wrong": 0,
+                "review": 0
+              },
+              "pomegranate": {
+                "images": 84,
+                "correct": 75,
+                "wrong": 2,
+                "review": 7
+              },
+              "potato": {
+                "images": 122,
+                "correct": 100,
+                "wrong": 4,
+                "review": 18
+              },
+              "pumpkin": {
+                "images": 95,
+                "correct": 93,
+                "wrong": 1,
+                "review": 1
+              },
+              "radish": {
+                "images": 108,
+                "correct": 98,
+                "wrong": 2,
+                "review": 8
+              },
+              "soybean": {
+                "images": 16,
+                "correct": 12,
+                "wrong": 2,
+                "review": 2
+              },
+              "spinach": {
+                "images": 14,
+                "correct": 9,
+                "wrong": 0,
+                "review": 5
+              },
+              "strawberry": {
+                "images": 153,
+                "correct": 152,
+                "wrong": 0,
+                "review": 1
+              },
+              "sweet potato": {
+                "images": 10,
+                "correct": 7,
+                "wrong": 1,
+                "review": 2
+              },
+              "tamarillo": {
+                "images": 248,
+                "correct": 243,
+                "wrong": 2,
+                "review": 3
+              },
+              "tomato": {
+                "images": 102,
+                "correct": 86,
+                "wrong": 1,
+                "review": 15
+              },
+              "turnip": {
+                "images": 13,
+                "correct": 7,
+                "wrong": 1,
+                "review": 5
+              },
+              "watermelon": {
+                "images": 11,
+                "correct": 9,
+                "wrong": 0,
+                "review": 2
+              }
+            },
+            "ensemble_only": {
+              "correct": 3942,
+              "wrong": 48,
+              "unknown_accepted": 1
+            },
+            "detector_rescues": {
+              "apple": {
+                "count": 0,
+                "correct": 0
+              },
+              "banana": {
+                "count": 0,
+                "correct": 0
+              },
+              "orange": {
+                "count": 0,
+                "correct": 0
+              },
+              "carrot": {
+                "count": 0,
+                "correct": 0
+              }
+            }
+          },
+          "test": {
+            "images": 4981,
+            "known": 4581,
+            "correct": 4230,
+            "wrong": 61,
+            "manual_reviews": 290,
+            "unknown": 400,
+            "unknown_rejected": 385,
+            "unknown_accepted": 15,
+            "by_type": {
+              "apple": {
+                "images": 251,
+                "correct": 226,
+                "wrong": 8,
+                "review": 17
+              },
+              "banana": {
+                "images": 269,
+                "correct": 260,
+                "wrong": 0,
+                "review": 9
+              },
+              "beetroot": {
+                "images": 15,
+                "correct": 12,
+                "wrong": 0,
+                "review": 3
+              },
+              "bell pepper": {
+                "images": 148,
+                "correct": 127,
+                "wrong": 3,
+                "review": 18
+              },
+              "bitter gourd": {
+                "images": 99,
+                "correct": 96,
+                "wrong": 0,
+                "review": 3
+              },
+              "bottle gourd": {
+                "images": 98,
+                "correct": 96,
+                "wrong": 0,
+                "review": 2
+              },
+              "brinjal": {
+                "images": 112,
+                "correct": 104,
+                "wrong": 1,
+                "review": 7
+              },
+              "broccoli": {
+                "images": 100,
+                "correct": 99,
+                "wrong": 0,
+                "review": 1
+              },
+              "cabbage": {
+                "images": 114,
+                "correct": 112,
+                "wrong": 2,
+                "review": 0
+              },
+              "carrot": {
+                "images": 114,
+                "correct": 103,
+                "wrong": 1,
+                "review": 10
+              },
+              "cauliflower": {
+                "images": 113,
+                "correct": 111,
+                "wrong": 0,
+                "review": 2
+              },
+              "cherry": {
+                "images": 53,
+                "correct": 53,
+                "wrong": 0,
+                "review": 0
+              },
+              "chilli pepper": {
+                "images": 34,
+                "correct": 23,
+                "wrong": 3,
+                "review": 8
+              },
+              "corn": {
+                "images": 31,
+                "correct": 30,
+                "wrong": 0,
+                "review": 1
+              },
+              "cucumber": {
+                "images": 96,
+                "correct": 82,
+                "wrong": 2,
+                "review": 12
+              },
+              "dragon fruit": {
+                "images": 106,
+                "correct": 106,
+                "wrong": 0,
+                "review": 0
+              },
+              "garlic": {
+                "images": 16,
+                "correct": 14,
+                "wrong": 1,
+                "review": 1
+              },
+              "ginger": {
+                "images": 15,
+                "correct": 11,
+                "wrong": 2,
+                "review": 2
+              },
+              "grape": {
+                "images": 102,
+                "correct": 100,
+                "wrong": 0,
+                "review": 2
+              },
+              "green bean": {
+                "images": 99,
+                "correct": 98,
+                "wrong": 0,
+                "review": 1
+              },
+              "guava": {
+                "images": 78,
+                "correct": 76,
+                "wrong": 0,
+                "review": 2
+              },
+              "jujube": {
+                "images": 79,
+                "correct": 62,
+                "wrong": 0,
+                "review": 17
+              },
+              "kiwi": {
+                "images": 15,
+                "correct": 13,
+                "wrong": 0,
+                "review": 2
+              },
+              "lemon": {
+                "images": 241,
+                "correct": 230,
+                "wrong": 3,
+                "review": 8
+              },
+              "lettuce": {
+                "images": 19,
+                "correct": 17,
+                "wrong": 0,
+                "review": 2
+              },
+              "lime": {
+                "images": 109,
+                "correct": 109,
+                "wrong": 0,
+                "review": 0
+              },
+              "lulo": {
+                "images": 223,
+                "correct": 218,
+                "wrong": 0,
+                "review": 5
+              },
+              "mango": {
+                "images": 176,
+                "correct": 150,
+                "wrong": 8,
+                "review": 18
+              },
+              "okra": {
+                "images": 98,
+                "correct": 86,
+                "wrong": 0,
+                "review": 12
+              },
+              "onion": {
+                "images": 19,
+                "correct": 12,
+                "wrong": 3,
+                "review": 4
+              },
+              "orange": {
+                "images": 256,
+                "correct": 230,
+                "wrong": 7,
+                "review": 19
+              },
+              "papaya": {
+                "images": 100,
+                "correct": 99,
+                "wrong": 0,
+                "review": 1
+              },
+              "peach": {
+                "images": 44,
+                "correct": 44,
+                "wrong": 0,
+                "review": 0
+              },
+              "pear": {
+                "images": 16,
+                "correct": 12,
+                "wrong": 0,
+                "review": 4
+              },
+              "peas": {
+                "images": 18,
+                "correct": 13,
+                "wrong": 1,
+                "review": 4
+              },
+              "persimmon": {
+                "images": 15,
+                "correct": 15,
+                "wrong": 0,
+                "review": 0
+              },
+              "pineapple": {
+                "images": 18,
+                "correct": 16,
+                "wrong": 0,
+                "review": 2
+              },
+              "plum": {
+                "images": 39,
+                "correct": 39,
+                "wrong": 0,
+                "review": 0
+              },
+              "pomegranate": {
+                "images": 89,
+                "correct": 77,
+                "wrong": 0,
+                "review": 12
+              },
+              "potato": {
+                "images": 121,
+                "correct": 97,
+                "wrong": 4,
+                "review": 20
+              },
+              "pumpkin": {
+                "images": 98,
+                "correct": 95,
+                "wrong": 0,
+                "review": 3
+              },
+              "radish": {
+                "images": 116,
+                "correct": 107,
+                "wrong": 1,
+                "review": 8
+              },
+              "soybean": {
+                "images": 19,
+                "correct": 12,
+                "wrong": 0,
+                "review": 7
+              },
+              "spinach": {
+                "images": 26,
+                "correct": 18,
+                "wrong": 0,
+                "review": 8
+              },
+              "strawberry": {
+                "images": 154,
+                "correct": 152,
+                "wrong": 0,
+                "review": 2
+              },
+              "sweet potato": {
+                "images": 13,
+                "correct": 9,
+                "wrong": 1,
+                "review": 3
+              },
+              "tamarillo": {
+                "images": 254,
+                "correct": 245,
+                "wrong": 0,
+                "review": 9
+              },
+              "tomato": {
+                "images": 104,
+                "correct": 82,
+                "wrong": 8,
+                "review": 14
+              },
+              "turnip": {
+                "images": 16,
+                "correct": 12,
+                "wrong": 1,
+                "review": 3
+              },
+              "watermelon": {
+                "images": 23,
+                "correct": 20,
+                "wrong": 1,
+                "review": 2
+              }
+            },
+            "ensemble_only": {
+              "correct": 4236,
+              "wrong": 62,
+              "unknown_accepted": 15
+            },
+            "detector_rescues": {
+              "apple": {
+                "count": 0,
+                "correct": 0
+              },
+              "banana": {
+                "count": 0,
+                "correct": 0
+              },
+              "orange": {
+                "count": 0,
+                "correct": 0
+              },
+              "carrot": {
+                "count": 0,
+                "correct": 0
+              }
+            }
+          },
+          "external": {
+            "images": 677,
+            "known": 677,
+            "correct": 649,
+            "wrong": 5,
+            "manual_reviews": 23,
+            "unknown": 0,
+            "unknown_rejected": 0,
+            "unknown_accepted": 0,
+            "by_type": {
+              "apple": {
+                "images": 300,
+                "correct": 287,
+                "wrong": 3,
+                "review": 10
+              },
+              "banana": {
+                "images": 167,
+                "correct": 166,
+                "wrong": 0,
+                "review": 1
+              },
+              "orange": {
+                "images": 210,
+                "correct": 196,
+                "wrong": 2,
+                "review": 12
+              }
+            },
+            "ensemble_only": {
+              "correct": 649,
+              "wrong": 5,
+              "unknown_accepted": 0
+            },
+            "detector_rescues": {
+              "apple": {
+                "count": 0,
+                "correct": 0
+              },
+              "banana": {
+                "count": 0,
+                "correct": 0
+              },
+              "orange": {
+                "count": 0,
+                "correct": 0
+              },
+              "carrot": {
+                "count": 0,
+                "correct": 0
+              }
+            }
+          }
+        },
+        "artifact_sha256": "192fe6e5ced4574d595df6573011ab1216a0b75be4b942ad4e9e03f4da8393a6",
+        "runtime_evaluation": {
+          "method": "deterministic stratified sample of actual held-out photos, five per identity plus five per condition label where available, 30 unknown objects",
+          "totals": {
+            "images": 450,
+            "identity_correct": 393,
+            "condition_labelled": 257,
+            "condition_correct": 167,
+            "condition_review": 81,
+            "condition_wrong": 9,
+            "identity_review": 41,
+            "provisional": 13,
+            "identity_wrong": 16,
+            "unknown_accepted": 1
+          },
+          "by_type": {
+            "apple": {
+              "images": 15,
+              "identity_correct": 14,
+              "condition_labelled": 14,
+              "condition_correct": 11,
+              "condition_review": 2,
+              "condition_wrong": 1,
+              "identity_review": 1
+            },
+            "banana": {
+              "images": 15,
+              "identity_correct": 14,
+              "condition_labelled": 14,
+              "condition_correct": 11,
+              "identity_review": 1,
+              "condition_review": 3
+            },
+            "beetroot": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_review": 1,
+              "provisional": 1
+            },
+            "bell pepper": {
+              "images": 15,
+              "identity_wrong": 1,
+              "condition_labelled": 15,
+              "condition_wrong": 1,
+              "identity_correct": 14,
+              "condition_correct": 14
+            },
+            "bitter gourd": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "bottle gourd": {
+              "images": 5,
+              "identity_review": 1,
+              "identity_correct": 4
+            },
+            "brinjal": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "broccoli": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "cabbage": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "carrot": {
+              "images": 15,
+              "identity_correct": 13,
+              "condition_labelled": 15,
+              "condition_review": 8,
+              "condition_correct": 6,
+              "identity_wrong": 1,
+              "condition_wrong": 1,
+              "identity_review": 1
+            },
+            "cauliflower": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "cherry": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "chilli pepper": {
+              "images": 5,
+              "identity_correct": 2,
+              "identity_wrong": 1,
+              "identity_review": 2
+            },
+            "corn": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "cucumber": {
+              "images": 15,
+              "identity_correct": 14,
+              "condition_labelled": 15,
+              "condition_correct": 14,
+              "identity_wrong": 1,
+              "condition_wrong": 1
+            },
+            "dragon fruit": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "garlic": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "ginger": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_wrong": 1
+            },
+            "grape": {
+              "images": 15,
+              "identity_review": 1,
+              "identity_correct": 14,
+              "condition_labelled": 13,
+              "condition_correct": 12,
+              "condition_review": 1
+            },
+            "green bean": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "guava": {
+              "images": 15,
+              "identity_correct": 15,
+              "condition_labelled": 15,
+              "condition_correct": 15
+            },
+            "jujube": {
+              "images": 15,
+              "identity_correct": 10,
+              "condition_labelled": 15,
+              "condition_correct": 9,
+              "identity_review": 5,
+              "provisional": 3,
+              "condition_review": 6
+            },
+            "kiwi": {
+              "images": 5,
+              "identity_review": 2,
+              "identity_correct": 3
+            },
+            "lemon": {
+              "images": 15,
+              "identity_correct": 15,
+              "condition_labelled": 14,
+              "condition_correct": 8,
+              "condition_review": 5,
+              "condition_wrong": 1
+            },
+            "lettuce": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "lime": {
+              "images": 5,
+              "identity_correct": 5,
+              "condition_labelled": 5,
+              "condition_review": 5
+            },
+            "lulo": {
+              "images": 15,
+              "identity_correct": 14,
+              "condition_labelled": 15,
+              "condition_review": 10,
+              "condition_correct": 5,
+              "identity_review": 1
+            },
+            "mango": {
+              "images": 15,
+              "identity_correct": 13,
+              "condition_labelled": 15,
+              "condition_correct": 12,
+              "identity_review": 2,
+              "provisional": 1,
+              "condition_review": 3
+            },
+            "okra": {
+              "images": 5,
+              "identity_correct": 5,
+              "condition_labelled": 5,
+              "condition_review": 5
+            },
+            "onion": {
+              "images": 5,
+              "identity_correct": 2,
+              "identity_wrong": 1,
+              "identity_review": 2,
+              "provisional": 1
+            },
+            "orange": {
+              "images": 15,
+              "identity_correct": 10,
+              "condition_labelled": 14,
+              "condition_correct": 8,
+              "identity_wrong": 3,
+              "condition_review": 6,
+              "identity_review": 2,
+              "provisional": 1
+            },
+            "papaya": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "peach": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "pear": {
+              "images": 5,
+              "identity_correct": 3,
+              "identity_review": 2,
+              "provisional": 1
+            },
+            "peas": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_review": 1
+            },
+            "persimmon": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "pineapple": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_review": 1
+            },
+            "plum": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "pomegranate": {
+              "images": 15,
+              "identity_correct": 11,
+              "condition_labelled": 14,
+              "condition_correct": 10,
+              "identity_review": 4,
+              "provisional": 3,
+              "condition_review": 4
+            },
+            "potato": {
+              "images": 15,
+              "identity_wrong": 1,
+              "condition_labelled": 15,
+              "condition_wrong": 1,
+              "identity_correct": 12,
+              "condition_review": 14,
+              "identity_review": 2
+            },
+            "pumpkin": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_review": 1
+            },
+            "radish": {
+              "images": 5,
+              "identity_correct": 5
+            },
+            "soybean": {
+              "images": 5,
+              "identity_correct": 3,
+              "identity_review": 2
+            },
+            "spinach": {
+              "images": 5,
+              "identity_correct": 3,
+              "identity_review": 2
+            },
+            "strawberry": {
+              "images": 15,
+              "identity_correct": 15,
+              "condition_labelled": 15,
+              "condition_correct": 15
+            },
+            "sweet potato": {
+              "images": 5,
+              "identity_review": 1,
+              "provisional": 1,
+              "identity_correct": 3,
+              "identity_wrong": 1
+            },
+            "tamarillo": {
+              "images": 15,
+              "identity_correct": 15,
+              "condition_labelled": 15,
+              "condition_correct": 9,
+              "condition_review": 6
+            },
+            "tomato": {
+              "images": 15,
+              "identity_correct": 9,
+              "condition_labelled": 14,
+              "condition_correct": 8,
+              "identity_review": 3,
+              "condition_review": 3,
+              "identity_wrong": 3,
+              "condition_wrong": 3,
+              "provisional": 1
+            },
+            "turnip": {
+              "images": 5,
+              "identity_correct": 4,
+              "identity_wrong": 1
+            },
+            "unknown": {
+              "images": 30,
+              "identity_correct": 29,
+              "identity_wrong": 1,
+              "unknown_accepted": 1
+            },
+            "watermelon": {
+              "images": 5,
+              "identity_correct": 5
+            }
+          }
+        },
+        "release_safeguards": [
+          "Automatic fresh-looking outcomes require original narrow identity classifier agreement",
+          "Potato fresh-looking decisions suppressed after runtime validation failure",
+          "New condition heads cannot issue fresh-looking decisions"
+        ],
+        "prior_v5_identity_evaluation": {
+          "validation": {
+            "images": 4538,
+            "known": 4243,
             "correct": 3924,
             "wrong": 80,
             "manual_reviews": 239,
@@ -4477,8 +5531,30 @@
             }
           }
         },
-        "artifact_sha256": "192fe6e5ced4574d595df6573011ab1216a0b75be4b942ad4e9e03f4da8393a6",
-        "runtime_evaluation": {
+        "identity_ensemble": {
+          "version": "5.1.0",
+          "fit_count": 13467,
+          "policy": {
+            "weight": 0.5,
+            "confidence": 0.65,
+            "similarity": 0.35,
+            "margin": 0.05,
+            "heads_agree": false,
+            "detector_thresholds": {
+              "apple": 1.01,
+              "banana": 1.01,
+              "orange": 1.01,
+              "carrot": 1.01
+            },
+            "conflict_floor": 0.65,
+            "protect_confidence": 0.75,
+            "version": "5.1.0",
+            "mlp_sha256": "5ea0b57a91962c2316e31091c29c25667e9c5ad7076b4d62b57bc57fcbbf2224",
+            "linear_sha256": "192fe6e5ced4574d595df6573011ab1216a0b75be4b942ad4e9e03f4da8393a6",
+            "fit_count": 13467
+          }
+        },
+        "prior_v5_runtime_evaluation": {
           "method": "deterministic stratified sample of actual held-out photos, five per identity plus five per condition label where available, 30 unknown objects",
           "totals": {
             "images": 450,
@@ -4791,12 +5867,7 @@
               "identity_correct": 5
             }
           }
-        },
-        "release_safeguards": [
-          "Automatic fresh-looking outcomes require original narrow identity classifier agreement",
-          "Potato fresh-looking decisions suppressed after runtime validation failure",
-          "New condition heads cannot issue fresh-looking decisions"
-        ]
+        }
       }
     }
   }

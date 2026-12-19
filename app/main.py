@@ -14,7 +14,7 @@ from .operations import hash_token,rate_limit,invite,partner,notify,enqueue,emai
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from urllib.parse import urlsplit
-app=FastAPI(title='ReStock AI',version='5.0.0',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
+app=FastAPI(title='ReStock AI',version='5.1.0',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
 if PRODUCTION:app.add_middleware(TrustedHostMiddleware,allowed_hosts=[urlsplit(ORIGIN).hostname,'localhost','127.0.0.1'])
 init()
 COOKIE='restock_session'
@@ -140,7 +140,7 @@ def health():
     try:
         with connect() as c:one(c,'SELECT 1 AS ready')
     except Exception:return JSONResponse({'status':'unavailable'},503)
-    return {'status':'ok','database':'postgresql' if IS_PG else 'sqlite','forecast_model':(ROOT/'models'/'forecast.joblib').exists(),'vision_model':all((ROOT/'models'/name).is_file() for name in ('vision.joblib','vision_rf.joblib','vision_cnn.npz','vision_transfer.onnx','vision_transfer_heads.npz','vision_transfer_meta.json','vision_wide_heads.npz','vision_wide_meta.json','vision_produce_heads.npz','vision_produce_meta.json','vision_detector.onnx')),'ocr':bool(shutil.which('tesseract'))}
+    return {'status':'ok','database':'postgresql' if IS_PG else 'sqlite','forecast_model':(ROOT/'models'/'forecast.joblib').exists(),'vision_model':all((ROOT/'models'/name).is_file() for name in ('vision.joblib','vision_rf.joblib','vision_cnn.npz','vision_transfer.onnx','vision_transfer_heads.npz','vision_transfer_meta.json','vision_identity_mlp.npz','vision_identity_policy.json','vision_wide_heads.npz','vision_wide_meta.json','vision_produce_heads.npz','vision_produce_meta.json','vision_detector.onnx')),'ocr':bool(shutil.which('tesseract'))}
 @app.get('/api/public-config')
 def public_config():return {'production':PRODUCTION,'demo_enabled':not DEMO_DISABLED,'registration':REGISTRATION,'verification_available':SMTP_ENABLED}
 def productlist(c,u):

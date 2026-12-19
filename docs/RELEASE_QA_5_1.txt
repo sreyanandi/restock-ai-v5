@@ -1,0 +1,79 @@
+ReStock AI 5.1.0 release QA
+
+ok
+
+----------------------------------------------------------------------
+Ran 38 tests in 7.438s
+
+OK
+NumPy CNN reproduced original held-out confusion matrix: [[44, 4], [5, 43]]
+Consensus original holdout: {'images': 96, 'matrix': [[6, 0, 42], [0, 39, 9]], 'coverage': 0.4688, 'accuracy_among_decided': 1.0, 'correct_decisions': 45, 'abstentions': 51, 'spoiled_misclassified_fresh': 0, 'spoiled_total': 48}
+
+Actual private photo regression (20 correlated crops/variants, not independent photos):
+{'case': 'reported screenshot crop', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9909, 'score': 0.8483}
+{'case': 'apple-full.jpg', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9702, 'score': 0.8417}
+{'case': 'apple-user-crop.jpg', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9271, 'score': 0.7149}
+{'case': 'resize 160', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9822, 'score': 0.8531}
+{'case': 'resize 240', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.991, 'score': 0.8468}
+{'case': 'resize 320', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9897, 'score': 0.8468}
+{'case': 'resize 480', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9888, 'score': 0.8486}
+{'case': 'resize 720', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9903, 'score': 0.8496}
+{'case': 'resize 1024', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9908, 'score': 0.8494}
+{'case': 'jpeg 45', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9623, 'score': 0.7928}
+{'case': 'jpeg 60', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9918, 'score': 0.8307}
+{'case': 'jpeg 75', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9896, 'score': 0.8125}
+{'case': 'jpeg 90', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9827, 'score': 0.8435}
+{'case': 'jpeg 95', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9834, 'score': 0.8404}
+{'case': 'crop 1 px', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9894, 'score': 0.8524}
+{'case': 'crop 3 px', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9888, 'score': 0.8524}
+{'case': 'crop 5 px', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9904, 'score': 0.8525}
+{'case': 'crop 8 px', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9889, 'score': 0.8517}
+{'case': 'brightness 0.85', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9898, 'score': 0.846}
+{'case': 'brightness 1.15', 'accepted': 'unknown', 'predicted': 'apple', 'candidate': 'apple', 'result': 'uncertain', 'spoilage': 0.9939, 'score': 0.8537}
+
+Validation-selected classifier policy and reused held-out counts:
+selected (3790, 3931, -46, -1) {'weight': 0.5, 'confidence': 0.65, 'similarity': 0.35, 'margin': 0.05, 'heads_agree': False, 'detector_thresholds': {'apple': 1.01, 'banana': 1.01, 'orange': 1.01, 'carrot': 1.01}, 'conflict_floor': 0.65, 'protect_confidence': 0.75}
+validation {'images': 4538, 'known': 4243, 'correct': 3931, 'wrong': 46, 'manual_reviews': 266, 'unknown': 295, 'unknown_rejected': 294, 'unknown_accepted': 1, 'ensemble_only': {'correct': 3942, 'wrong': 48, 'unknown_accepted': 1}, 'detector_rescues': {'apple': {'count': 0, 'correct': 0}, 'banana': {'count': 0, 'correct': 0}, 'orange': {'count': 0, 'correct': 0}, 'carrot': {'count': 0, 'correct': 0}}}
+test {'images': 4981, 'known': 4581, 'correct': 4230, 'wrong': 61, 'manual_reviews': 290, 'unknown': 400, 'unknown_rejected': 385, 'unknown_accepted': 15, 'ensemble_only': {'correct': 4236, 'wrong': 62, 'unknown_accepted': 15}, 'detector_rescues': {'apple': {'count': 0, 'correct': 0}, 'banana': {'count': 0, 'correct': 0}, 'orange': {'count': 0, 'correct': 0}, 'carrot': {'count': 0, 'correct': 0}}}
+external {'images': 677, 'known': 677, 'correct': 649, 'wrong': 5, 'manual_reviews': 23, 'unknown': 0, 'unknown_rejected': 0, 'unknown_accepted': 0, 'ensemble_only': {'correct': 649, 'wrong': 5, 'unknown_accepted': 0}, 'detector_rescues': {'apple': {'count': 0, 'correct': 0}, 'banana': {'count': 0, 'correct': 0}, 'orange': {'count': 0, 'correct': 0}, 'carrot': {'count': 0, 'correct': 0}}}
+
+Stratified actual runtime 450 photos:
+{"images": 450, "identity_correct": 393, "condition_labelled": 257, "condition_correct": 167, "condition_review": 81, "condition_wrong": 9, "identity_review": 41, "provisional": 13, "identity_wrong": 16, "unknown_accepted": 1}
+
+Desktop/mobile browser smoke including reported photo upload:
+Inventory OK
+Sales & Billing OK
+Demand Forecast OK
+Restock Planner OK
+Freshness Scanner OK
+Label Scanner OK
+Expiry & Waste OK
+Smart Discounts OK
+ReStock Copilot OK
+Supplier Hub OK
+Food Donations OK
+Reports OK
+Model Lab OK
+Team & Activity OK
+Business Operations OK
+Notifications OK
+Freshness Scanner: V5.1 identity and condition head and CAM, unchanged result across focus selection, and result rendering passed
+Private reported photo browser upload: likely apple, visible spoilage suspected
+Basket checkout UI passed
+Desktop/mobile navigation and create-product smoke passed
+
+Business browser acceptance:
+PASS: real-account registration
+PASS: product create/edit, batch receipt, physical count
+PASS: single sale, FEFO basket, actual totals and receipt
+PASS: CSV import, 7-day forecast, restock view, markdown and waste
+PASS: supplier, PO, private partner acceptance, receipt, donation handover
+PASS: Tesseract OCR browser image upload and date candidates
+PASS: grounded copilot, CSV download, notification read, model metrics
+PASS: new branch, branch switch/isolation, integration key, staff onboarding
+PASS: employee sign-in, role-appropriate controls, self-service password change
+ALL BUSINESS BROWSER WORKFLOWS PASSED
+
+Actual reported-photo FastAPI multipart endpoint HTTP 200; candidate apple, visible-spoilage score 0.9909. Model-health status ok, 5.1.0 produce-4, mlp/rf/cnn/forecast/transfer all true. Local peak RSS 235.9 MB.
+
+Python release checks and JavaScript syntax passed. No new deployment, managed PostgreSQL or provider email testing executed for this release. No guarantee of universal identification or field accuracy.

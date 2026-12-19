@@ -38,7 +38,17 @@ with tempfile.TemporaryDirectory() as td:
    page.get_by_role('button',name='Analyze image').click()
    page.get_by_text('Two-view model scores').wait_for(timeout=25000)
    assert page.locator('#vision-result h2').inner_text()==outcome
-   print('Freshness Scanner: V4 identity and condition head and CAM, unchanged result across focus selection, and result rendering passed',flush=True)
+   print('Freshness Scanner: V5.1 identity and condition head and CAM, unchanged result across focus selection, and result rendering passed',flush=True)
+   # Optional private regression crop supplied by operator; no photo bundled.
+   private_fixture=os.getenv('RESTOCK_REPORTED_PHOTO')
+   if private_fixture:
+    page.locator('#vision-focus').select_option('auto')
+    page.locator('#vision-file').set_input_files(private_fixture)
+    page.get_by_role('button',name='Analyze image').click()
+    page.get_by_text('Likely apple — visible spoilage suspected',exact=True).wait_for(timeout=25000)
+    assert 'Likely apple (confirm type)' in page.locator('#vision-result').inner_text()
+    assert 'Visible-spoilage evidence:' in page.locator('#vision-result').inner_text()
+    print('Private reported photo browser upload: likely apple, visible spoilage suspected',flush=True)
    page.locator('.nav-button').filter(has_text='Inventory').click();page.get_by_text('Add product',exact=False).first.click();page.locator('#f-sku').fill('UI-TEST');page.locator('#f-name').fill('UI Test Product');page.locator('#f-category').fill('Pantry');page.locator('#f-cost').fill('20');page.locator('#f-price').fill('30');page.get_by_role('button',name='Save product').click();page.get_by_text('UI Test Product').wait_for(timeout=15000)
    page.locator('.nav-button').filter(has_text='Sales & Billing').click();page.get_by_text('Retail basket',exact=False).first.click();page.locator('#basket-lines select').first.select_option(index=1);page.get_by_role('button',name='Complete basket').click();page.get_by_text('Sales record #',exact=False).wait_for(timeout=15000);page.get_by_role('button',name='Done').click()
    print('Basket checkout UI passed',flush=True)
