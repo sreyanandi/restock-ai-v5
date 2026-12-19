@@ -1,111 +1,219 @@
-# ReStock AI 5.2.0 — Spatial recognition and freshness
+# **ReStock AI**
 
-**Start here:** [V5.2 freshness correction and validation](docs/SPATIAL_5_2.md) · [V5 datasets and class list](docs/WIDE_5.md). [Deployment instructions](START_HERE.md). All prior business modules and Neo-Brutalist design retained; 50 identity types, 17 condition-trained types, CPU-only inference. Earlier scanner benchmarks below are historical. No retraining required.
+**Intelligent retail inventory management and food waste reduction**
 
-# ReStock AI — Cloud & Student Edition 2.1
+ReStock AI is a full-stack retail management platform designed for grocery stores, produce retailers and small supermarkets. It combines everyday inventory operations with demand forecasting, computer vision and decision-support tools to help retailers plan purchases, identify waste risks and manage perishable stock.
 
-Read [START_HERE.md](START_HERE.md) first. Release 2.1.1 targets GitHub, Render, Neon and Brevo. See docs/cloud-all-test-results.txt for the eleven local checks. Cloud integration tests run separately in GitHub Actions.
+The application supports multiple businesses and branches, with a responsive web interface and cloud deployment configuration. AI inference runs on the application's CPU, without an external paid AI API.
 
-New in 2.x: PostgreSQL, business/branch isolation, branch switching, staff invitations, verified public registration and recovery, stock counts and day closure, atomic POS baskets and idempotent integrations, supplier/NGO response links, durable outbox and notifications, branch-trained Ridge challenger, NumPy CNN inference, cloud-worker configuration, backup/migration scripts. The existing application workflows and original UI remain. No GPU or paid model API is needed. The separate PyTorch training scripts are optional.
+**Release:** 5.2.0 | **Deployment:** Docker, Render, Neon PostgreSQL
 
-The following legacy local-development guide is retained for training and offline testing; use the cloud guide for deployment. The CNN now works even without PyTorch, and supplier/NGO links are available in the live system. Do not expose the local SQLite setup publicly.
+**Live application:** [ReStock AI](https://restock-ai-v5.onrender.com/)
 
-# ReStock AI — Retail, reimagined.
+[![ReStock AI dashboard](<img width="1887" height="904" alt="Screenshot 2026-12-19 205348" src="https://github.com/user-attachments/assets/b16ee117-b9b9-4575-855a-5ce925e2f57f" />
+)](docs/dashboard-preview.png)
 
-A full-stack, local-first retail decision-support application. Original cream/pink/green/blue Neo-Brutalist interface inspired by the provided visual direction. **No paid API key, cloud database, Node installation, or GPU is required for the base app.** The database and models are local. This is a runnable pilot-quality engineering project, not an audited commercial service or automatic food safety system.
+## **Contents**
 
-## Quick start (Windows 10/11 + PowerShell)
+- [Features](#features)
+- [Technology stack](#technology-stack)
+- [System architecture](#system-architecture)
+- [AI and machine learning](#ai-and-machine-learning)
+- [Model evaluation](#model-evaluation)
+- [Run locally](#run-locally)
+- [Cloud deployment](#cloud-deployment)
+- [Repository structure](#repository-structure)
+- [Testing](#testing)
+- [Intended use and limitations](#intended-use-and-limitations)
+- [Data attribution](#data-attribution)
 
-1. Extract this ZIP. Open the ReStockAI folder in VS Code. Open a PowerShell terminal.
-2. Install Python 3.12 64-bit if not already installed. In the terminal run:
-    
-    ```powershell
-    python --version
-    python -m venv .venv
-    .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-    $env:OPENBLAS_NUM_THREADS = "2"
-    $env:OMP_NUM_THREADS = "2"
-    .\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
-    ```
-    
-3. Open http://127.0.0.1:8000 in Chrome/Edge. Select **Explore live demo** for a separate fictional store, or **Create a store** for your real business. Each demo creates a fresh private workspace. Real registration starts empty; no demo rows are copied.
-4. For OCR, install Tesseract 5 for Windows from a trusted distribution and add the installation directory to PATH. Restart VS Code, run `tesseract --version`. OCR does not need an API key. All other modules work without Tesseract.
-5. Optional genuine compact CNN inference: run
-    ```powershell
-    .\.venv\Scripts\python.exe -m pip install -r requirements-neural.txt
-    ```
-    The scanner runs the compact CNN through NumPy alongside RF and MLP, regardless of the diagnostic model selected. PyTorch is needed only for retraining. The LSTM model is an evaluated benchmark candidate, not the production forecast engine.
-6. To restart later, simply run the same uvicorn command; do not reinstall dependencies or delete runtime/restock.db. Alternatively run `powershell -ExecutionPolicy Bypass -File .\start.ps1` (only if you trust the supplied script). It creates the venv and installs packages automatically.
+---
 
-macOS/Linux: `bash start.sh`. Docker option: `docker compose up --build` then open the same URL. Docker base includes OCR and MLP inference; add PyTorch for optional CNN. The API docs are at http://127.0.0.1:8000/docs.
+## **Features**
 
-## Recommended demonstration
+| Module | What it does |
+| --- | --- |
+| Inventory management | Maintains products, SKUs, stock quantities, batches, shelf life, expiry dates and physical stock adjustments. |
+| Sales and billing | Records sales and transactional stock deductions using first-expiry-first-out (FEFO) allocation. |
+| Demand forecasting | Uses historical sales to estimate upcoming demand and compares trained models with simple baselines. |
+| Restock planner | Recommends order quantities using forecast demand, lead times, safety stock, pending orders and shelf-life constraints. |
+| Freshness scanner | Identifies supported fruits and vegetables, evaluates visible condition for trained types and flags uncertain images for review. |
+| Label scanner | Uses Tesseract OCR to extract text and candidate expiry dates from product labels for manual confirmation. |
+| Expiry and waste management | Highlights near-expiry batches, estimates unsold stock risk and records actual waste. |
+| Smart discounts | Suggests controlled markdowns to reduce potential waste while protecting margins. |
+| Supplier management | Handles suppliers, purchase orders, order responses and batch receipt. |
+| Food donations | Coordinates surplus-stock donation planning and confirmed handover to vetted recipients. |
+| ReStock Copilot | Answers supported questions about stock, revenue, expiry and ordering from authorized business records. |
+| Reports and administration | Provides dashboards, CSV exports, notifications, branch management, staff roles and activity records. |
 
-1. Explore Overview, Inventory, Demand Forecast, Restock Planner, Expiry & Waste, Model Lab.
-2. Add a product with a SKU, correct unit, purchase/selling price, lead time, safety stock and shelf life.
-3. Receive two lots with differing future expiry dates. Record a sale; FEFO allocates earliest valid stock and uses approved batch prices. Expiry date is treated as blocked starting that local calendar date.
-4. Import actual completed daily sales by `sku,date,quantity`. Existing imported totals replace duplicates from prior imports; same-file duplicates are rejected. Historical import **does not** change stock or create revenue. Include explicit zeros, because missing dates are unknown. Import yesterday and at least six preceding consecutive daily totals. For neural transfer forecast use at least 28 days.
-5. Generate forecasts; review projected demand and shelf-life-aware order quantities. Add supplier, create purchase order, receive against a batch; no live supplier message is sent.
-6. Upload a supported fruit photograph in Freshness Scanner. Sample photos are in data/vision_samples. Compare MLP and optional CNN (not a food safety determination).
-7. Upload a label photograph to OCR, verify extracted text/date, manually receive into stock.
-8. Review near-expiry items and approve markdowns after manual inspection. Record actual waste. Plan eligible donation with a vetted partner; confirm actual handover to deduct stock.
-9. Ask Copilot questions about stock, revenue, expiry and ordering; responses come from authorized database queries. Export inventory/sales/history/waste as CSV. Add employee; employee cannot modify catalog, approve markdowns, create purchases, view audit, or add staff.
+## **Technology stack**
 
-## What is actually included
+| Layer | Technology |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript; responsive Neo-Brutalist interface |
+| Backend | Python 3.12, FastAPI, Uvicorn, REST APIs |
+| Database | PostgreSQL for cloud deployment; SQLite for local development |
+| Machine learning | Scikit-learn, NumPy, Pandas, Ridge regression, MLP, forecasting baselines |
+| Deep learning and vision | MobileNetV3-Small transfer learning, YOLOX, neural classifiers, ONNX Runtime |
+| OCR | Tesseract, Pillow |
+| Infrastructure | Docker, Render, Neon, Brevo, GitHub Actions |
 
-| Module | Implementation |
-|---|---|
-| Auth and multi-tenant store isolation | salted scrypt passwords; opaque hashed sessions, HttpOnly/SameSite cookies, same-origin checks, basic in-process auth throttling |
-| Inventory / billing | product and batch CRUD (catalog edit, immutable receipt history), FEFO, transactional stock decrements, actual sale revenue/gross profit, waste ledger |
-| Forecasts | genuine pre-trained 3-hidden-layer MLP selected over 7-day mean / random forest / gradient boosting by MAE; 7-day moving-average fallback; chronological data checks |
-| Deep learning comparisons | trained compact 3-convolution-layer CNN, deep image MLP, trained LSTM forecast benchmark; image random forest benchmark |
-| Restocking | projected sales, safety stock, inbound purchase orders, shelf-life cap; recommendations require approval |
-| Waste & discounts | projected unsold quantity using FEFO and sales forecast; risk share is percentage of quantity, not probability; conservative rule-based margin floor |
-| Vision | 8 supported fruit types, MLP, Random Forest or optional CNN; uncertainty below score threshold; scans persisted |
-| OCR | real local Tesseract executable, extracted text/date candidates, manual confirmation |
-| Suppliers | purchase order workflow / receiving / cancellation, supplier lead times |
-| Donations | manually vetted recipients, plan and confirm handover, no public NGO marketplace |
-| Copilot | grounded natural-language intent routing; not a generative LLM |
-| Analytics / reports | computed actual data, CSV exports, notifications panel via expiring batches, activity audit |
-| Model Lab | real training metrics, dataset provenance and limitations; trained artifacts bundled |
+## **System architecture**
 
-## What is not claimed
+```mermaid
+flowchart TD
+    UI["Responsive web interface"] --> API["FastAPI backend"]
+    API --> AUTH["Authentication and business operations"]
+    AUTH --> DB[("PostgreSQL / SQLite")]
+    API --> FORECAST["Forecasting and restock logic"]
+    FORECAST --> DB
+    API --> VISION["Produce identification and visual condition"]
+    VISION --> MODELS["ONNX and trained model artifacts"]
+    API --> OCR["Tesseract OCR"]
+    API --> MAIL["Transactional email and notifications"]
+```
 
-No real Indian retailer has validated the application. No live national prices, guarantees of predictive accuracy, food-safety certification, external POS/payment/billing tax compliance, online donation partner marketplace, supplier-facing portal, WhatsApp/email messages, PostgreSQL migration, cloud credentials or autonomous price changes are included. A single-organization store is the operational unit (multiple organizations isolated), not multi-location chain logistics. SQLite is intentional for local pilot and portability; before chain deployment, use PostgreSQL, migrations, external job scheduling, rate limiting and an audited HTTPS configuration. Copilot is intent-based instead of an LLM so it works without fees and never invents figures. The waste forecast and markdown logic are deterministic decisions based on forecasts, not separately trained waste/price elasticity models. Accurate retailer-specific waste/discount labels are needed for valid supervised training. The RF image benchmark outscored both neural models in this small split. Since v2.2.0, all three models execute for each usable photograph, and disagreement or low scores require manual review. The selection only highlights diagnostic scores. The score is not a calibrated safety probability.
+The backend handles authentication, business and branch isolation, transactions and inference. Trained artifacts are bundled with the project; training frameworks and paid inference services are not required to start the application.
 
-## Data and research
+## **AI and machine learning**
 
-- 61,150 real published FreshRetailNet-50K observations across 681 contiguous store-product series; 18,988 training and 5,456 held-out target observations. Test days with annotated stockout hours are excluded. History may include censored sales. Models predict **observed sales**, not true unconstrained demand. LSTM comparison uses same split.
-- 384 actual raw fruit photographs from AgML, stratified 288/96 training-test split, exact image hash deduplication. CNN uses inner validation checkpoint. Related captures could cross split; no testing in uncontrolled real stores. See `data/ATTRIBUTION.md`.
-- `models/metrics.json` contains measured results, not fabricated metrics. Forecast model artifacts selected based on held-out MAE; report selection bias accordingly. The 7-day recursive forecast is not separately validated by these one-step metrics.
-- `data/retail_benchmark.csv.gz` is a real attributed historical slice; `data/vision_samples/` contains downsampled labeled images. Never import benchmark anonymized sales into a real store mapped to fictional product names.
-- Reproduce: download original train.parquet from attribution; install training deps; run scripts/train_forecast.py [path]; train_vision.py; optional train_cnn.py and train_lstm.py. The training pipeline uses the official published source slice, not synthetic data.
-- `docs/IMPLEMENTATION.md` contains architecture, pilot checklist and research evaluation.
+### **Demand forecasting and restocking**
 
-## Verification
+The forecasting component uses lagged sales, rolling statistics and calendar features derived from historical sales. A trained multilayer perceptron is compared against moving-average, Random Forest, Gradient Boosting and LSTM benchmarks. A branch-specific Ridge model can be fitted when sufficient consecutive sales history is available; simpler baselines remain available for limited data.
 
-Run from project root:
+Forecasts feed the restock planner, which accounts for existing stock, expected sales, supplier lead time, safety stock and shelf life. Order recommendations and markdown suggestions require review rather than being applied automatically.
+
+The forecast benchmark contains 61,150 published retail observations from 681 store-product series in [FreshRetailNet-50K](https://huggingface.co/datasets/Dingdong-Inc/FreshRetailNet-50K). The evaluation uses a chronological one-step observed-sales holdout; it does not measure unconstrained demand or seven-day forecast performance.
+
+### **Produce recognition and freshness classification**
+
+The scanner uses a MobileNetV3-Small feature extractor with global and spatial summaries, an ensemble of trained recognition heads, and YOLOX object localization. Visual condition is estimated with produce-specific logistic classifiers and a shared neural network. Multiple image views and recognition checks limit unsupported or ambiguous predictions. Relative activation maps provide visual explanations of model evidence.
+
+- 50 named fruit and vegetable identity classes, plus unknown rejection.
+- 17 visual-condition classes with labelled training data: apple, banana, bell pepper, carrot, cucumber, grape, guava, jujube, mango, orange, pomegranate, potato, strawberry, tomato, lemon, lulo and tamarillo.
+- 13,467 distinct identity/unknown training photos and 7,940 condition-labelled training photos. Training augmentation and multiple views are not counted as additional independent photographs.
+- Other recognized types are identity-only. Some condition-trained types also require manual review before a fresh-looking decision can be issued.
+
+## **Model evaluation**
+
+The following results are recorded in the release's model evaluation reports.
+
+| Benchmark | Correct | Incorrect | Manual review | Accuracy among issued decisions |
+| --- | ---: | ---: | ---: | ---: |
+| Produce identity, grouped test (4,581 known photos) | 4,253 | 48 | 280 | 98.88% |
+| Automatic identity and visual condition, grouped test (2,596 photos) | 1,924 | 46 | 626 | 97.66% |
+| Automatic identity and visual condition, separate-source test (677 photos) | 603 | 9 | 65 | 98.53% |
+
+Unknown rejection: **391 of 400** test images. Manual reviews are excluded from accuracy among issued decisions, but are shown separately so coverage is clear.
+
+The selected demand forecast achieved MAE 0.3562 and WAPE 29.74% on 5,456 chronological one-step observed-sales test targets, compared with MAE 0.3587 and WAPE 29.96% for the seven-day moving-average baseline. Model selection and repeated benchmark use limit the conclusions that can be drawn from these results.
+
+Source grouping is approximate and the test sets have been reused for release comparisons. Separate-source photographs were not used for model fitting or threshold selection. These results are benchmark measurements, not evidence of universal accuracy or a validated commercial field trial.
+
+For dataset provenance, class coverage, training methods, comparisons and limitations, see:
+
+- [Release 5.2 model evaluation](docs/SPATIAL_5_2.md)
+- [Vision datasets and supported produce](docs/WIDE_5.md)
+- [Data attribution](data/ATTRIBUTION.md)
+- [Full model metrics](models/metrics.json)
+
+## **Run locally**
+
+Python 3.12 (64-bit) is recommended. Open a terminal at the repository root.
+
+**Windows (PowerShell)**
+
 ```powershell
-.\.venv\Scripts\python.exe -m unittest discover -s tests -v
-```
-The test suite uses a temporary isolated database. It verifies auth isolation, staff permissions, FEFO, overdraw rejection, order lifecycle, markdown floor, donation stock deduction, history ingestion, model inference, CSV, origin check and OCR when installed. Optional browser smoke: install Playwright and its Chromium browser, run `python tests/browser_smoke.py`. Screenshots captured during development are in docs. No production database is included.
-
-## Backup and production pilot
-
-Use `python scripts/backup.py backup-YYYYMMDD.db` for a consistent snapshot. Store it securely. Restore only while server is stopped by replacing configured database file after making a separate backup. Do not transmit real passwords/business information in screenshots.
-
-By default the server listens on loopback only. A trusted LAN test can set host to 0.0.0.0; restrict firewall access and do not expose port 8000 to the Internet. For HTTPS behind a trusted proxy, set RESTOCK_ORIGIN to public origin and RESTOCK_SECURE_COOKIE=1, RESTOCK_DISABLE_DEMO=1, RESTOCK_DB to a persistent private path. Set proxy forwarded headers from trusted IP only. Require TLS, reverse-proxy limits, monitoring/backups, local regulations review and security audit before public commercial use. See docs.
-
-## Folder map
-
-```
-app/                 FastAPI + SQLite + inference
-static/              responsive UI (native ES modules, CSS, HTML)
-models/              trained artifacts + measured metrics
-data/                sourced benchmark slice, photos, attribution
-scripts/             reproducible training and backup
-tests/               workflow tests and browser smoke
-docs/                screenshots, pilot and architecture guide
+python -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+$env:OPENBLAS_NUM_THREADS = "2"
+$env:OMP_NUM_THREADS = "2"
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --host 127.0.0.1 --port 8000
 ```
 
-No third-party UI is copied. The design is original and references the requested palette and broad design direction.
+**macOS / Linux**
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+OPENBLAS_NUM_THREADS=2 OMP_NUM_THREADS=2 .venv/bin/python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+Open [http://127.0.0.1:8000](http://127.0.0.1:8000). Local exploration can use the clearly marked fictional demo store or a newly created store. Install Tesseract OCR and make it available on the system PATH to use the label scanner.
+
+Alternatively, run `docker compose up --build` to use the included local Docker configuration. Local SQLite is intended for development, not public production deployment.
+
+## **Cloud deployment**
+
+The repository includes a Render Blueprint and Dockerfile configured for a cloud pilot with persistent PostgreSQL storage.
+
+1. Create a Neon PostgreSQL database and a verified Brevo transactional email sender.
+2. Connect the repository to Render using the included `render.yaml`.
+3. Supply `DATABASE_URL`, `SMTP_FROM` and `BREVO_API_KEY` through Render's environment settings. Never commit secret values.
+4. Deploy, then run `python verify_public.py` and enter the deployed HTTPS URL to check the public application and inference health.
+5. Complete account, email, database persistence and business-isolation checks before relying on the service.
+
+See [START_HERE.md](START_HERE.md) and the [deployment and pilot guide](docs/FREE_CLOUD_DEPLOYMENT.md) for the complete setup.
+
+Free cloud plans are suitable for supervised pilots, subject to provider quotas, cold starts and availability. A dependable commercial rollout requires appropriate infrastructure, monitoring, backups, security review and field validation.
+
+## **Repository structure**
+
+```text
+.
+|-- app/                    FastAPI, business logic, database and model inference
+|-- static/                 Responsive HTML, CSS and JavaScript
+|-- models/                 Trained model artifacts and measured metrics
+|-- data/                   Benchmark samples and dataset attribution
+|-- scripts/                Data preparation, training and evaluation utilities
+|-- tests/                  API, model and browser regression tests
+|-- docs/                   Architecture, validation and deployment documentation
+|-- deploy/                 Cloud deployment and maintenance utilities
+|-- .github/workflows/      Automated verification and scheduled operations
+|-- Dockerfile
+|-- render.yaml
+|-- requirements.txt
+|-- START_HERE.md
+```
+
+## **Project files and documentation**
+
+| File or folder | Purpose |
+| --- | --- |
+| [app/](app/) | Backend and inference |
+| [static/](static/) | Frontend |
+| [models/](models/) | Trained models |
+| [scripts/](scripts/) | Training and evaluation |
+| [tests/](tests/) | Regression tests |
+| [docs/](docs/) | Project documentation |
+| [Dockerfile](Dockerfile) | Container configuration |
+| [render.yaml](render.yaml) | Cloud deployment |
+| [requirements.txt](requirements.txt) | Python dependencies |
+| [verify_public.py](verify_public.py) | Public deployment verification |
+
+## **Testing**
+
+Release 5.2 passed 42 local automated tests and browser regression checks covering registration, inventory, billing, forecasts, OCR, supplier orders, donations, reports and staff access.
+
+Run the automated suite using the configured Python environment:
+
+```bash
+python -m unittest discover -s tests -v
+python deploy/check_release.py
+```
+
+GitHub Actions also defines an isolated PostgreSQL integration test and Docker build. The 5.2 release report does not claim a new live cloud deployment, managed database verification or real retailer trial.
+
+See [release test results](docs/RELEASE_QA_5_2.txt).
+
+## **Intended use and limitations**
+
+ReStock AI is developed as an academic engineering project and a pilot-ready retail decision-support platform, with practical workflows for small retailers.
+
+Visual inspection estimates visible condition only; it does not certify food safety or detect internal spoilage or contamination. Unsupported or ambiguous produce needs human review. Store-specific forecasts require accurate daily sales history, including recorded zero-sale days. Copilot uses intent-based database queries, not a generative chatbot. No savings or reduction in waste are claimed until measured in an actual retailer pilot.
+
+## **Data attribution**
+
+Benchmark datasets and third-party assets retain their respective ownership and licensing terms. Dataset references and adaptations are recorded in [data/ATTRIBUTION.md](data/ATTRIBUTION.md), [docs/PRODUCE_V4.md](docs/PRODUCE_V4.md) and [docs/WIDE_5.md](docs/WIDE_5.md). Review these terms before public redistribution or commercial use.
+
+Do not commit credentials, live database records, customer information, private produce photographs or real store exports.
