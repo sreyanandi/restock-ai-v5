@@ -14,7 +14,7 @@ from .operations import hash_token,rate_limit,invite,partner,notify,enqueue,emai
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from urllib.parse import urlsplit
-app=FastAPI(title='ReStock AI',version='5.2.3',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
+app=FastAPI(title='ReStock AI',version='5.2.4',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
 if PRODUCTION:app.add_middleware(TrustedHostMiddleware,allowed_hosts=[urlsplit(ORIGIN).hostname,'localhost','127.0.0.1'])
 init()
 COOKIE='restock_session'
@@ -111,6 +111,13 @@ def response_login(c,uid,org=None):
     t=session(c,uid)
     if org:c.execute('INSERT INTO session_context(token,org) VALUES(?,?)',(hash_token(t),org))
     r=JSONResponse({'ok':True});r.set_cookie(COOKIE,t,httponly=True,secure=SECURE,samesite='lax',max_age=259200,path='/');return r
+def store_key(name):
+    return ' '.join((name or '').split()).casefold()
+
+def owns_store(c,email,name):
+    owned=rows(c,"SELECT o.name FROM users u JOIN memberships m ON m.user_id=u.id JOIN orgs o ON o.id=m.org JOIN branches b ON b.org=o.id WHERE u.email=? AND m.role='owner' AND b.root_org=o.id",(email,))
+    return any(store_key(row['name'])==store_key(name) for row in owned)
+
 @app.post('/api/register')
 def register(background_tasks:BackgroundTasks,d:dict=Body(...)):
     if REGISTRATION=='verified':
@@ -119,19 +126,26 @@ def register(background_tasks:BackgroundTasks,d:dict=Body(...)):
         if not email_valid(email):fail('Invalid email')
         # Do not disclose whether an email is already registered. Limit repeat sends.
         reference=secrets.token_hex(6)
-        generic={'verification_required':True,'reference':reference,'message':'If eligible, your verification request has been queued. Check inbox and spam. If you already have an account, sign in or use password recovery.'}
+        generic={'verification_required':True,'reference':reference,'message':'Check your inbox for a link to verify this new business. If you already own a store with this name, sign in and use Switch branch. Duplicate stores do not receive another link.'}
         with connect() as c:
             lock_org(c,0)
-            if one(c,'SELECT id FROM users WHERE email=?',(email,)):return generic
+            business=' '.join(business.split())
+            if owns_store(c,email,business):return generic
             recent=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(minutes=5)).isoformat()
-            pending=one(c,"SELECT i.id,i.created,o.status,o.next_attempt,o.sent FROM invitations i LEFT JOIN outbox o ON o.event_key='invite:' || CAST(i.id AS TEXT) WHERE i.email=? AND i.role='owner' AND i.org IS NULL AND i.used IS NULL AND i.expires>? ORDER BY i.id DESC LIMIT 1",(email,now()))
-            if pending:
+            active=rows(c,"SELECT i.id,i.business,i.created,o.status,o.next_attempt,o.sent FROM invitations i LEFT JOIN outbox o ON o.event_key='invite:' || CAST(i.id AS TEXT) WHERE i.email=? AND i.role='owner' AND i.org IS NULL AND i.used IS NULL AND i.expires>? ORDER BY i.id DESC",(email,now()))
+            matching=[i for i in active if store_key(i['business'])==store_key(business)]
+            if matching:
+                pending=matching[0]
                 key='invite:'+str(pending['id'])
                 if retry_existing_mail(c,pending,key):
                     schedule_email(background_tasks,key,reference)
                     return generic
                 if (pending['sent'] or pending['created'])>recent:return generic
-            c.execute("UPDATE invitations SET used=? WHERE email=? AND role='owner' AND org IS NULL AND used IS NULL",(now(),email))
+            # Limit mail to one recipient even if callers keep changing the name.
+            window=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(minutes=15)).isoformat()
+            if one(c,"SELECT COUNT(*) n FROM invitations WHERE email=? AND role='owner' AND org IS NULL AND created>?",(email,window))['n']>=5:return generic
+            for previous in matching:
+                c.execute('UPDATE invitations SET used=? WHERE id=? AND used IS NULL',(now(),previous['id']))
             issued=invite(c,email,'owner',business=business)
             schedule_email(background_tasks,'invite:'+str(issued['id']),reference)
         return generic
@@ -659,6 +673,8 @@ def invite_accept(d:dict):
         if not inv:fail('Invalid, expired or used invitation',404)
         existing=one(c,'SELECT * FROM users WHERE email=?',(inv['email'],))
         if existing and not checkpass(pwd,existing['password']):fail('This email already has an account. Enter its current password.',401)
+        if inv['org'] is None and inv['role']=='owner' and owns_store(c,inv['email'],inv['business']):
+            fail('This store already exists. Sign in and use Switch branch.',409)
         org=inv['org'] or create_org(c,inv['business'])
         uid=existing['id'] if existing else c.execute('INSERT INTO users(org,email,name,password,role) VALUES(?,?,?,?,?)',(org,inv['email'],name,hashpass(pwd),inv['role'])).lastrowid
         add_member(c,uid,org,inv['role']);c.execute('UPDATE invitations SET used=? WHERE id=?',(now(),inv['id']))

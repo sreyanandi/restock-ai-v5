@@ -19,7 +19,7 @@ def invite(c,email,role,org=None,business=None,base=None):
     link=(ORIGIN or base or 'http://127.0.0.1:8000')+'/#invite='+token
     public_registration=role=='owner' and org is None
     subject='Verify your ReStock AI email' if public_registration else 'Your ReStock AI invitation'
-    intro='Verify your email to create your ReStock AI workspace.' if public_registration else 'You have been invited to ReStock AI.'
+    intro=('A request was made to create the store “'+' '.join((business or '').split())+'” in ReStock AI. Only continue if you requested it. If you already have an account, enter your current password on the ReStock AI website to add this store.') if public_registration else 'You have been invited to ReStock AI.'
     queued=enqueue(c,org,email,subject,intro+' Open this one-time link within 72 hours: '+link,'invite:'+str(i))
     return {'id':i,'link':link,'expires_hours':72,'email_queued':queued}
 

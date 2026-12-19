@@ -3,7 +3,7 @@ from unittest.mock import patch
 import json,io
 from verify_public import verify
 class PublicCheck(TestCase):
-    def run_check(self,db='postgresql',inventory_status=401,version='5.2.3'):
+    def run_check(self,db='postgresql',inventory_status=401,version='5.2.4'):
         def fake(url,timeout):
             data={'/api/health':dict(database=db,status='ok',ocr=True,forecast_model=True,vision_model=True),
                   '/api/model-health':dict(status='ok',version=version,policy='produce-5',execution_probe=dict(forecast=True,rf=True,mlp=True,cnn=True,transfer=True)),
