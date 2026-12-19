@@ -1,0 +1,9 @@
+.venv
+runtime
+data
+docs
+tests
+.git
+__pycache__
+.env*
+backups

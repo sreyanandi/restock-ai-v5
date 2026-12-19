@@ -1,0 +1,44 @@
+ReStock AI v3.0.1 — final local verification
+Ran 25 tests in 4.741s
+
+OK
+PASS: open enrollment, email verification, duplicate suppression and single-use password recovery
+PASS: PostgreSQL concurrent sales, FEFO, decimal quantity and stock reconciliation
+PASS: POS retry idempotency, mismatched request rejection and revocation
+PASS: verified onboarding, branch isolation, staff revocation persists after initialization
+PASS: atomic multi-item retail basket, failed-line rollback and receipt idempotency
+PASS: supplier and NGO private review links, manual handover and purchase receipt
+PASS: ML inference on PostgreSQL; daily digest idempotency, notification reads, outbox delivery with injected test transport
+PASS: production HTTPS cookie and cross-origin guard
+ALL PRODUCTION INTEGRATION TESTS PASSED
+PASS: PostgreSQL backup/restore verified across 31 tables and selected actual rows, archive size 79098 bytes
+Inventory OK
+Sales & Billing OK
+Demand Forecast OK
+Restock Planner OK
+Freshness Scanner OK
+Label Scanner OK
+Expiry & Waste OK
+Smart Discounts OK
+ReStock Copilot OK
+Supplier Hub OK
+Food Donations OK
+Reports OK
+Model Lab OK
+Team & Activity OK
+Business Operations OK
+Notifications OK
+Freshness Scanner: transfer head and CAM, unchanged result across focus selection, and result rendering passed
+Basket checkout UI passed
+Desktop/mobile navigation and create-product smoke passed
+PASS: real-account registration
+PASS: product create/edit, batch receipt, physical count
+PASS: single sale, FEFO basket, actual totals and receipt
+PASS: CSV import, 7-day forecast, restock view, markdown and waste
+PASS: supplier, PO, private partner acceptance, receipt, donation handover
+PASS: Tesseract OCR browser image upload and date candidates
+PASS: grounded copilot, CSV download, notification read, model metrics
+PASS: new branch, branch switch/isolation, integration key, staff onboarding
+PASS: employee sign-in, role-appropriate controls, self-service password change
+ALL BUSINESS BROWSER WORKFLOWS PASSED
+Python release and JavaScript syntax checks passed.

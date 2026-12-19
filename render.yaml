@@ -1,0 +1,34 @@
+# Free web service only; external PostgreSQL and transactional mail accounts are required.
+services:
+  - type: web
+    name: restock-ai-v5
+    runtime: docker
+    plan: free
+    autoDeployTrigger: checksPass
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/live
+    envVars:
+      - key: RESTOCK_ENV
+        value: production
+      - key: RESTOCK_REGISTRATION
+        value: verified
+      - key: DATABASE_URL
+        sync: false
+      - key: RESTOCK_INLINE_WORKER
+        value: '1'
+      - key: RESTOCK_DB_POOL
+        value: '3'
+      - key: SMTP_ENABLED
+        value: '1'
+      - key: MAIL_TRANSPORT
+        value: brevo
+      - key: SMTP_FROM
+        sync: false
+      - key: BREVO_API_KEY
+        sync: false
+      - key: INSTALL_CNN
+        value: '0'
+      - key: OPENBLAS_NUM_THREADS
+        value: '1'
+      - key: OMP_NUM_THREADS
+        value: '1'

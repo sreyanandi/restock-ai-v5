@@ -1,0 +1,79 @@
+ReStock AI V4: executed release verification
+Local regression suite:
+test_no_ack (test_cloud_transport.CloudTransport.test_no_ack) ... ok
+test_provider_payload (test_cloud_transport.CloudTransport.test_provider_payload) ... ok
+test_original_holdout (test_cnn_numpy.NumpyCNN.test_original_holdout) ... ok
+test_actual_image_focus_and_mismatch (test_produce_v4.ProduceV4.test_actual_image_focus_and_mismatch) ... ok
+test_artifacts (test_produce_v4.ProduceV4.test_artifacts) ... ok
+test_policy (test_produce_v4.ProduceV4.test_policy) ... ok
+test_quality_and_unsupported (test_produce_v4.ProduceV4.test_quality_and_unsupported) ... ok
+test_public_config (test_public_check.PublicCheck.test_public_config) ... ok
+test_reject_exposed_inventory (test_public_check.PublicCheck.test_reject_exposed_inventory) ... ok
+test_reject_old_version (test_public_check.PublicCheck.test_reject_old_version) ... ok
+test_reject_sqlite (test_public_check.PublicCheck.test_reject_sqlite) ... ok
+test_decision_thresholds_and_mismatch (test_transfer_vision.TransferTests.test_decision_thresholds_and_mismatch) ... ok
+test_focus_and_heatmap (test_transfer_vision.TransferTests.test_focus_and_heatmap) ... ok
+test_invalid_quality_abstention (test_transfer_vision.TransferTests.test_invalid_quality_abstention) ... ok
+test_onnx_and_integrity (test_transfer_vision.TransferTests.test_onnx_and_integrity) ... ok
+test_all_models_execute (test_vision_consensus.VisionConsensus.test_all_models_execute) ... ok
+test_busy_does_not_silently_fallback (test_vision_consensus.VisionConsensus.test_busy_does_not_silently_fallback) ... ok
+test_disagreement_and_view_veto (test_vision_consensus.VisionConsensus.test_disagreement_and_view_veto) ... ok
+test_focus_never_changes_final_decision (test_vision_consensus.VisionConsensus.test_focus_never_changes_final_decision) ... ok
+test_low_quality_abstains (test_vision_consensus.VisionConsensus.test_low_quality_abstains) ... ok
+test_original_holdout_recheck (test_vision_consensus.VisionConsensus.test_original_holdout_recheck) ... ok
+test_score_class_order (test_vision_consensus.VisionConsensus.test_score_class_order) ... ok
+test_employee_password_and_permissions (test_workflows.Workflows.test_employee_password_and_permissions) ... ok
+test_history_model_permissions (test_workflows.Workflows.test_history_model_permissions) ... ok
+test_long_lead_restock (test_workflows.Workflows.test_long_lead_restock) ... ok
+test_private_staff_invitation (test_workflows.Workflows.test_private_staff_invitation) ... ok
+test_purchase_discount_donation (test_workflows.Workflows.test_purchase_discount_donation) ... ok
+test_transaction_and_isolation (test_workflows.Workflows.test_transaction_and_isolation) ... ok
+test_vision_ocr_and_csrf (test_workflows.Workflows.test_vision_ocr_and_csrf) ... Visual model inference failed
+Ran 29 tests in 8.944s
+OK
+Disposable PostgreSQL integration:
+PASS: open enrollment, email verification, duplicate suppression and single-use password recovery
+PASS: PostgreSQL concurrent sales, FEFO, decimal quantity and stock reconciliation
+PASS: POS retry idempotency, mismatched request rejection and revocation
+PASS: verified onboarding, branch isolation, staff revocation persists after initialization
+PASS: atomic multi-item retail basket, failed-line rollback and receipt idempotency
+PASS: supplier and NGO private review links, manual handover and purchase receipt
+PASS: ML inference on PostgreSQL; daily digest idempotency, notification reads, outbox delivery with injected test transport
+PASS: production HTTPS cookie and cross-origin guard
+ALL PRODUCTION INTEGRATION TESTS PASSED
+Chromium desktop/mobile smoke:
+Inventory OK
+Sales & Billing OK
+Demand Forecast OK
+Restock Planner OK
+Freshness Scanner OK
+Label Scanner OK
+Expiry & Waste OK
+Smart Discounts OK
+ReStock Copilot OK
+Supplier Hub OK
+Food Donations OK
+Reports OK
+Model Lab OK
+Team & Activity OK
+Business Operations OK
+Notifications OK
+Freshness Scanner: V4 identity and condition head and CAM, unchanged result across focus selection, and result rendering passed
+Basket checkout UI passed
+Desktop/mobile navigation and create-product smoke passed
+Chromium functional browser acceptance:
+PASS: real-account registration
+PASS: product create/edit, batch receipt, physical count
+PASS: single sale, FEFO basket, actual totals and receipt
+PASS: CSV import, 7-day forecast, restock view, markdown and waste
+PASS: supplier, PO, private partner acceptance, receipt, donation handover
+PASS: Tesseract OCR browser image upload and date candidates
+PASS: grounded copilot, CSV download, notification read, model metrics
+PASS: new branch, branch switch/isolation, integration key, staff onboarding
+PASS: employee sign-in, role-appropriate controls, self-service password change
+ALL BUSINESS BROWSER WORKFLOWS PASSED
+Actual scanner replay:
+test {'images': 1896, 'quality_abstentions': 0, 'median_cpu_ms': 10.26, 'p95_cpu_ms': 14.98, 'auto_correct': 1331, 'auto_wrong': 26, 'auto_review': 539, 'known_selection_policy': {'images': 1896, 'matrix': [[728, 4, 195], [10, 603, 356]], 'coverage': 0.7093881856540084, 'correct_decisions': 1331, 'wrong_decisions': 14, 'manual_reviews': 551, 'accuracy_among_decisions': 0.9895910780669145, 'spoiled_as_fresh': 10, 'spoiled_total': 969, 'fresh_as_spoiled': 4, 'fresh_total': 927}}
+external {'images': 677, 'quality_abstentions': 0, 'median_cpu_ms': 11.61, 'p95_cpu_ms': 18.82, 'auto_correct': 529, 'auto_wrong': 17, 'auto_review': 131, 'known_selection_policy': {'images': 677, 'matrix': [[248, 13, 74], [1, 281, 60]], 'coverage': 0.8020679468242246, 'correct_decisions': 529, 'wrong_decisions': 14, 'manual_reviews': 134, 'accuracy_among_decisions': 0.9742173112338858, 'spoiled_as_fresh': 1, 'spoiled_total': 342, 'fresh_as_spoiled': 13, 'fresh_total': 335}}
+unknown_test {'images': 558, 'quality_abstentions': 0, 'median_cpu_ms': 5.49, 'p95_cpu_ms': 17.17, 'rejected': 542, 'accepted': 16, 'unknown_marked_fresh': 10}
+Docker image build and live Render/Neon/Brevo deployment NOT performed; no retailer pilot.

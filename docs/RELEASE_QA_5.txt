@@ -1,0 +1,49 @@
+ReStock AI 5.0.0 release QA
+36 automated unit and regression tests, including broad model artifact shapes, identity-only rejection and condition safeguards.
+RuntimeError: test model failure
+.
+----------------------------------------------------------------------
+Ran 36 tests in 6.536s
+
+OK
+NumPy CNN reproduced original held-out confusion matrix: [[44, 4], [5, 43]]
+Consensus original holdout: {'images': 96, 'matrix': [[6, 0, 42], [0, 39, 9]], 'coverage': 0.4688, 'accuracy_among_decided': 1.0, 'correct_decisions': 45, 'abstentions': 51, 'spoiled_misclassified_fresh': 0, 'spoiled_total': 48}
+
+Post-safeguard desktop/mobile browser checks:
+Inventory OK
+Sales & Billing OK
+Demand Forecast OK
+Restock Planner OK
+Freshness Scanner OK
+Label Scanner OK
+Expiry & Waste OK
+Smart Discounts OK
+ReStock Copilot OK
+Supplier Hub OK
+Food Donations OK
+Reports OK
+Model Lab OK
+Team & Activity OK
+Business Operations OK
+Notifications OK
+Freshness Scanner: V4 identity and condition head and CAM, unchanged result across focus selection, and result rendering passed
+Basket checkout UI passed
+Desktop/mobile navigation and create-product smoke passed
+
+Business workflow browser checks (unchanged modules):
+PASS: real-account registration
+PASS: product create/edit, batch receipt, physical count
+PASS: single sale, FEFO basket, actual totals and receipt
+PASS: CSV import, 7-day forecast, restock view, markdown and waste
+PASS: supplier, PO, private partner acceptance, receipt, donation handover
+PASS: Tesseract OCR browser image upload and date candidates
+PASS: grounded copilot, CSV download, notification read, model metrics
+PASS: new branch, branch switch/isolation, integration key, staff onboarding
+PASS: employee sign-in, role-appropriate controls, self-service password change
+ALL BUSINESS BROWSER WORKFLOWS PASSED
+
+Actual stratified runtime regression check (same sample rechecked after safeguard; not independent):
+{"images": 450, "identity_correct": 396, "condition_labelled": 257, "condition_correct": 166, "condition_review": 83, "condition_wrong": 8, "identity_review": 35, "identity_wrong": 19, "provisional": 7, "unknown_accepted": 3}
+
+Local PostgreSQL production integration attempt blocked by environment AF_UNIX permission; CI runner is included and must pass before deployment. Docker build, managed database and email provider delivery, newly deployed public URL and retailer trial not verified.
+Python source compile and JavaScript syntax checks passed.

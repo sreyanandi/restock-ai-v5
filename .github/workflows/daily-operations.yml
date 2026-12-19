@@ -1,0 +1,33 @@
+name: Daily ReStock operations
+on:
+  schedule:
+    - cron: '37 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: restock-daily-worker
+  cancel-in-progress: false
+jobs:
+  daily:
+    # Opt in only after checking your GitHub allowance and configuring secrets.
+    if: ${{ vars.ENABLE_DAILY_WORKER == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      RESTOCK_ENV: production
+      RESTOCK_ORIGIN: ${{ vars.RESTOCK_ORIGIN }}
+      RESTOCK_REGISTRATION: verified
+      DATABASE_URL: ${{ secrets.DATABASE_URL }}
+      SMTP_ENABLED: '1'
+      MAIL_TRANSPORT: brevo
+      SMTP_FROM: ${{ secrets.SMTP_FROM }}
+      BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+      RESTOCK_DB_POOL: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'psycopg[binary,pool]==3.3.10' 'httpx==0.28.1'
+      - run: python -m app.worker --once

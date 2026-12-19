@@ -1,0 +1,6 @@
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.726s
+
+OK
+NumPy CNN reproduced original held-out confusion matrix: [[44, 4], [5, 43]]

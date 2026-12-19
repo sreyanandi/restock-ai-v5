@@ -1,0 +1,23 @@
+ReStock AI v2.2.0 inference verification
+========================================
+18 automated unittest cases passed (SQLite local test DB; real trained artifacts).
+CNN original raw holdout: [[44, 4], [5, 43]]
+RF original raw holdout: [[46, 2], [3, 45]]
+MLP original raw holdout: [[44, 4], [4, 44]]
+Consensus original holdout rows fresh/spoiled, columns fresh/spoiled/review:
+[[6, 0, 42], [0, 39, 9]]
+45 correct decided, 51 abstentions / 96 photos; 0/48 spoiled assigned fresh.
+Coverage 46.88%, conditional accuracy among decisions 100% (not field accuracy).
+Forecast runtime artifact reproduced 5,456 one-step test samples:
+MAE 0.3562, RMSE 0.5964, WAPE 29.74%.
+User screenshot photograph crop: RF spoiled score .3456; MLP .9992; CNN .0452.
+Whole-photo CNN spoiled score .7118.
+TestClient HTTP: auto, cnn, rf and mlp diagnostic focus all returned uncertain.
+Four scans recorded in temporary test database. Public model execution probe
+returned true for MLP, RF, CNN, forecast. Tested corrupt model failure handling
+with a mock; no scan written on failure. Local Node-rendered result markup
+contained manual review and all model outputs. Python and JS syntax passed.
+Browser smoke test supplied but blocked: Chromium executable missing here.
+No actual Render redeployment or PostgreSQL test was performed in this turn.
+Original photo not available; screenshot crop used for reproduction.
+No independent real-retailer accuracy or food-safety claim.

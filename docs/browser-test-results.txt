@@ -1,0 +1,15 @@
+Inventory OK
+Sales & Billing OK
+Demand Forecast OK
+Restock Planner OK
+Freshness Scanner OK
+Label Scanner OK
+Expiry & Waste OK
+Smart Discounts OK
+ReStock Copilot OK
+Supplier Hub OK
+Food Donations OK
+Reports OK
+Model Lab OK
+Team & Activity OK
+Desktop/mobile navigation and create-product smoke passed

@@ -1,0 +1,40 @@
+{
+  "test_photos": 799,
+  "onnx_raw_confusion_matrix": [
+    [
+      394,
+      4
+    ],
+    [
+      10,
+      391
+    ]
+  ],
+  "onnx_threshold_policy_matrix": [
+    [
+      393,
+      5,
+      0
+    ],
+    [
+      6,
+      392,
+      3
+    ]
+  ],
+  "full_scanner_with_quality_gate_matrix": [
+    [
+      393,
+      5,
+      0
+    ],
+    [
+      6,
+      392,
+      3
+    ]
+  ],
+  "median_inference_ms": 7.01,
+  "p95_inference_ms": 9.08,
+  "peak_rss_kib_linux": 91100
+}

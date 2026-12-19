@@ -1,0 +1,2 @@
+# Optional for CNN inference and LSTM/CNN training. CPU works.
+torch>=2.6,<3

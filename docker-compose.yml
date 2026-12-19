@@ -1,0 +1,13 @@
+services:
+  retail:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - restock_data:/data
+    environment:
+      RESTOCK_DB: /data/restock.db
+      RESTOCK_SECURE_COOKIE: "0"
+    restart: unless-stopped
+volumes:
+  restock_data:

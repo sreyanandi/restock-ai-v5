@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+runtime/
+*.db
+*.db-shm
+*.db-wal
+.env
+*.log
+.env.*
+backups/
+
+.sf/
+.sfdx/

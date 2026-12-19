@@ -1,0 +1,4 @@
+# Training only; not installed by Docker or required for deployment.
+pyarrow==20.0.0
+onnx==1.18.0
+# CPU torch/torchvision installed separately; see docs/TRANSFER_LEARNING_V3.md.

@@ -1,0 +1,6104 @@
+[
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:13",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "31aec9e62a540b7c8e07594d5d27757622855de868243087a9c6317a6f256e4c",
+    "dhash": "b26103068c8c6cfc"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:17",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "c3d43ce4c5d9876077c84f00bd47fe4d588529a5305a8c8f2abeebdc9c76eff3",
+    "dhash": "00180c4e373f2301"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:21",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "88903f575b0ee50d8bb36058ce7df5d05eb8ca778536d7ffbbb21ec1772a3616",
+    "dhash": "ad25303494348ca3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:22",
+    "species": "carrot",
+    "label": -1,
+    "partition": "test",
+    "sha": "ec086aebef388263350cef577157dbdf44117e1765fe97cf9842ed7fe2c3ec7a",
+    "dhash": "e1704be3b3121e9e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:30",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "e4538265990b908eaac93d6210406f5d707d1d17c5a5f97c7f485b8e35d56e35",
+    "dhash": "2d79e9f2e384b979"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:35",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "a5eb13aa5a5934ea066223914c0273b87ed71d587f07fd51880ed768500f3236",
+    "dhash": "1cd8b2326232bb27"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:37",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "6b550e86020ccbc7a937390bd459b410662d03f9794813161a42bdb2fcd7cc3c",
+    "dhash": "dddec7c79b9d0f07"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:40",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "ee030c0c591744b3a71cc25a70c6a999102ad878655b2ce8766f96a62dcfa2a9",
+    "dhash": "f381010b1f4e5e1e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:42",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "d474f825ea7fd7a1234fb3d6a572e56bee4fdb1edb427e2d7dc214f8ff5e3209",
+    "dhash": "741399787c1a4860"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:43",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "19e2f634f205c262c6ed43b76ea90abda213752f0a5f7dc6ec2bd206f6e74c74",
+    "dhash": "00081e2723071e00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:46",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "e563345594a2bc6199b2725cd06fe5dee3aa16abc16ed6d85dfb1744c28855e0",
+    "dhash": "a88ceebcfd4949c9"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:48",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "444323bd9cacb9fb988a102fee79080ae8f35ea2fc1254c426ffea8e7534408d",
+    "dhash": "0511d34ccdcd2d00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:50",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "test",
+    "sha": "603f7878da1787d0daf0073e099e60ad8eeb5943acca229c35d9f952f5c8dcda",
+    "dhash": "c307071e38604f8e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:67",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "501cfe6169d8b2dedbfb74283ce9b0dcc73cc830203ca6fa5a2f7287feb066de",
+    "dhash": "80b0b494f4a40964"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:69",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "cc3fd13da93c2e74ef2898bc8754779387513e68ea316f8ff55ae12b11bef0d4",
+    "dhash": "00301e2f2f1f1b9e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:70",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "2e648b3556a4b4736eac3898c2d8a55469cb95e0f3a886eb8b87f65675bc6054",
+    "dhash": "26469e13330f078e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:85",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "140846798f4d874713168a6f3d3bb2e02b0bcb29ed65b58b9ead43619997b8c9",
+    "dhash": "d8808c8ee8f0f0f0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:89",
+    "species": "potato",
+    "label": -1,
+    "partition": "test",
+    "sha": "7c2f21175f7733b7666ff990aec583a19863c6597db52c4abf89f7f36fadf070",
+    "dhash": "0c0f0f3317571717"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:90",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "aac483d4e32a4af80a280baeddd2e2ee12e77af108114559f8b3529eee3dc4de",
+    "dhash": "3737d9c6cee8946d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:97",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "545c619c5921af9dec13ab165e7d5601ee7fa57fce7ecd9505e6681cf28f9ee5",
+    "dhash": "303c1e333313070e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:99",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "f8bdd25726601749e3df046547e47b0252b74b63f92f6dc089c29d8bc48797a7",
+    "dhash": "36f36b39b432340c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:104",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "0b53c3e14a91c64689c4173e67517db5664ed6192968908aa9ae03c223812b37",
+    "dhash": "009e137163079600"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:107",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "b16f5b3c70cb099401c06f3cf26a209ecde76772a669da7c236b39e330108a5e",
+    "dhash": "021f4145450b0b1b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:116",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "3690e990fa728fc4ba5c9cb8378a153335716ec7487681b83b02a1a92df3fe5d",
+    "dhash": "cde9e8f171338f59"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:120",
+    "species": "potato",
+    "label": -1,
+    "partition": "test",
+    "sha": "75cb0f5d7015fe116bcfec35bec3f0b563c65e325c8a317a5a6472ff1dc4dac4",
+    "dhash": "c9c41cae1a4c6bac"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:121",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "5e67e02e79ba1f4eb5b92716d4f97edd47d0b6fb9da0b2e00158dcab653db4cb",
+    "dhash": "58302b4a4ae2eb6f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:125",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "0a30b4b9ced96c86fd1924cecb008f84ff415d0881f6d76a576f5fbf8a65b327",
+    "dhash": "000c06131b731702"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:128",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "4bee58b494b88a0edfde2fe8db8e1bb5bc8fd9887cfcac526d579409ea3a9c9d",
+    "dhash": "00081f3737270f06"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:129",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "1c4f24980ed8ab8d2703192033732c1cae2b045696c89ad529015a0af0bc4480",
+    "dhash": "8b864e89a181b3f2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:133",
+    "species": "potato",
+    "label": -1,
+    "partition": "test",
+    "sha": "f0d7016b3bbb2a34445f4796413f5bcc6931d2d74c411976572016ed6a652009",
+    "dhash": "4e1cf1d4e6a27b7b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:134",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "85676994b0e21dc2050e172ee2073626c6c568f1d2b93999a812278164bb9545",
+    "dhash": "27468a2841030159"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:135",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "df599ae0c2b77ac1148e399a3051f5658f9d858a039f3d28a32f9014d35786b6",
+    "dhash": "66c4a8e0a8d06204"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:138",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "0793872262cd9cadfdb278a6c6d35aa7880cf1ac6e1d17739361d348df899de5",
+    "dhash": "00014d4fcb273600"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:142",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "5acc08c608b2aa309fded35c16f5aa3bba1b5e600a811c4dfd6a8692f5fd01c5",
+    "dhash": "fad9d8bc4cd5adac"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:153",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "339e32459630403228a7a75d2b21b8ae597a4f25b91c15d92d0ec3bdd273198f",
+    "dhash": "2293cb8b93c7a1a1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:156",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "506e9c1151e4e13de9f18f84e3e9f1444e57f224bae639d40e8b8376beeae31c",
+    "dhash": "70ccbaf0f2a2cc70"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:161",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "fe2cff3d267f5cdedb25a48bf45691c17d698f87e7cf64a74ed1b11e072d95dc",
+    "dhash": "8f0d29436b0b1b3a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:162",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "e155ac2a9e5d9178b849e89734fb9a0ec6054cd9a7949383c07cb97d92d23f13",
+    "dhash": "98c8f83be7c6c73b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:164",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "25be88a780bb5a1fa48d810c53136d135b32d765718e3de6ed3355fee6ab19e0",
+    "dhash": "d7a669c9a8e8ea8a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:167",
+    "species": "carrot",
+    "label": -1,
+    "partition": "test",
+    "sha": "cd66a19c5538fec67acdc96f3486c27ba72bfa100ef04e1737b5d94212de8acd",
+    "dhash": "2c295352262c4b87"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:168",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "3922954055460522ada36a2e6f2ddd7c98217ba9afbf3898b8e0c83f5c3c3ac6",
+    "dhash": "080131191b1313c3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:170",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "8f9bf39aa0a7abb54343c9009b845fbd50dc8eb64cf496e570f17104163a0fac",
+    "dhash": "2c0f43536d330b07"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:171",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "274620fc7a2407c2dac706a646a4ce141ed651f22a6c97d818818b87fc1e27c5",
+    "dhash": "060723271f191f07"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:196",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "62d71cad99ea6dfba6693214f2eb935f6199ddc2ba9b460d5650aa3e643c4d5e",
+    "dhash": "d4cc2697a6860b6b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:198",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "9bdf418013fac39504d1bb0a896f812f6d79531da745d27f266d7eb1efcc0afa",
+    "dhash": "cb8f34ae9d8b610c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:202",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "0e31de3dbc7bbc219a1c3e7542c614b6409349dfed98c318cc4841da275ad810",
+    "dhash": "9490d0d6dbd9e9ec"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:208",
+    "species": "potato",
+    "label": -1,
+    "partition": "test",
+    "sha": "b097b5accfa70c2344c17898826a0aa8678aee6bdd3d24f0d178503c7d4839c9",
+    "dhash": "36327c2d66ccdc74"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:218",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "fe267a25d5d33dff3a0d39c6ec62c0f55f4bffae57147159db0d0167fdc91889",
+    "dhash": "d9cc99983a5c8c1f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:222",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "52961d96ad10d359195ace7de98a3382551e912d074e5323a31b18e4cce153b6",
+    "dhash": "637260b1b1b13377"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:225",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "dd75ad90fcdac44414fcf0852c378c41de98c4f19efc42339b87c289ba8addd8",
+    "dhash": "c5313322a2e2f2f6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:231",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "496bbdb85f8db43201c580d51bc3de0e666e5a03484f18ce4d6fd9bc10acc370",
+    "dhash": "b66272f6ec6b6b59"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:232",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "90790fab4255c41ab8b4e0eb580d6da827a97d80aef6a2b770f9fc5a5d1080cd",
+    "dhash": "0c0e4e0e0f091b07"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:233",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "e744a9b5d49241aee8d393d3f1cbc4be076f8071287bb5515d9d0c2014006c33",
+    "dhash": "0f372b3931713317"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:234",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "9cc0cf9e276abb71ddd58ae670def296b28d2f4cb086c1c1f7b1ee0bae719850",
+    "dhash": "861a2b6b793b338e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:238",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "3100ff2623252bbe9c01a930350105e7500590819212111faff9498f94133966",
+    "dhash": "0406070b13131f3c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:241",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "a9b5acb5a62604e3636d24eeca8f6db477582bc8ed2ce449569b4543901f2d79",
+    "dhash": "95b3b4b44541d2d6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:243",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "2ef8f485f3abd31cbcb68853f982a1df00fa46ccb99dabc4730f965d99f266f2",
+    "dhash": "5c495352aa2a6a98"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:245",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "198de65aa98da7616e2a3809c3904dc558adbbdef8c3896c31d09529307fd649",
+    "dhash": "2036272f0e0f0302"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:248",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "dab1ff052ac96f82d417d1d204c330c112134e1e4eb1fb613f0bfd4368b8116c",
+    "dhash": "3b33e7617436c1e4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:254",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "a542bf661c2c8be38fb428f5b4ab5f639249763634e416fac7d7d1de1fb5c2cb",
+    "dhash": "52191cb92a1ab0ea"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:259",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "4e97419ff5f42de00c2773abb275dbaaa7b3bde1c19aa28acc3c6d93fd0b8a7e",
+    "dhash": "000e0f3363270e0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:260",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "57e52dd7992d8b5bbcd130f64ce63fe875872530227537a9f8d41c77e477f4cb",
+    "dhash": "c8c9819690448898"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:261",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "401a6b47fe6b4fe1080f5d182098f824ebd0f8ebfc241525a47116bb4296bc20",
+    "dhash": "26262b2727070b07"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:268",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "b74aaf795d4d9b47213621793b43becd7103261f7c26dff101a5a376a21fb727",
+    "dhash": "0f0f3b31312b1f1f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:269",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "0ebf5f832f71018499f3b3435a4c5de7c128ea30d7e6479e5d4587b5c9e3d628",
+    "dhash": "f1f3f3ffbf8f1f1e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:271",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "9fe6b43db7c02d0d2ba14774f1cecf03403cc01a89495ecb319478388f7c1f42",
+    "dhash": "0623252d33333200"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:279",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "5dd7289c79492f2cef687112d6ed5c736cc064e26389aff6b14c45f2bfdd3fc0",
+    "dhash": "101c0c0e273319b1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:280",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "c5eb86f7d356264d619eafb2cb51b777bf2f8f0283f6764cd3d5a1246cb1dbcb",
+    "dhash": "f8f878eccef850b3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:282",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "51d92ad10d98be417a7f036cabd6d8d9e9127cad0fa92b26fa4b62214bbedc61",
+    "dhash": "203039392303270e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:289",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "9128f055e2dff302e46e66a69260d90985ff5e498385d4b80928cb60a7d374d9",
+    "dhash": "0c0c1f3d1d5d3320"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:292",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "c70d63e2786e4ba565c90cd2879d781c12ef203d3560ff3c185fc95418ab311d",
+    "dhash": "99b8b197a53d14d2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:295",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "3ef0d2e91238926fdc2606822e88795e93f247f0eb83a8c431913b2956066f98",
+    "dhash": "94b4dbcd8f91f9be"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:298",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "342bda2de5c9ae030e941f74255bf31070cb0b3b34054d39b743eaf94bd334c3",
+    "dhash": "0606260e1f1f0f2f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:300",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "1a41570947cbda154171cd00569ccad49cb99f81b3c21845060fd83613fe4d2d",
+    "dhash": "37b29abaacec7879"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:303",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "bb6c499c9cf961e263723d4f793e122fcf640a80e4aad1472952b406d46340d5",
+    "dhash": "6e66377674b2a1e0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:310",
+    "species": "carrot",
+    "label": -1,
+    "partition": "test",
+    "sha": "c237a4fd827ab540e7dd09a18a3edd408980986d2da3d05f8f38a169b1f7feac",
+    "dhash": "00030707071f7840"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:313",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "3a3c6f003f0b8a377346e25ee4f21d4b9e88fe39a8af9ddd28de9d43bb371dff",
+    "dhash": "0101e3e57b3f1b0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:317",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "e6e139d04277512c3e080c50f7624003ad73b30caf1bd9c53d60b903524b4d45",
+    "dhash": "428bca8686810303"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:337",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "133f04a73874002d8d744691fba8bea9b109467c289fb9a964ee25d6bac8ce22",
+    "dhash": "e0a7e6e9cd69ae7e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:342",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "abdaf9fce873cd0c88b0e62cfe91cf375bba384864938bd2b4e269833853e4c9",
+    "dhash": "39b8babc3e1e9fc8"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:349",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "e30bff87f0eb2290661b1d83b447267eba0d255ac307c646d5aed56deee53294",
+    "dhash": "30381c1f0f070e02"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:352",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "test",
+    "sha": "66b85df5023f56d0d325bcc9c99a1aace2a36f173eb609f58551c765446cf577",
+    "dhash": "3f1f733ec73f0fc4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:360",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "754b476f43992d55d505d25dc8a4e1b25570012474fd50b0cf5fee18158b46e3",
+    "dhash": "2e2d6c6e2b783b23"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:372",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "e966963d6805ac38acbdfcffdd4ce7c6b2f4bc52902dd0d317f386dd166aa26c",
+    "dhash": "d2cfc797978f9bbb"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:380",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "69274e662f6feaf5a46a67771d6c2f436240d25371aea09c34ffc2574582daa9",
+    "dhash": "e0f0d6c7d94b530f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:383",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "33ee9901a3b68a34981ab443b95b326916c3bb3b80763c41dd401c3e5be965bc",
+    "dhash": "cdc113936365339b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:385",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "9f1463babad53b39d56a6f2dfad440da5891e1252bd0593ee65a916e061d7fcb",
+    "dhash": "1b9b938ca4a06469"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:386",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "d2cf21f26a9f9b908db757c35056d4e31a8faf3386c55c32172821f662e8da42",
+    "dhash": "b3f3b4cd4d9e9b9b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:389",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "2b5c8a63aecd8aeb93b1d98da203eed4651a41a938344c995a904df5f6147ce7",
+    "dhash": "6c6418a7a599d981"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:393",
+    "species": "carrot",
+    "label": -1,
+    "partition": "test",
+    "sha": "ffc15f91484939d1578ceb47ffd3e740e4420ecb4356150a1145fbc75a04d581",
+    "dhash": "f8fccee6d3dbd9f0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:400",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "184c927640e47991e8a8d3e7fc1a2ef3ed7db96b8b4fafb28dad96578d32bf83",
+    "dhash": "ff5c7c2cbc306061"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:401",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "9a9e9fdccf11352f1c1ec6cf92720991e4da136b8c991bc330b67f59e7168986",
+    "dhash": "e7ebcbe7cfc7ee78"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:412",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "8f57c0000f2b617bfcc8b052f889217119c6e68792e4d53347c458ad2560335a",
+    "dhash": "39193454c4c1c583"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:413",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "9e7e90f62595f76a615158a229b8e33ffdb2ddfd5526d647af3292868f0dd2a1",
+    "dhash": "9686af3b295c5e52"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:415",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "c3bdbd8526338c0cbd7a1c38c4ae00fa67413398d279749a7610f5c40ac68a34",
+    "dhash": "38183d37932363e4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:419",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "f3d11d4e4c5b6918d423a3d8aab00cef1daac73736fbadcf1590b79c46adf708",
+    "dhash": "076d79710f0f370f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:421",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "1727331ad5e1ba014f3ae9aa6fe03fdf8b271a35c7b9d31a475c1ff3e3247fc3",
+    "dhash": "90189c1e3e1b0f01"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:424",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "test",
+    "sha": "61d35a4f243d0e0731ef3f46d0c5aa429c12773b7794575645e708f44d500d8e",
+    "dhash": "1618042011511d38"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:425",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "9244696bef546171c08bc42ad3c36554410d6ff3b2683b7347eec8ea8f0dd0b1",
+    "dhash": "a1d949c98d8d071f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:432",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "7a3e9dfa5d5629b5967e5140d0383392b874afae4fc5359361ae929bbd880aa6",
+    "dhash": "4c48c2d36879313c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:462",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "347ab14f2aebb934f0f8180299a9801467e50ca64fe2c804056e9020399873da",
+    "dhash": "203c0f3307070f0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:463",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "920191d9f6c5a2021742f80d8a2be766e0fcc0acb6863857bb4a0896f8777d7c",
+    "dhash": "63cb8d1b9896c4c6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:467",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "e74b8614412260f7424010025dc4ed58b9f78f382a89da00b52b45015435daab",
+    "dhash": "2c0f072d0d4d0f2b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:468",
+    "species": "potato",
+    "label": -1,
+    "partition": "test",
+    "sha": "20d879aa061cc5983f46eaa388b7fabf6f2caa40626ca27fafa871774791afd1",
+    "dhash": "9d9927e66759199e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:471",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "509c2868cc269919b3758dd90046920fc7090e69f12c82a7ddaa2824830fdab0",
+    "dhash": "cc8e1717170f0e8e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:473",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "58e703a6e73b22b42f51140e34813141eecb403b372a2054520777d77c964d02",
+    "dhash": "0603376d272f0f0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:478",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "38d70a0ab12f24610577a63ba2a2d870bbb60cc8809a0c63f2781c48735176cb",
+    "dhash": "3c3c727878706865"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:497",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "test",
+    "sha": "eca2ba6eeb4ed3550dcc5717c7e827ff49bccb5be65afae04d6ba3791aa4c0a2",
+    "dhash": "8e3239391c5c3535"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:503",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "a70e0d6a594860b502e73293e40e14eb56f9ec6a7da3d437421822e2ed3546b8",
+    "dhash": "399206645d5dbdcb"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:506",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "test",
+    "sha": "dc625246d921a10add4170930536f7e0167ff9bf072010ae8e330eb718dd187f",
+    "dhash": "31b3e7a484547471"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:511",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "48d614547b4bc9173be70c239e31dac99219ce1aa4bab26f20aeb9390b8ca42f",
+    "dhash": "301613330f1f0e0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:513",
+    "species": "carrot",
+    "label": -1,
+    "partition": "test",
+    "sha": "41bc0c9fd8773b78a2a5f4ea8be0e317fb1c4b9e3f0bcc3d72d7a509ef002c9e",
+    "dhash": "99a9b0ac6c29b2d2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:514",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "9c6fa185df973555f055cf865dc198e75bba3d92b3501e0de66b03ffca96f4ca",
+    "dhash": "2e5e12073fb93139"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:523",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "39ce7044856a4e6d2b48f274b97ea8c205ccf811a4828795f75bc877ce8926b9",
+    "dhash": "3330226b414b5a37"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:528",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "60827b2f7c464c89d704effb620d23da736456003cd05d707d261eb01fffc2f6",
+    "dhash": "fc9c3e3e3f3e1cf9"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:533",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "e24bf75259aacef783b491fd67af30f968152d9606ce4af1562ba0c4ea254b8f",
+    "dhash": "8c1c0f0f0f331101"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:541",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "edd87e6720f49020a884c21829e3ded20fff736e203de6fb80b2d8011f15d24b",
+    "dhash": "040f070e0f070707"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:548",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "58561fdb3bb081995b7b11a4ac6c7bdfb35e8e38f716c5dff2d00c65aaf66fcb",
+    "dhash": "b464979384ad091c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:551",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "551fcf58eb088dea3ab349252d88037437cdb047f049e698e8bb5ea9fc1390c9",
+    "dhash": "661b5f533b0d242e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:554",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "04203347090fdc739ea20d6bc1c980332cd3de9e1af7614e8c5739b300b015c6",
+    "dhash": "0000140c1e1e1666"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:556",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "67556dc25a6fa5ee042f19e06eca6a5dcb6401b88ec7724715830073eac91bf6",
+    "dhash": "a41ab60747e68763"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:557",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "04896d177dcda59d79ab93b1ea5d1cb4903a7cdd6c88ac9758b2c6d948dcc462",
+    "dhash": "40e0787171331f0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:559",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "d24eb0f7dfe5b38f9beca7e7bb5669a64f2ac700f7be296a43a72938aa86ab45",
+    "dhash": "72b4e9d8f0f03a9f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:564",
+    "species": "carrot",
+    "label": -1,
+    "partition": "test",
+    "sha": "3d74310389d20b2a9ef391e9049221ccdcc96d422b22de6c368c050f821f83dc",
+    "dhash": "301e1e3f313140c0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:568",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "7a96132d71f5f8bc72711c0b93e050ffa153518f4b5bb76c252450ceee3c6ee4",
+    "dhash": "b9b9b37bd9999993"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:575",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "0aa7545af704991836496a2b0b7728221b2080c0714a5f3ba985148c35373482",
+    "dhash": "78e8a2a660439670"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:576",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "d546ad56bd0853e92714726c766744b971672d9e148f28794a3698e5837eb008",
+    "dhash": "008c4d0547131b00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:577",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "2e5f7da712a3a68b084050d64e8544b2a8fc0fe315a109c70e300ef3fbe05f2a",
+    "dhash": "001c0e0f1f0f0300"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:581",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "eb79da05d653570e96fbcc3e97f6f84ca9fe7bc9778d0dbe242ef71cab11ef92",
+    "dhash": "f4145e1959597831"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:582",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "3ddc2b3733c873177e14bc4cc0a7c4d2cc53386d85243c4c1529571d90d32622",
+    "dhash": "060f6971630f0f0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:584",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "test",
+    "sha": "b383190a8f75aa2fae7649db3f1a51560a3c83fc2bfa8496366ae4625573ae7b",
+    "dhash": "0006060f0d1f3300"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:585",
+    "species": "mango",
+    "label": -1,
+    "partition": "test",
+    "sha": "cb460eab0af392479e94edc3204caf7a8b70541138b03e6209da72e6c46e66ea",
+    "dhash": "70f8ac2eeee87070"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:598",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "5c840ae88885d93ab371edad40240f79e7077ad6df9112037de97f464a01c49e",
+    "dhash": "1836171f1f1f1f0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:599",
+    "species": "banana",
+    "label": -1,
+    "partition": "test",
+    "sha": "75321aa7051a32410987a7426e221a73bf572264559dc2f9e491eef61f903793",
+    "dhash": "9e8d81233393cfcf"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:604",
+    "species": "orange",
+    "label": -1,
+    "partition": "test",
+    "sha": "004168737d5e96b36af1fac53cf33a1ce592670a64851dd933c7411d5dd466b2",
+    "dhash": "3e1e0f3f0733070e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:606",
+    "species": "carrot",
+    "label": -1,
+    "partition": "test",
+    "sha": "9905f72efff2c16fa05a13e360bb1285128853d09d57568d54e38fb71ea1f8a4",
+    "dhash": "a0048787073f6100"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:607",
+    "species": "carrot",
+    "label": -1,
+    "partition": "test",
+    "sha": "a33143ebaa2fc9687c9722defddfab0254c5b68d760351a5ee0517deac834145",
+    "dhash": "a73673d0fcdb6db3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:610",
+    "species": "tomato",
+    "label": -1,
+    "partition": "test",
+    "sha": "b3bdce03e639e70435eecc62004a22c6fb474899cc317907b1d774cfc7564198",
+    "dhash": "d86c713266e76474"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:614",
+    "species": "apple",
+    "label": -1,
+    "partition": "test",
+    "sha": "98f362e2dd6a7bce219eeb6d7f219c757d78a158109cd9111ee522ed08d53cc9",
+    "dhash": "080e06060e0e0e0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:618",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "62dc4c3f889925f7dc09fe3f82bc95a30243ca20d38f9f53fa388918f5ad8a66",
+    "dhash": "68591d9617969698"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "unknown-produce.parquet:621",
+    "species": "grape",
+    "label": -1,
+    "partition": "test",
+    "sha": "3213c2242e74e0d45b293aa3f8f72d6c858d670d247a4be92425f5a63fa18842",
+    "dhash": "0e1727271f1b0706"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:5",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "1693effe0f9aac6d7237135c3b41c40f99d37049a240de919980e6f2b398d5a1",
+    "dhash": "0000163606864c10"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:7",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "159245b0c0c555f0b8b4dcd419549e0f62752a91ab90f7fb1a3c546c759257b7",
+    "dhash": "d0d0eca5ab1456ca"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:12",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "94951e36b5fc8470d6bee5c1f4db5dea3881cf5d7543fce59fe6f59f56db5c22",
+    "dhash": "04160e0e2b2b3f3f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:14",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "c14e9ab34ba0dc5dfcf29442ce1af992827a15da1c3105c3dfbfaf78ad4758f6",
+    "dhash": "4645e1e8cef66c32"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:15",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "d89298d40ef45e2d24b287a605ca0eb2a419429c22e171aef06b5da22e200942",
+    "dhash": "021a0e0f0f292525"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:20",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "b0d40716201abebb86bcd49ad9d3ffc99bf64ce1ca8acd29166d8b194e281ed0",
+    "dhash": "d3d29290b2b38bce"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:28",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "08e6ba15d1dbb432cd031cb52d5bb22d2e2db1967ee24ed256b80854ae0524bc",
+    "dhash": "5341c59998290919"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:29",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "5e911db7f8708b2efab53264a61d21281c0667d8c2edc572aacde1efee5627d0",
+    "dhash": "5161652533526333"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:31",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "833d96e8da0da279d0f6aa191ff7297ebabf1cd39b99f5c18dc99ce11a181dd5",
+    "dhash": "6060686860686860"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:35",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "56650221aeb1dfb5fb63a9c304d1c9bca691d9b12be4008c04f426285ebea6eb",
+    "dhash": "f676f2dbcbcdcc9c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:42",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "ac2d05927f0fa8348ea2bc75f19e1fe57435dc35d3ae32bcf9c584904caffd0d",
+    "dhash": "c94c44e539dcc963"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:55",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "bd62f89b3c201d51a6b070f2c6e3e9e5c4014f1cc3ba8dfa67f9e98664dda4b1",
+    "dhash": "13517a7bb3bf7d2d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:64",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "66133c4e28d55c9894d2f259a3a414bfd5d5a82c532b544484e2351046a3fd8d",
+    "dhash": "0283636323070706"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:66",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "fe084f7b17929fe34da4255b0d1b31978146024c570529588e6fd2790347dd40",
+    "dhash": "06070f0d59191f0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:73",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "0fcfae12bd88191768d685313252f47dcdc4ae3a1a649ad458c999229756a39b",
+    "dhash": "921c290713133d38"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:80",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "0a4e06a830376f7df7143c151b15bfc83e37ee97d88fd139371f7891531c2257",
+    "dhash": "0c0e2b2b0b0f0f0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:82",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "762057478f6d9908377db06f5d94499e699f21242934f2b002cd25f859c1d781",
+    "dhash": "07070944526b2dae"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:99",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "7365a04aeaf4029dc9e6a6e44e96090a748ada0a7d9a113771eb3fd6514d702b",
+    "dhash": "8ec4f6747a324656"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:112",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "853e33656af587d26e7594b41ed0a387eae1a1801dce22155cbc41358903f66a",
+    "dhash": "cccdece022030f0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:121",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "f735af994c0386e48423c44c7b037737d62164dfae3be198ee0e05fdec632a3f",
+    "dhash": "e68686259818070c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:126",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "6ec1e164547f101844d3b083dd6327be67ce2becd72e6581a9eae702706e1dbd",
+    "dhash": "f0f8d6c296d6d471"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:130",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "e5f5ee0b5752f0ef4bc2363ce4cbb8f31656c427c546a4b386938a7a367b3f2a",
+    "dhash": "f2c78b27133b1bd9"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:132",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "b762d8d4b68f4b9ccf7f91115fa5da4b2daa9cd017976c9945bfe10cd30d99ea",
+    "dhash": "200603612123070f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:138",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "2a546389e41d4bedf3666773a01ec7b6742c1c206f4cc018d01ce7ef1fb4f3b9",
+    "dhash": "2337674f47677733"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:140",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "c4c1155d5c3ac5a40e5f1841d1d1c9482b3a98e8b7bbb89a266c42e4d2058cc7",
+    "dhash": "f1e61c98b03881c3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:158",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "1b69366f56cd415f29d1817411d659ae02934665dee02ba36a42744cbc0ce368",
+    "dhash": "0838e8a88cc8cc00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:161",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "3c29a6763d4f265f2c7fea7dbc31b5b1df1f39b301c6c50d9c8912190ccb2b3d",
+    "dhash": "e6e69888b37b7b33"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:165",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "23364ab5c2501286377de8b42d9f4463e905d3e16669933a266647ad12f55f39",
+    "dhash": "ac9cb48ccdb939db"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:174",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "6dd93ccb935d1c78159714f86dc53052c2f3641a91083bd0a75e566a8bd1d0d2",
+    "dhash": "b0351d4c2e320e8c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:180",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "0732aa9ba6a47d0b588e8f57c27f43362eca70f510e0bf53bc751a783b9fc434",
+    "dhash": "f7d3c34321010101"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:182",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "ed429e9b8e16fe1692f9a6b59106e3ac692afd7533f67fa96e82933f46ce6e87",
+    "dhash": "9e9e6e67e527130e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:186",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "7ef38a4cd294c6a4a2eb8dcea9848734b8e143e6bba3c7a8893cf1696260a5c0",
+    "dhash": "0612b995c7c6a883"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:189",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "222ccc33167aef48501be0f1254cd87d2107a1a894a7f992d716b45f7f8770e9",
+    "dhash": "30327264c890a060"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:192",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "961f81a1fb1a5bd0b23dd4cd2f29bd652c51cbe55d3fe3abc4513550a37c749c",
+    "dhash": "aa0f999323263431"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:194",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "31fbf31318cd0a5367e4c0d4483f8a228ae753d090e25506354dca80908a92c3",
+    "dhash": "b3c7020d1b6dffdf"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:197",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "e888fd559beb8b5970292f355637fdeac3924506a95a98cd661bb87687e67908",
+    "dhash": "9accdadb13179716"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:204",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "2ed5d19a4f73db152a321ecd86e86846a01566748f4d52cd7196c9abb2b0ee68",
+    "dhash": "b1919c1a981983be"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:207",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "4d4fee8fb33be634ac8f13545b0b76795f871240fd113a3d5f10ca37eda449c9",
+    "dhash": "923226d61a3a0c03"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:217",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "2a415519289c1605316f6e3e89f2446205f06d806aaec5ac9e16cf023f72c9eb",
+    "dhash": "bfad69376f771e9e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:221",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "ec81d24a889f0c652fc10e1eebc46da73d331ca35aee05ccaeceb43634960757",
+    "dhash": "1e1e3f3f2f371b17"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:228",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "db7541575baeb93ba0e6e6a718d47363c4ac468d20594d07313930a8cc445f14",
+    "dhash": "4353f27059557352"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:230",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "2657019d539560cd58ce2a3c40b61daf26a9c00497bab8843c629e17f66fb75d",
+    "dhash": "000c0f0b0b2f1c18"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:232",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "009f972f7cad036d35140996254eca6d3b2e55a29a36b1ade378ee0146202d58",
+    "dhash": "1b3b452d1d111333"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:236",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "2ef89fec49edf8b45c89ed326998e8145c62bb5c885f8497a167e8eeb313f41d",
+    "dhash": "802031191b030f8c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:237",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "fd848af9db5cacd9c28516a9295248edeed5fbc8b2940141a41ed08e40ce402f",
+    "dhash": "0006071333030714"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:238",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "1cae1880d4b4d9eeceb65e094035741d10f65756e0cf7bf7e062b80daf26625c",
+    "dhash": "e9f47470fafe5f3d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:240",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "87f3e245c506b387913aa901ff28257b0ce45cec77f014beb4781e327871f17d",
+    "dhash": "d479715b0f0b0b2f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:247",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "afde123a3f85599ad28ef7469981743a88efa9ee76780730820671863ab83ed3",
+    "dhash": "1183335553333313"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:249",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "88cc449a02b3727cc9d191449d5a5aa833be12d9275032ad2322c2f5c0758f00",
+    "dhash": "c7b97c78787f3f9e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:250",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "43c9385942f9f4a5eab941ab7a3f22fc2f087024c4e047ea945a1652867db6d9",
+    "dhash": "361341430d3d1f1f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:252",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "fc595c4fb08f79e2feaa3c7941ab6f495f91ad1e0d58009f5949b8bb2d616b1c",
+    "dhash": "030109171907070e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:254",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "b4fd602e895902f6fe09396c4b9de5275f4b74f87485628e72b135a2d5c34c9f",
+    "dhash": "e2c0b2f04612a992"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:268",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "df0845d5b6e99f74488fa2b4fa3d79aff3d2bdfdcc2ec98a88c5590ae9bdbec3",
+    "dhash": "0d2d665ed5931d9c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:272",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "225c79808f3fbbe7b9fd1d20f2a7bb5f6c0d62791ebfcc984430012aedcac106",
+    "dhash": "363f6f7ce2e9e969"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:275",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "b815a824e6a0d9783c5207e9a9d440bf4b77c14d83fecd830a0f99bbc4ade864",
+    "dhash": "b61723334b230786"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:278",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "e2aaacc8030192f94d248f2766c3de1e65f3fda780e9866cfd00a65cc6af810b",
+    "dhash": "c2a4cc4c4c28aa82"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:282",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "3c1d8aa01208547aed62eb4c7d5d838e5c1f72bf9fec4d5ce5fd40540fe42c87",
+    "dhash": "c4ccdcd4dccccccc"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:286",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "7fdc04e07646ef3909a47f4e200da47b75f9c4bbcbb12070e8f2a7d1f4af920c",
+    "dhash": "3931341e869e8c9c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:288",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "0b234699ea5234b2b89177694875f142d832a4cfd101435eb57a548bfa9d1481",
+    "dhash": "c48e0f436b2bba58"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:291",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "00e97f44406f6d7dd2737567ac05cbc60f57a41f4f818bed7bab7017fc969c54",
+    "dhash": "ffe0f6ce9b9ecede"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:304",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "ed4899f5a2f0bf0f034b20e832f5f26c5725f0a7f0e1e00a64f39d65f5807263",
+    "dhash": "c7153d2aa98f9b9c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:305",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "51b2d7b4edc1c815a5d1d4c5fa42743e54ae00ca47b2cfd289b25adab43cd9a3",
+    "dhash": "343672e2c2c6e6ee"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:314",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "990f65f79e0d83d0c3ba2346965904029f2a5e0212f347ecd40fc0b598168067",
+    "dhash": "30371f4d25071713"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:321",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "5577e114562c9edcb2defd6b4a22b4089e0da33aca6d41182d88dba1ad12eb11",
+    "dhash": "7c7cfc9c3c7cf8d0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:329",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "036ecb5ff146512a41555d5a377d124ee1069ba9484f3606f33cad95ca94187c",
+    "dhash": "03070f2f0e0e0e0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:331",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "91a912aea66d15ef7ba9c0e0f61bf64795866a47ff3c0b1b7d9341a38da6adca",
+    "dhash": "92173b332d3b1f9c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:332",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "ea98c1bb25950894e693d38a1f1471bd328f5cc3fd4dc420103b2fab9be1cfec",
+    "dhash": "e4202061424f0991"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:344",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "561836eabbc769dd6aca153e7cd145fcdf14e1656139756695d9893bbd0d4dd7",
+    "dhash": "1107030303074646"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:346",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "e14aa7574ab4c901d2c91dfd9d3c9a48fabe5aa2d566c1354138ed45abefbe45",
+    "dhash": "9e3f35bc6f6c2676"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:354",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "92c28bdd31389cd628c9260f6b071b3f80f4a15928d4aec73433f5aafce9c336",
+    "dhash": "00331717177f3800"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:355",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "9a9131cb0ddc65f9d80d580f2540eaaaca64d73e2e34d3767d7215ae6fff8193",
+    "dhash": "000c0f0f0b070700"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:357",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "7e69ee9b80fc5478b1dc252bfa9fe334af447104dd94162f2208a08899147b2a",
+    "dhash": "abde8c4c315b1a92"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:362",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "feffcf1f0505c48d8aea08f7c3875083b99c8bd552a708fee9ad1b3b52bb25ba",
+    "dhash": "a01d176e2e1b2ff0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:366",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "1d377252c431c50f6a86a54425a5b07b90005782f610105d168ff5820f1f18c3",
+    "dhash": "0018332727372700"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:369",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "54bb455980c5d03597f9e3548279855221cc79cb76ecf84f60ac701961873d6b",
+    "dhash": "8d8da82af1f155c4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:370",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "d9577617433c49a53870aa66fc4dc5c891b7653e39b613ae79c46951d829d4fe",
+    "dhash": "eceecdc8c8caeabf"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:383",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "d25167c57f7e99829946cecf53ea79b74b82d68b4e52dfa0ed4697990685b159",
+    "dhash": "22a337176b93b7b7"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:389",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "039fc1369375dbf4f92329af4379153bc2b78f1b66a7a6c458e16a7109ae0d44",
+    "dhash": "432b323711131913"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:393",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "6d589d710e27a70e5b7bcef40a45f801fedd10c467a0c957d89362eef3c074cd",
+    "dhash": "a2c899b8b99bdbee"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:394",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "f88f4a27ed26a2769ffd25ec2a3ca24ee3223677050f3ae243e8575ebe6568c9",
+    "dhash": "504031218591b140"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:398",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "4d4833e00891142a909cd940f1b4156d3226c412c93d7d15c664b1f664dfdd85",
+    "dhash": "330e0f470f0f070e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:402",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "54efeae51dca536bdfdb70e8e10df27cc5f4f8933e8ced386f73789c4c927c6e",
+    "dhash": "72b1684a4e5a1a22"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:403",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "9b3cb8ed06ac48355018cc39b69921a118794daff43098e8ac4f1dbc4646a3cd",
+    "dhash": "b6d6a2dad275e8e3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:404",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "5d57c78294875a06cb2638b304e8a882e92f002bbc2ee6ab7803ad70c217702d",
+    "dhash": "fcc971a31f1e1e8e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:406",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "28c1714ad54080d2dc178e620e04d0d5f469b0e860cfea3a06497cd290b519e0",
+    "dhash": "0616171b17132706"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:407",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "e4eac1a10eb215817a0660eb19fd174aa7149b2e0c4b71f167c5b1395363aa3a",
+    "dhash": "b3b41f33b443331c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:408",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "0e31beadc447196a3ec38bf92f790a2efc80f3b3d53998a9f22bf14ef1357dbd",
+    "dhash": "070f0b2335191b07"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:409",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "7d67df90734fd950d85aab2a323133f0ccb9bd13a7c7bec3a3c0ef4ec38c2a93",
+    "dhash": "04070b6f47070f18"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:429",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "3fa52002a2bd327fdb67268310081eb1c902c6bedd415bcac8c35c1c228ebd09",
+    "dhash": "cb8b6b392b0b030b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:440",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "434c550779b427c3783fae19300fe184d0e9a0acb66da88e38aa3cc1699d26d6",
+    "dhash": "3526ebd9cec633b2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:444",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "98e0db991757a412721b126ef6ca1012bfe36830b916799501a11b43fb5df659",
+    "dhash": "d6cbcd89e9edcd4f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:445",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "0e474035ac8346ddaa426b70e2df029f8748fbcb8598c4a4ca5312b518cb6d3d",
+    "dhash": "9e1e3b5b0d142093"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:452",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "659a8deb9296d0efd58ce4576dc8ee99bcecac006d1e16f965dbae60de13bc9d",
+    "dhash": "93b3e3ebbc9d6676"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:456",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "db13ec225de21cbce9a708a995926b053c5d2e699ba6c73b52175d499fb7e015",
+    "dhash": "646c5c5c7cf6e6e6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:457",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "3b4351fdf4bf3f0271e943e710918e776887895bf654fa5ed1e33bd9aec2ce04",
+    "dhash": "57478dd3e3d3c6c0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:465",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "a02cc6ae4a5da94c1d6a3a8ce006b351fa8d8d3c6eaba09857ffc16491b5c4cf",
+    "dhash": "dc9f4e473f3e3edc"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:473",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "629655ef18e05fe5ba37c97398bdae57b1a0c565dbf5befd105d3a55d835c970",
+    "dhash": "121337271313071f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:476",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "69c6faeaa33c76f44132becf2127876074ed91bf13865b23649b0bc7e7b02eed",
+    "dhash": "0101018163270e0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:486",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "259b14342de4d3099ed54836a280d250db2702005acf82fd402ab5d65c2ea78f",
+    "dhash": "a24be3c96955161c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:489",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "b43fc132927cc1c73c42bb881b2aadecee8e18e22993ac7a6a6485e9d2c8121c",
+    "dhash": "92bab33327c54c6a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:501",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "89bfc9087d05093a3bd15244e1f8c63dec4a8fe2280313b2b597208052ec7091",
+    "dhash": "e9cbc3f9393efcfe"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:502",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "7789f22b32762fe8572998397818328e20c9d73898a5c866a4f11cdb0f7f6f80",
+    "dhash": "89693b96cd5156c4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:505",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "8705ed9d2549e3d1dd70bb0ab9217009b67a9e61105ab9b638141e275e5e0f6c",
+    "dhash": "00c6ccf6bab0d0c0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:509",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "28a2fe7dac7206a85ee1dbecd65ad5be46794ea98e25d1ec39bf9044aad211d1",
+    "dhash": "2a32175313330311"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:510",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "a0d409a45c0d3a3733824d63488cc56df8ae6673e2b2250543a25563abd8c19b",
+    "dhash": "eacd98b9e5c74dc5"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:512",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "e62f7d381b6b96a0fa65a73841963b1c98d1eeebe55902184ed267a2701cb298",
+    "dhash": "a23676fbebed6d37"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:518",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "de98ddd9f6f4cae37539a9f2ad3a3ad11847f8108e1aef0802c9deffea17990d",
+    "dhash": "18180c0c2f0b1b13"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:524",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "6de57839201fa6669a21c1203a646d0a2d25f4094a027aa879e40a0591d1b852",
+    "dhash": "0004c6983c07114c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:531",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "c55fb9b4b47c8d64838625068ddd6d6ec546212edd1c4c405bcec0f65d945179",
+    "dhash": "63cb4dd999090307"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:533",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "3972ff46980befd89d7757a02701e06b2d8a6f6d6e12a48df48a9223c1da531f",
+    "dhash": "38e870d9c6ac9a9b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:535",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "c756d03cda5eaef8afaf0efcb6a5fb0a9aad57086cffa40f1a7595963ef7991f",
+    "dhash": "4564cc0c2992d1e4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:538",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "32c5b5ffb77ebd93563c07984c7860460122a94109b0d9265fc3c8b7ae6ee9e8",
+    "dhash": "134727655300e868"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:544",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "21ad8ec420a523112e8097c4e784d14dd625602a1746b49973ae6019ca991ae1",
+    "dhash": "77c3c5d5df57575f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:554",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "2d9315b00a141eaee0069aa8b021364f752b45ba9edc6c7129f034bb6d52157e",
+    "dhash": "ece466c243668e2c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:558",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "774f585ce98b9e4a46c6ff79c23b130ff549dda2889edc73ca454b20f613e6e2",
+    "dhash": "0cc964f434349c8c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:559",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "a89ed3a03ac93e2d5581417f29a43964ec0b4c9315f61e6309af157b89314f3e",
+    "dhash": "372713511d4e4bfd"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:564",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "e72a64b68df179a8f445467b2d577d0609f199aad746b522c55430817119e511",
+    "dhash": "0c0e06170f471b10"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:567",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "45463fa1f0bc419c64b66838f70c66afc5097eaa83b16f573acb712e8ab2e49a",
+    "dhash": "b44969292729692d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:570",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "a31b0c4e09c5aa96e8d97fbb5d2dc3485003e090068ae1db7cc0e6dcf793d7e1",
+    "dhash": "f0e8e4f4f88c0c8c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:577",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "7d3e30bda8fdb79e023d912b556fa41d669a8537f1b2e05b8f913c371b0702a5",
+    "dhash": "cf8f0b131f1b1b13"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:579",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "71ac3b816d6256f73476bed001231b9938ba7c7dd131613538a94c06a1bb3a58",
+    "dhash": "0206060c1c72c080"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:582",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "f1e6f777d08c229f7ac9182f05ccd0a33757b026b4e551f0fd3adc611f4de25b",
+    "dhash": "4244834dc91b274e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:587",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "3b0e91b41e58e88dc0247fa0e5882552188cce85c45def531fc4cf5fca6f832f",
+    "dhash": "d231c9c869e9e879"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:589",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "32ef138a7cc7f48c004a6bc96a334fea5eb0cb879e2f80a2ef47d35c571a4b95",
+    "dhash": "f27148d88a12339b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:596",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "6886453e5780d2f7639a6616576387d1900e3b82375e47d59269b95e59a9224c",
+    "dhash": "0603010001030f3c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:599",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "98ed0dc075c8c176ac78df3b38e5f4f6999339e2e2fc6063bc93a47be8bd9753",
+    "dhash": "c096f6a804ade8e1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:600",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "9968cfbc67971b4d52d841892201c15463f8e875025867579ee546fc6acfb659",
+    "dhash": "c8ac4415999b99b9"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:603",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "5c7d3672370a348fe91923f2a94018b91552705a2d5ead45f83051aeec88e609",
+    "dhash": "17333afd312707e3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:607",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "624b815424687228ad8b7f3f467ddea3ec3b70ade33a513571d468f3021600ef",
+    "dhash": "4bda3b3a3a389c7f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:608",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "b82d4265b144f3c2e48bfd77b9b1123cecf753e692e75837af8d4d83f65a5d85",
+    "dhash": "eceecae4ee6c7cfc"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:615",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "4f0e5b6e88a33fcce9032bdb92388f18efd376fa86f590f3ecb8377bae3ed63a",
+    "dhash": "1d4d991b195951c5"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:616",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "669c6efd786d253807c334c7b20fe08d1d430e840a1a2041d7e59fee7e753bc3",
+    "dhash": "3e07b414d6395959"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:620",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "e26e76b3c6b60143f3511e2ed3281b495fc51865ac67606719bea489be41cc8e",
+    "dhash": "0f0f071b13131107"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:622",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "1a6e7447aab063f22a52768433d10487954002b07190d4c9bf0b990b53c75cb7",
+    "dhash": "b3133b3b0f331727"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:627",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "2e75d6d9eb522fc202078f86be846c0f7281c860ad5f1700806f460339f3372e",
+    "dhash": "ef3f3f6f9f936bff"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:642",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "1897b1f12cdd9b26d2dd4e6e383370a37b6f9b8dbdaf0c4c24b7b000d31bcb9a",
+    "dhash": "180e0f270707060e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:644",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "c9919ad868d289e6479e799d07ddc601f86d30ba801975100b7804c51ce79708",
+    "dhash": "a998586b4ead26a6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:646",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "7df04fb59cf8665e575ac3d212d89f44b87515f57420e37a1591f952129caff2",
+    "dhash": "d4a0acae2a7a7aba"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:648",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "a623e6a54c1cb9039b9c9b83d8c35302e1cdab24dd313c0e0ce7516dbd38aeca",
+    "dhash": "0c16361f4b191b06"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:660",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "e2a54b79da6029d726d327a7b5c9e80af00b2f9af3915eb9d725c0dbeb56518b",
+    "dhash": "6f2f931162d75733"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:662",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "aa1491d9b7bf22725fc2f4412156db6f57b8ceaa1c0fb856eedf4afdfea820b5",
+    "dhash": "f4d464f1b3363434"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:664",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "ffcdfbe17c2f54bd1cb2ea61e01d40011fc376c0c80791519acbf0dd385e5cb6",
+    "dhash": "e0f0c0cc8e8ccef6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:671",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "2654a6736ccc0df5bc90302e31117027eab12a3ca36b21ef0fabbf4d5df65a42",
+    "dhash": "6e8b29890c518d8c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:679",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "7427560e4747808cd62b2a877e4c5a7ca05162bc8b1ba5b747a7d02959acc4e0",
+    "dhash": "f0c0d88ccc4ce4e1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:683",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "fb764b8432d5c37feb38fba60e110f8ffdf9ba545ba1c9cb800003b6dbb6b380",
+    "dhash": "ffb7b0baad24731b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:685",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "dc11e47b0d5dc34c8edde5f9a023a9e4dfe50901f8927967b87c26c53beae572",
+    "dhash": "2b2f0b1967423519"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:686",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "9fe442bb06baf40f4d34c2ca8b51fede427fa03e2c91b387a74e76efda4fdbed",
+    "dhash": "36864ecf8fa6a492"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:693",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "c265efcc5738c8a2659c0af9f38a700b96f70f10feb6743925a3b120260ca885",
+    "dhash": "9727661e3c38b0f2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:695",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "3a0a7bcb1df189706758af32fa6028f0ee451c21bd3850490c9a5d3f48248ad9",
+    "dhash": "d89c1d0f2f27078e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:697",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "d26c323eb0df2cb31d2c31d0e3e04d2aa8f9ac94e0d2241f230ca06203150630",
+    "dhash": "000e2b3d3b272302"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:699",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "bce731ca3e79caf4e3c0ab2a9f30f9aa71486513d7e4fa93f80536fc46813c70",
+    "dhash": "21f5b0b1b5c8f060"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:703",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "0f9391aa0dd59fc11759007893e6eea72abfb435e27c9a9db335f4f73e202636",
+    "dhash": "fee72722e9e24d79"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:707",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "f25ed6ac02f12b67ee8e49c4eda52049847e7d6e6277602b50510fd31e5d4b59",
+    "dhash": "0003038eccd0cc00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:710",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "1cbcda69263415b9cba2b347c4da505f81cb935c8c642409636e53cbd3f863b6",
+    "dhash": "8c8792969492314b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:722",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "6286a49364e4fe4016994ae6e1a9ba8b4e52ada8cdc1a78f7067830828aa127b",
+    "dhash": "064727056533371f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:726",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "1f374263ac83c4a04bff527978a7aa7430d6f17ddc333075d9f94d7aaddace98",
+    "dhash": "70ccaaab296b4a8a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:732",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "d9f2d1ffb3923a98062ae2b3caf55041d777bd92811f81cd930810732817aa0b",
+    "dhash": "cfb8f4f2f31cb92b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:743",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "455f6387dc6ca4aebe718fc05f4f05d95bfd9c525ec64b8c566ff48f4604c008",
+    "dhash": "0206071f3f3e3860"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:756",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "5ed69f7116aa3a194ef48bdcf233d652206edc633544d3e68c40aa7bad8f5363",
+    "dhash": "000c1e0f2f330000"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:759",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "998470e3782fbd0f4c576f109271ba5782baf600ab0252f76ca867f7ba3f5998",
+    "dhash": "f2d9948a8ab21243"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:777",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "0556ac22159b323921949ce51b16088ee34169c66117b7ee45292f1fe2547ab7",
+    "dhash": "797974f178b8ba7a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:785",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "677b9ce7f7c18e2b794d4cec0a628a3d64ffa10650283f662d02261934945acb",
+    "dhash": "3596f48cd4e58b1b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:786",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "445b2cf4614db5f821322303ed1a051b0964c43763d7a4fbccaab0d7319b42bd",
+    "dhash": "02030d1b3f3c7860"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:787",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "902c0300ffe6e2ba09007cfb6bf76c8e2a8c2a03510b63b020cdbb5c27df8953",
+    "dhash": "2cf0e8f8387cfcf9"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:788",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "99e8ec20f6687c524f810bd746dd77fb571e1abc1d1daa571f992ba7d2aeaa70",
+    "dhash": "99994a4f3738584e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:791",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "85ab179dfaca50a0452ade3513be17429280fe3012da232f3a32ab2958c7c75e",
+    "dhash": "70fcfeeeee2b8ee0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:796",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "c21a6288746a0d376823c7e8188c40c8e344406c626002ed592fbb15bb5167b2",
+    "dhash": "6e7469c8e0e0c160"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:800",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "d0da4bf247737c45b1eef8290c5975fdc1beba3f989b86dd9aa267d49725cad5",
+    "dhash": "000b13595b3b0f0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:811",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "818c818b39fcf5eaf18be736389f4276f6679a624c08d66de578789cb235c938",
+    "dhash": "d1a4a96848c89459"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:819",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "d1178f6125b1b871074e319b56d421e7120ebcd8ba2ce784ea228e25c4cbd6b3",
+    "dhash": "000e131b1b1b0e00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:823",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "404029728e4b39c8182cf71347579a1c9fc52dedaffba5bbbaa8487bdefed515",
+    "dhash": "26c68c981861c1e2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-0.parquet:828",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "a525913f93404586138f3fb1fd474ddbeae41662389b49033af7683d1570f274",
+    "dhash": "b3b3f3636d743424"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:1",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "dc1c866a02b9d381990e8485f7faa21e4ba865391c69ea3b6100b9588e323fff",
+    "dhash": "10909c32703c7c3e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:12",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "57346936ecd63882d4fede72275f67452e0e7e23b2741b34190fe0acfe9f4e2e",
+    "dhash": "9d2aae30763496aa"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:13",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "06a36c68925aa1a6f13d2ab2668ca4d088b0668939fbeb0c7dc1e846deaf89cb",
+    "dhash": "1a2e26738dade500"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:17",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "d5f9d26ad7b9b2b423806dc1957e015aaa4f4fce42910e9b4b50daf5ed46eb18",
+    "dhash": "062482dac8e3472c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:27",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "dae27ebf4349ab89bf9d13d9d98fe390af8dba668aeb1b721925bb8e20427914",
+    "dhash": "b42612494c04c6c5"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:36",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "d4fc99d8172e5a4c9020b0451afa81d26d890ef020e33d730a28ee300502ad9b",
+    "dhash": "faeeda92d39b6cb6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:39",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "1497b4deb24e3b5eb60f03c3438edcda5e5a4d574f62926e4d08f77aed1b0301",
+    "dhash": "52522aacacc4d0d0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:58",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "49044fa069c7c9ecb59d4db8868f2ae46e6cfd7e58d1aa4f474a17675c095ccc",
+    "dhash": "c8cad39e90c4cdde"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:59",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "90100bc6d4daa3dd836d4f697489ff9895b648690bccb562b2cfdc62163e430b",
+    "dhash": "222251435b5bcbeb"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:61",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "39971c08bd669952e18c6110b7b4ca076576cdc88f8944a9b8ceea2da203d6ba",
+    "dhash": "3f2b37071b131706"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:73",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "bbf3fb15b427699a970a0cdcd6bb860023eb8d269bdfb9fe2cde58fd3df7a80b",
+    "dhash": "b20745850d4c4503"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:75",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "42975e856a938a09acda009ac90413f6ea6edfbd2f543af4db8a99ce05475141",
+    "dhash": "2627bbe34366cd9c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:87",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "b709316e866fc9cad361222aa086de7a6e3e0c127992d94cc85ee39fd55eb514",
+    "dhash": "ce8a82d2c6531b5b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:89",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "2c0932d8b80153fdf96f8f1d13e33124b8fde5b46b3a07a23277b4c691edf472",
+    "dhash": "484c911919189899"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:91",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "9e0db346833d9a0dac9571547e9130622e884c3807680e9db3b58bc8cb8f859f",
+    "dhash": "dac95253cbcccbcf"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:93",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "f0df73132c1475b4bb1ae883375a0682ec271d217b4a12a81db328fb71eb647e",
+    "dhash": "c3440e134545e193"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:98",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "5fdb0564a65a4120eeeb88c1be97fa866ba462267cc296536f87d578dd26b557",
+    "dhash": "a46a43cb0a216178"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:101",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "81d3cda5ac98caf4d63e50935e5743d03cfe6b6a1d390abaa6ff45e7e5e78665",
+    "dhash": "0c0c080e0e084808"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:113",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "fc3b0eab9865bdd9e2bf16567f917e0f3fbd8867de9372563865eb4065bf1fea",
+    "dhash": "c3652646c6863535"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:116",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "5c90acf7594c3fffd3f31f87abe4c4aa5e061e740c70eceb65d03d6df12425c7",
+    "dhash": "0f1f1f1d3f3f1f0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:119",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "aba77e5d58470464f8c5be86aeaa44043cd75838ebd068e6f04856d4964e8ce9",
+    "dhash": "9b53ad2c6666d193"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:121",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "b62434ff6c8511768b8f9fbd0a76a193e908c57d447b5c0a17f01908aa8bcb41",
+    "dhash": "4d4dd933333b332b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:122",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "c28d36fd280ef24500ed275ac9789ca43839a5c46915a78cfe2fac2019b1ee36",
+    "dhash": "3371e3c64c481a6e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:126",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "f0bf6a30c73136ba7c573bfb2cd5f5b9b2c6a7ba1503c3fc2518ca6eaa36acd8",
+    "dhash": "c0d88c8c8e0f0e0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:127",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "997ad176f04aac1bfac763ab65b67291d290e3b948b232b9223e3d0f14210825",
+    "dhash": "388e0f230b1f0f67"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:128",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "e4aac2696a7febb05701d020ab1fb0eba08b7a7d4d3f389cda96b4fd3a498181",
+    "dhash": "181c5c4e4f271307"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:133",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "5ecfd6530b3e8b1e67abb24954e502895a66c11fece5e424886ad5170c87ad0c",
+    "dhash": "4b6565a7a78d5a59"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:137",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "3da9c7ff845e4de369278cfa7c2d8d3ccfa48e4f3e82de3fd2bff8e355c8b1a7",
+    "dhash": "1b19eaae66e2bb35"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:138",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "761571e4d6e061758091dc76323f2fbb2a5549ecb6671c65995d60548a7f8bf8",
+    "dhash": "3b313134377373b3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:141",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "93ae390dbfbe96c1c0f89c87636184b82e5861c8e4b1f5bd1dd05707e203dca5",
+    "dhash": "95a629aa8455c408"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:143",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "5331bba324690d07a0669453785797a5ec4c4d427509008536bee1d0e9ed013e",
+    "dhash": "00607919310f0f00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:147",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "ecff34aa38cb5ad145cffacf7850dd51cfb6c401561c3f4eafa6e183e5892cdd",
+    "dhash": "073333333b3b3606"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:149",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "37fc0e152c4bd2004a403b242ddf078e3b7531c64495d26eb1112902d455a77d",
+    "dhash": "18f4e4f119839cf8"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:152",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "d712d8951ea0def64735573993edcd34050f7cb2583014a61c672c7c0779abb2",
+    "dhash": "02030b0f1b2b070c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:161",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "bcc52406f486f81d13c085044fd93c32655d4a006d1f8e248936ca6a3aa54c60",
+    "dhash": "301889caec3c9f4a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:162",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "6933effbe75e3098ab9142cbec8ecc748704222648da3ed3b534c8715279f4ae",
+    "dhash": "278eeca7464929c9"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:175",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "cbfa6ecc958705f5e7f09b5c19b16b9fc0142e7db7ffeb0f916c1e244b0a4276",
+    "dhash": "000c0c0e0e140400"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:177",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "19a5fe869879b870b2cef1c13408859afca9b1f5b7c20bc532443933a456d279",
+    "dhash": "e6496ce7e7bb5919"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:188",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "1175d53ce49b7ee6286552b3f6d64adeb6e0eaa1dde0922ab693bd3dc459487e",
+    "dhash": "060c173307070e00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:191",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "11ab08c237378aa953d55cffcd3b26cdb6a89373d49404498c4a18b381f82409",
+    "dhash": "043a661a9d96da4c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:192",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "550f495c016abd44bc39f9621efb3bc5eeca05e73dc2900f9c29e48f0b24b347",
+    "dhash": "8a2025a9ac06c682"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:195",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "cd0119cb3a03d13a75622f98225434b98db30884748db3e1ac1d4fc1a552024e",
+    "dhash": "47cecac2a2998981"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:199",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "4f1c629a3677806dcbbf0ca6b8255f8baebdfbf471ffaca3ad6829ba66734414",
+    "dhash": "e0f4326170746891"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:207",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "d70750b8d99135af831a98330f64f2e4ec66a8f2049f905953d717ee859908ef",
+    "dhash": "80c88c8686870f0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:208",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "e96b0f3d76364be83df0bece06eef7c345d9fc54734ebb2c304b493434ea66a4",
+    "dhash": "3b2b4f1717253783"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:216",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "241ca3a66a695562120eb5b2e70f2d04eddb5369d855dafed69cfc864300d0b6",
+    "dhash": "b5b06864c8d0e8d1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:220",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "ce575b3e67b9f0fed860b6ab4e6c3143afeedcdf61e4556fa32bb61514409978",
+    "dhash": "f1e19adae465ceee"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:224",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "834576e938d8e6c487d0798580d608bea733845af1d9691fa53f29c8cdb87c66",
+    "dhash": "00123313291f0e00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:226",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "def3ee2a94bc8bb10e4db02d7b7d10d50a1ca8fd28a585f51d236693983a633f",
+    "dhash": "00181e171f271100"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:231",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "0d8dcbbd888e64fb62b55cf60abcb0a40dc70ed6e9a1f227543dd9ee98cff59c",
+    "dhash": "94134b5d0d270392"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:247",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "13d9f3bd65b758035940faa2b480eb08d33b620dec45a09a05ea97b50db9694e",
+    "dhash": "d0f0f0f0d6ccc4c4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:258",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "b34160bbf258892906510739cd997f25475c27b7b630a80dc288c404e1fd9419",
+    "dhash": "f9a36eedecfcf0f0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:260",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "6b9ced2646e3e6fc3c08a45c721da90c702cf0e625f8310f883501fd5563d971",
+    "dhash": "fce4c7b1e161a393"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:264",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "322ddeed45303bd3fa40ddccb5679d93af9cb2c59355bfbc68bf6d0f19c8ff72",
+    "dhash": "f6d4cef3929ad0f8"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:265",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "4e4cc27785300c3f5451a34f21b53e58b89eb5f2833bf9aa8b7238c87f8822e7",
+    "dhash": "b258642666c647c0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:266",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "1d5dd3379c166a59a493f3a2e410af6f31888fda5103a64f96ca5b3acd01b63b",
+    "dhash": "b07162cb18c9c4e5"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:279",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "3dcb673a0801ce3176de41afbecddfa450da6ec63399b2e10f6b74f971d1615c",
+    "dhash": "a231991131306103"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:288",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "8db281dfccb53205e6d1eca5538d69b111e2aa0e39dc4d857469345fe0151d37",
+    "dhash": "fcfaeed4cad3f6e8"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:298",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "38755e5332478febfcd26a97d30b05833c9b4a7d9e58609102caf44c27a375d3",
+    "dhash": "366c4646cfcec4a1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:299",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "a636128e8c90cae0cd28861b9f4a68eceaa1f06ce6316eb8065b66eb52a87d0a",
+    "dhash": "664657c9abe1aa1e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:302",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "1172ee4de2dcec9d1f1e43d9c80d99df19b876f2325d082f6f132bacdf3259bd",
+    "dhash": "3377141e1c0c3dbf"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:306",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "9af94e2539d519970e49b167309008c7fbfea10f35a98ed7715a71e879e550e4",
+    "dhash": "4c870317178f8c4c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:307",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "dbb5821d752e6ab45e3ed546778ca677fa17279350c379aa91dbb422a9df18f4",
+    "dhash": "f07671f1f1f1f0c8"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:310",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "7c6d317e4a82a7f978e2be8069d0d20ea15c49d6dec33284e07c2367b9586df2",
+    "dhash": "3878cccce2c2c8c0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:311",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "b1f90c2de08dbf26154c5051f3ea887d8f1275498df05a3d886fc2e90cfcc5f3",
+    "dhash": "0f0f1b9f3fdf773f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:317",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "4b4c155387d6c45643875e760e515ae64e17e16a49d4f08988e836f1b5804ea3",
+    "dhash": "b018cb83a6ce5b38"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:325",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "196991a4addbb4e938be0a239b0461276ea78e6433402e072bfb6d96eff460be",
+    "dhash": "0c0f0f0f06060f11"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:328",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "998fa318cfa5ea63bb4f7cab01dbd7f6b53b92c1816825f8b721d5a91d10e648",
+    "dhash": "b5c91b2aabe84869"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:330",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "48297480973caf00bcfa6e3a7909520c795b965e4a17c3b644325d3766170dc2",
+    "dhash": "ed55d6d6bdad5252"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:337",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "d77144984539f6a5f69ecf6404eaa3d91789b1c95672962c70f612f0f22a7b44",
+    "dhash": "203c1e1f27270313"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:338",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "efc399d14cc1eadf0ecdf33e8a99a5af0eadc2d0916a5226bf6f74343c4b4914",
+    "dhash": "0044644829ac0402"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:352",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "2671fb2ab12d72aec0f42b9de0d33b0dd023dda6e6e2acf58683b71aa023e3cd",
+    "dhash": "6e6e26729d9db356"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:392",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "bc02517cff1ea48f2289a367c605eaf43c1d871141c24d580856900371c1a08f",
+    "dhash": "743474765474971f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:400",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "492cd541a6b8d605d702ff0784c17329916a1682c499fc0077e511f4e5ce6f1b",
+    "dhash": "c68f8918de5665e3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:407",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "4b4dd746a682560528adda6f768f42a1ddf472fcbad9bfdab50257ee3d28403d",
+    "dhash": "b56cc4c8a484eda9"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:421",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "e4a44f0e05c49c7c3413a5261b9b37628525483d79197f649c3f8b2f8b266900",
+    "dhash": "c426331b2f170f0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:425",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "b12d75fb6ceec623decf67078ecf96e4f7bb135a12142005b0360a57961864b2",
+    "dhash": "d6e6a731adace4cc"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:430",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "7c71c4b87cd82cdfb098825b7ab73c33128a968fda79b6057f4374a8eb7685da",
+    "dhash": "0e099b87854dce8a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:431",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "d7a36abc1891231981c4c3ec644ece1a133ee3e03b82661bfa17b929e3bfbd4c",
+    "dhash": "2759d90d35b3b32f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:435",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "8d94fa85e307bac84f6c045e81ffbdc9cdfc5bd1a9325bf825a21423cd4bf316",
+    "dhash": "f0e4aa9ad4e4e470"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:447",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "c06798168799d0b79c69bcb1d6f5097d00f1d1807ca0e4f37e1bc83d6ae45637",
+    "dhash": "00181f160e0c0800"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:449",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "3a9b9d8f05c77153731da280cc2b1d371295f84abc7d87ab1bc23e38a03b71c0",
+    "dhash": "928b2b2607cfcbef"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:456",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "86c422d733914232c92348334e4faa55e7d139abbf8b74f152c6524bd9ae5c99",
+    "dhash": "0e0f1b2327270d0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:458",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "fbb1757d5421e118f3c51b054df84ef1982cb843149c50e58e2bae43e876c955",
+    "dhash": "edfc5f0f476f1e6e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:461",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "6323103833d02bcd08adf242f56c26a10cb6f5975f1874f3edf9189e1b967d66",
+    "dhash": "8c9de724c9289819"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:463",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "25f1e6581b9970ae5db3f7894fe808a23a52a9c266e25f0423280273df1a3277",
+    "dhash": "70f0e0e4ecc0e0f8"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:466",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "456c8bac0b73502a0bceb583ab8944d1909b6fe24b14c2e9f46ec897e3822311",
+    "dhash": "7659bd3dcfcfaf3d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:468",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "f7ae8293ff45fe35a058bc250684ae9358fdfbd84b1af0f9433b3189f94a2351",
+    "dhash": "2535313373333333"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:475",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "5e7409fd651e3aa110ff6083abba06641c0419c89936116e59e18e28867a1349",
+    "dhash": "381f13070e000000"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:476",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "a09a96ff0376f4f7306ba7586c52f15f63ba09cba4d7f22b2f19cb7ade0cf9d6",
+    "dhash": "cac2fa79e1674999"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:477",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "f3e93cd631482eb1ca6574a791386479e382852f6d2a5286c0d184a25b4789f3",
+    "dhash": "c0c0c0e07031071f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:478",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "89253f1543c667d5f92182afc8c12c509d6e54e8b54574315a2df8ecb7220829",
+    "dhash": "34a42ab494519032"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:481",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "6f0b621a341d68a9d3fae99ab3ef0f6e6aba6c42d2e49e372534337e6343595f",
+    "dhash": "0743515348d919d5"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:482",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "659483f495cf7e13f7fcfcebcebc626fa429a3ddc72122fcc8dcf46b0c01620e",
+    "dhash": "93b3b5862a29458d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:487",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "6fdeda1056c335b0432472ab1e92f421ba547b3b8f04d1ece20a9f005fddc824",
+    "dhash": "d2e56564b4b892b7"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:489",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "00a3ef6a7412ae9fe7085e4afdd0dc3c3e94706a275ed441ab5e1066afe546f8",
+    "dhash": "3826061613171706"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:491",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "e591c0de26d7c4c04f6db18b7a21205b6407ecb0d6a673086908cfb69b98da37",
+    "dhash": "c60e0f373b191f1c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:499",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "fb3806de438f388eddacad1abaec22693b02b1766be6a52b67a833068e112f18",
+    "dhash": "9590cad63938b489"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:500",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "9a9930054adbb94dba99004f99602d01fa852c25a6eacab34324dca3ab63eb56",
+    "dhash": "9cbc9cd9f9c9cdcc"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:503",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "e01785805865a8643806f3a5cfe91ae8039c11dda0dc05e0e413448a526fd1c5",
+    "dhash": "b08e868e888e8eb2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:508",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "e6e456c4139b61245e7d6d68e69bd4aa8b35f7e572490fbce5b1d48ccfec8984",
+    "dhash": "33198de7d0ba2f3e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:516",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "6cf4a09a489364a3f2543ecfea377582a0ad3dee0fa99e8cabeaaa9094f9bb9f",
+    "dhash": "33294d4dccce8dc9"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:520",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "24185a9342d9130f5acf9b96d6b615b37511f320843149e1f3870d75f39e4da6",
+    "dhash": "f9ad9d5c94a4b0a1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:524",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "b6df30380d8b594e9eba3d35e567f527490b2150c6958f61360097386abc669d",
+    "dhash": "e7fdd5e30b9f878f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:526",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "3a128840f97d3e5d17b2118712b2a5f8d98544b542fc36f1bbdb8b7ef6e02a1a",
+    "dhash": "3c6e7e7f5d1d0707"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:531",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "f55560e5538f7089995e5fb8204c66c27e63c95571ea8b501f4c582a275777c7",
+    "dhash": "99b5874ac2131e19"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:535",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "5d62e6c13e7aa99a1c5e49ac2607f4ce3798eeb15f9977c78a6c71c91982ab51",
+    "dhash": "9bb03c30315858f4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:540",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "4658e46a09c0a2a5254530e7bde9aad4ed3b61cf3a2270d609072d2060169afc",
+    "dhash": "06070b191d3f2e0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:544",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "3c1ad7e36f9fa98c356932d1ed22837c440cc247bed50454cccb2faed62065a9",
+    "dhash": "f0f0d4d4d4c4e073"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:552",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "3aef0fda1003da1977a26e500ed03da60abef00d682b7d3c96f35212b36df6af",
+    "dhash": "fada5d3832b7b6f6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:558",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "287397cccc35b00783733075753518d1d346323e5fbc0c7e2ea612d620f0f7bb",
+    "dhash": "3032371bd90f0f07"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:559",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "0cd65d3bdd5c66e243732b3c477b316ea146fb1c891be8794a431d6de79dd7be",
+    "dhash": "b3155757131a2f6e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:562",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "112b0ff32f3b0755b1d15030bf396dafd3536bcbd503d08b1b829145cdc39a62",
+    "dhash": "2b232b2f0b4c5a30"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:575",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "a63c5655ba5e5a9eb3ec7fd3d46264c1ebf272b26a727263c86dedffe0de667c",
+    "dhash": "ec6e6763d3e3731c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:579",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "df5c853bc14e2a263b5022169aedccaec96bf83f319cb4f924005d36f3b11781",
+    "dhash": "1b53cf99149cb71d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:585",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "713b418de2297e2c21add042e664ec0a9d82eea1fbffc7261c170f285b138176",
+    "dhash": "ccd6a1e9b13014ac"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:586",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "fd2f78ea5cffadc57f6e712451e7e0062aea0accaa4568820edaabd614d8ea16",
+    "dhash": "141c0f0b0d1f3f38"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:587",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "724cb8d29bbbd25c1878eba4f00bf92a38dff06a5e32eab231efd78db21f25f2",
+    "dhash": "0141c16d33171b07"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:591",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "a3fba7eb7d5ec832a15e4e53dfca79ae6bf1cb1875fa58f4f0e333ffb8840ae0",
+    "dhash": "262626262e262b22"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:596",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "68d9ce70b7e98fd8960c2d6817efa02279e9afdfbf35615a9fbaf80971da995f",
+    "dhash": "00003c0f270f0f00"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:597",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "ebeb1766ccc17edf134f52f7e1cfe763938d9de42942ba3b8dc0ab98e73a4910",
+    "dhash": "d3d1c34926b333b1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:599",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "aa4763f650b01eb4871c97e1eed90f0a35aa66e301bdd474afdde81b66fa72a0",
+    "dhash": "70785c693113272f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:600",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "5a984b69a64b281c92abc2689c79b1dc201cc1441609363059bd874f2067a967",
+    "dhash": "080c0c0e0f0f1f10"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:603",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "344fe62c329c9ad6815996a4e5d7b5e7190cbe19fca5f5c4e2966aaabbc40bbc",
+    "dhash": "186ce4d8e8f5993e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:605",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "385aafe94256a3d46f257e6354aed63ed71dce4ad0cd2164d8086a4688243eed",
+    "dhash": "4ae4c6c795d8dc9c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:614",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "49beaf07d508ce9cea03d7c057c0d5167af25b2848c797a9d327cc352ea4e3f7",
+    "dhash": "0c0c3f1b1b1b3b33"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:615",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "d7195f9eb8a4947f1797a69f90b1767c42bdcc8642d25183cef6da843b560ed1",
+    "dhash": "e86af6ceeecec872"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:618",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "0b060d76cebbd6374fda84a98ae342bfc2962486954b2502905fbde72d3b282e",
+    "dhash": "1d3b735b5b4da79d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:622",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "d400c78e48544b42831773a9cc8be8abc7edf04803951f20255e46c68694a73f",
+    "dhash": "d494b494b1e6e2c6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:623",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "058be865727c681cf257e75966af9549071a377b46fadc0340b56d8a11e61315",
+    "dhash": "6b49494d4d0f0e0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:624",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "c8e4e1ca90942e687f6a0cdce63c3fb9e75501a73569f15fbb07010ced6e0e57",
+    "dhash": "9b9a4d24b6c53b89"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:628",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "0d043138eaf2228af29f6421309f040e0559cb4b7adc817c4d68304ba0c0b0d8",
+    "dhash": "646c1c1cce2b2b2f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:631",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "57f738ecf3200834882303f6f2add556c9e3b6408010cc68c9bd16502067fa04",
+    "dhash": "10183c3c2e070706"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:632",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "bd55dac2bbfd3a49a73d790814d7baf02e68fb065e14eee80be765dc6f36e0ed",
+    "dhash": "8b073567111d170f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:637",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "f4d229620dbba60bd5d262ec24bb28a95c9b81bf6d9445431e2a83f86f51547a",
+    "dhash": "381f632b5169ab1b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:638",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "e0f7d6547a213687a5e314553695adf8fcdffca9bcf03e87fd34aa27f9258513",
+    "dhash": "e88c8cadad55d9f8"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:640",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "edd68771f75f120a13f4563fd25352c5482542fa241abd9f57749cba59d19103",
+    "dhash": "098961c710737b9f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:641",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "26c863442878c31ae2e960e35ddf97d10170746c41f4a3a136ce3c37b0d37210",
+    "dhash": "cc4e2f174f070b01"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:643",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "564cde3439d6767845edf233f6100c63c9ce7e07ee91443076ca2298cebfff55",
+    "dhash": "cd8c8ee361d9d9f1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:653",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "bc66b23299fc0a438d4f99cafa9de2394083cd445dffc8e30ec9a5055ca9dee9",
+    "dhash": "2ab8d07565e49496"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:654",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "7a045f71554a07f257ea763ea7ff153383e3ed5c1110c94838ec45a7e5f20861",
+    "dhash": "98905adc9c8c8c8c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:658",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "7790bb1117ba8f890b8200731f7bd92381684cc362291a1743c5a55c46267aa0",
+    "dhash": "66e652530c4fcd0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:660",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "4245ffee1ca2c8b17106749aa90f1bfd50d2357141c933d800b9c40c069c5e39",
+    "dhash": "000303034f3f3800"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:662",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "d1d4e0c53d2c214165f3ce1cf55b01aef9234517736865ace4c16f1c79cfcd18",
+    "dhash": "041f79f161c78d39"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:670",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "26a5aba0af7f3595bd3e58433986e87b4fca483cea4cb05244d410d8f97afbbe",
+    "dhash": "80809f090b0f88c0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:679",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "f6ebbeb022e4cbb3a7c769374df79c9f14b224b2ac554dd5f78aaa029cb95b5f",
+    "dhash": "899b97c7b424b031"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:685",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "497c5634b273b4fb8b6b1771680407e35293a90a56b36cc55feb6b05241bf4bd",
+    "dhash": "2030381d29330f0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:695",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "697e7d061b9d310704758d7e21a1001b71a66004563b88985f4203a7f3eca422",
+    "dhash": "18cce4e6c6c4cc8e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:702",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "66d150754933b2f7fdd456c14203813021bdef3804a523c2b4884a88bb57071c",
+    "dhash": "c9046464f0d9ca27"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:706",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "15ca8aa870b99179df9f082ec494b57a460529a228a2ad7d71c33430ea628072",
+    "dhash": "9a9e9b161371aeb4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:710",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "414002c9bfd1426dc6d293c0349900f9032b3ae44c3dc8e1cf0a833ccb0f3aa7",
+    "dhash": "a4e6e4d45898d95a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:711",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "de638aebc122343df39516490e4d94943dfd9d32ef31e58e1a71ac039ef0e19e",
+    "dhash": "adedd959dbd8f4df"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:713",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "819413970ed38fb3c873f3ca4328f556b53248adfca73854b45d22ff8ab026da",
+    "dhash": "e0a7476727060387"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:716",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "6d6732941cbe22783c897e8c737d2af2625c56c396c773b25cf12f64051278c3",
+    "dhash": "e0c80f27554a2db4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:720",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "f705606cd6b8a1bfd87ca3c65e88726261d9ce9c20a55f4837903e4bcc647472",
+    "dhash": "5b5b5d5b2f2f2f3f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:732",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "1f0200177dee3dc6ffe95257721b1afe54f798aa2c135590d4f830197f8681c5",
+    "dhash": "d4d1f4cdc96898b1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:738",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "199f7d9564f11b2dbf00ba2d21e2064e8647ab3ace453026f8ba7a6061ca62f4",
+    "dhash": "23330b1b330f0e26"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:740",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "81587043aa557b6611f3792e6fbe72a28b78d10c8b1d6b6ba2d43c0f7ed7e6a9",
+    "dhash": "78fcf2b3f2bcabbe"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:742",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "aaeb6b0ec32a9490ebba5a9a09cb144bfa43ae078435d803f7b147a6fc554517",
+    "dhash": "9cb2b0b121c183c3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:745",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "ff809234b0f7cbe8b41c06fd54c1b9959f034543d5603646867c15dd25470506",
+    "dhash": "c07879e436667c7c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:757",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "8a007502c7460f1c94745f143a5e685a45a70ec9644548b2c76b635fb84c8844",
+    "dhash": "4d18961d3c102326"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:761",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "831df1c9afffa851b0e92aed717c11e33a45701bb984d2d688f026251e922b7a",
+    "dhash": "1c787179769e8cac"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:762",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "f70777e0721c5dd561af21e4e074c325465c20396ebce86db4f45a095c4254e9",
+    "dhash": "280919460b1a3034"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:764",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "564d93a6a12d7a8549dba2962d4c2e52da7a4632104611fa7bd255bea6a3c817",
+    "dhash": "93bb6df4d4652933"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:773",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "95d1d9d456c096b49b9362070db7432d4331ef72d57191dd3b1fd1056231b8ef",
+    "dhash": "868ed4c484c0e4e6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:774",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "2ab5eb7599e3fa0af08d4f3b5ea0b38d4c09875266504536555575bdd3d6efaf",
+    "dhash": "55b1ab5095919496"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:779",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "777b961ce60b96cf2c1b0d61c3bdfe09a5ef65d00cd2b41db729c160c9750f13",
+    "dhash": "5161d9b112999999"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:780",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "f6bb5814cb9d21ce9788c3ad1588541225abc697de4aa91641ed38b8706a1100",
+    "dhash": "49cde4a4ac2d3d5b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:782",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "e90708d43f389abbafe591963982ff305e3bf7bedb2b38337150f4b36f3234ec",
+    "dhash": "81635256d6d696a6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:784",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "e6f9415a66d8dcc8968941ae60f73734cfade04b9727a5c9f32206a60af00725",
+    "dhash": "a4ae27959657d316"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:787",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "53f03119b8f3ccb494422164af3ba8dbc0a0202f68a7cfb9132bebbcb74ebd7a",
+    "dhash": "9d693363071b0f13"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:788",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "f77a870d1665c541eeb1e6ba53986cbc3610dcf454403e87594e52e49121af16",
+    "dhash": "003a2d3293130307"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:790",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "0b529f0204bb49db1e3afb45195c5a395ef8552c9a67d8b8add3600337bf8dd1",
+    "dhash": "f0f4f63638381192"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:792",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "7f711b1f1bc202a47d5a35b1ac8e2d701e819b1f6b9c60d86c59dac65a4f6a98",
+    "dhash": "c31876d3d5d5db1f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:794",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "20f0c85d6e6aace6e417e362f2c756ec2854407bd0b3069ca42b95847f34af0e",
+    "dhash": "1020231350133305"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:795",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "a84c0892a4dc1f20da658d6f88b8aa0e4a7d308fa536aff4b17cd7ddd580a19c",
+    "dhash": "4bdbc6f71311b3b3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:811",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "b86f198349c8ce720676aa267cbb6d0dbb0fdffc87b658b6170e5a67d1f1ede8",
+    "dhash": "ae9e929e969a8eb0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:817",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "71a5147ec177c92877abb320d888c1b97a10f6b4ee9be5ea7be62ac4fe99f538",
+    "dhash": "69e0e2e330330517"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:818",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "d07644b9ef2290f9933b7b56380b49699bb4a7bc0a74069a8dfe08470593fa64",
+    "dhash": "0c0e131b3b1f1e0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:820",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "3cd14bcba0e683b338ba1d9a73ea0cd5be76b2dd19385719b95fa20e98ddc531",
+    "dhash": "fb7b5d7464392a39"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:822",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "01319ba6e314b8b10b3f8e133c0aa02ca0727c14f6bbe88affc65de6e3b1be91",
+    "dhash": "9d97d793b0b8fc1c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:823",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "52390a8bad43488489e73070ad70f46577964b65774bb24124b3cdde99005f90",
+    "dhash": "19bcac5ce1e3d6c6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-1.parquet:830",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "2a22df42ebf1898f5acb4fd2d63c388109a0bcc4188681b01a8a728b070d2e4d",
+    "dhash": "93a5934c6a931a0d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:0",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "57c08f12cfcaf9daf5faf11502a603ffeb26d2d18c06289bd26e6ec8ce61d184",
+    "dhash": "b2a4189a320c58a4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:3",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "340a79520c0af7b1c96153d6fcf55c95267882429a5159214585cdeab7cbbf77",
+    "dhash": "9243d343c387970f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:11",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "78e1a6ff6ca001787d6607bdc8011e4a706e1adb640fc7a06cc76a94d24c6503",
+    "dhash": "48ac2cbd8b89eca3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:15",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "5f8881d19ba1aaf5810b5e217c5539d933e1d78493e1ac4307857afc2c21f7df",
+    "dhash": "6653a9adadd3b3b1"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:20",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "07e31e70bee3530c3383835e98559dba5cb7ca3e79f4ab8ea6d1479db24aeb7c",
+    "dhash": "0307091b13374919"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:28",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "2d5f98abe073439a53a83a797362e0f515df777a47e64c261b32e47d2eacfb34",
+    "dhash": "e0e0c3030b070606"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:34",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "a5cbbd6fd4811fc0e705441a70bc0dfad6d40372adbac94bf510311b6a165a27",
+    "dhash": "744c4c4a72566c7c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:36",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "0f82d890ff5952a3db1f34854e396cf8339b79ee7c0878af67147a254be36d64",
+    "dhash": "5a3274e4606765e5"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:37",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "2ab07656f2b87511ad3910b00b0f9f987f344e10b8b96e7bb4b1d9172de4814e",
+    "dhash": "c46888282606ca78"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:43",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "3b168951a72472a0f6070fd65c624e419b7841c3f5232fa24eb475295a40aead",
+    "dhash": "14d3b3dd4d75b7ab"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:48",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "05745d0735c0f497491d978262a824ca74a00569bddc03e008acb3232ca0b8b8",
+    "dhash": "8ba4b6b194f67236"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:55",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "fb55720b960b4a8253b0e1562e8fb38d9ec3b4c035b86514c9b226a20fe69732",
+    "dhash": "83e3630741230786"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:56",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "433b2367388fed9677c9759730991777371627393f9ecd24127000d5e330a3b7",
+    "dhash": "a6862a2e2a5a75bd"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:59",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "582bb48e39ed4626179ca51e91845c57c89ddd9e14189831500d1aecc14287c1",
+    "dhash": "bcf0e0828082c0c0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:71",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "3f35ffe6d49026f15dab2426c0fcef2eefff11d870258d2793ed785a6209db92",
+    "dhash": "35cce95bceb6e281"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:72",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "0c771f3f74624d3f48d63aa2d4c3587e38f01db863bec982c514376c21c70ab9",
+    "dhash": "588bb3333830113e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:78",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "aa997645989898e6efd7c422104cf8743d9516b8dc9647ff83697aa930bf3de5",
+    "dhash": "ad643071331f2716"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:83",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "0d09e48695d1ebc17b28de0c3b9e6e95d5cc0aa84d4b54ae7807da452c80ee34",
+    "dhash": "cdccc4c7c7e66931"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:87",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "cab05983127b801d34a7ee329b762b915b5dabac44a7662be97add1330485ad1",
+    "dhash": "c3163da42a24a6ac"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:93",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "8f49203e0f25c419413939164ab384b0ddf8f3081b436aa9b258c7f7fac1608f",
+    "dhash": "cc7ce8d6f2909869"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:95",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "d4fe865c34a0460361bd3e7a51d4f70f16612cfbde63972eabde752374d670bd",
+    "dhash": "e676343c2cedfdef"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:96",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "651f1443339abd65b3c2f1e26a4adf89155d488f88baba2f1fb9405c0aa242db",
+    "dhash": "0f1ee3658d8a0a9c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:104",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "19aeda312c013b82c6b2404668c89044728afa13fe31daf6046848b90a00f33f",
+    "dhash": "e36347cdd9b99913"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:113",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "619c31938a0274226d0f98ff489e09cfa42c25f09851f4ccd96c3950233397ee",
+    "dhash": "003333313133270e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:115",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "2d65fc02896b75a871e7f9dc588e2b6643b086a0db9da8d23f2b8d5d22a52d28",
+    "dhash": "941e1f171b2b0b0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:123",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "b3487d792e196506357df2b810144dccd7c05383982cf6f10aaf5da2df462aea",
+    "dhash": "00061b1d7e4e0900"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:134",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "19c2c46d4291e93379b60d4ba2636368184e777bb2349dc4fefb973ee26aeafc",
+    "dhash": "7c0f2d0f57c23b3f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:140",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "875b2fe83200611bbfff485941aac5baa8b4b6d4681edd762a3018b7c8415690",
+    "dhash": "3fbedff79e968e18"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:142",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "ab9136398e5bb122f6b56837204f37b88fa3db2f761add955805db4c31f8d076",
+    "dhash": "b4fada68a93f6649"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:148",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "a6b6225e1f1349667aa86f473e3aed3d767a5a9d674efc37918d2d506fdc0c1c",
+    "dhash": "c71e1c3491312b29"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:150",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "006a821794a918a662a6124033e1ced65894e276fc8f6acc1e3c3c6056cdcc21",
+    "dhash": "131b08282c2d2d0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:152",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "bd46bc62e2739f9b4d84a07ba7ee5247d9ce15870752dad35d8beb8b365f6d6a",
+    "dhash": "ecac6c544c2da2d3"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:154",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "7f26af066cf36f2b97af07c9de0c3403f894ad58006650deccd69367f2c03da6",
+    "dhash": "5e3e373e38b75266"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:157",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "84828a7dc8d68c6a22c95ed2a3a0917faef92a5965d44c0fffd87562944b3fee",
+    "dhash": "0909cb7363260e0d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:159",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "f815b101e4ea584eaf536ef82c47a6a55eac3451789d67b57577cf6f66603ad3",
+    "dhash": "737361e8eede9c89"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:182",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "9e1623bd5caf4cda9bd11285ed5921771ba5f919a412b7d58e20770380187309",
+    "dhash": "ddc97577269ddd99"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:193",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "5fef65333bb2c4b22009ba7d216325651dea05ba48ebde73db539af23c435ff5",
+    "dhash": "1c1713010909030f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:198",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "7ac56d7673bb9dfc05503fa7a855443ffcf37cf486d81a3c396205b3205087d0",
+    "dhash": "4e8f1b3f3f3f1e1e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:207",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "b3b85f17f9cd839a798753373d1f6b9332a1dc75a77f1f028b8d3a8ee3c9f97f",
+    "dhash": "0e1696af4b476766"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:208",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "4ecd768b651af892f9b3d0445270146c3fb4b74bfe5e1274f2ba3c7787064bb1",
+    "dhash": "870f053310111111"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:210",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "145d62323c116a25d3a4a4c7cb54728d2fc43a29e085e7b6573a035386f2da2d",
+    "dhash": "f2e9e1d1c6c8980a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:211",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "0c7097cc5725578201758d1a62668b43dbafe3e0f42e27b250e42c13218a9085",
+    "dhash": "30301f192b330f0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:212",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "0f9f645c4c5db54b18adae06f4988f952e18484e3ff851dd7dae9349c82e46fc",
+    "dhash": "1c9c7c78f1ccc1a2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:214",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "aae38d254746564b8a636156ff61301d24b82ddd43193e93ece2aba5a735b29c",
+    "dhash": "e9cbc30b424c2d87"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:217",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "0407ff4cba80018a9a53b05ecac92002df33497efd7e15c5521adef059dcb49c",
+    "dhash": "2c349f495b63240e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:224",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "0ed101cf533ac4dec53124e368a962ca792ef396cc7d198648bcfb1676ce9327",
+    "dhash": "0c8ca1a72a08c8df"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:226",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "25d29c870eb3385cc6dbf6b72cc8709a76ba636e0c3ff9f8b33fe283c030e926",
+    "dhash": "67f1b9c4890c0e3f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:229",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "c1e1aa96a23a32adda47d00248bca584e78f742a601d2888419e9199747bcd2c",
+    "dhash": "07011371333f1f0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:230",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "b9d5cd6758650f4d81211f4cac53417f65b5261cbbe48c35221df4661211937d",
+    "dhash": "0b0b0d0f1b2f0f3d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:232",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "ecd4a8f0b6d12c8668aeffe09340ed2c4ea2db3d4e102ea7a7cbee9fe2a9d29a",
+    "dhash": "0019594974330f0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:234",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "69deb3bc5466c65eedd4e2fb13bd04cf9731bdf49e54170ad2a73daf13c1ffbb",
+    "dhash": "064644f5b3abd6e6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:239",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "2c1b878cc31b426023b227b6a38a4a17b845661b4402fa5d4bd953330b354960",
+    "dhash": "080e1717171e0c1c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:240",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "b05251e65d12d511f8454653c94289ece6651e702df9aa3cc58018f20a2fcf05",
+    "dhash": "8613686c7b54c6ea"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:241",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "37c318b8ba4da9c6ea30fd30d2b7f6aa9e961c113e8f759d11e83f8672d05dce",
+    "dhash": "03070f0b03071f0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:246",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "9929ff0a21ae520163a908513fbaacb3b7a6011bb0189f25596e0315b8299462",
+    "dhash": "0e0e0c0c0c0c0c0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:249",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "cb5259c81aa8c82b7d64188ab3475cf1addbb1119abac37df385f02382ecb1d2",
+    "dhash": "a0ecdeeede59b89c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:250",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "35cdd2a5edaa42d68a5e4c9c36d26cdfbdb96faa4955d9148fb54036e00fd5b5",
+    "dhash": "caf8f4cfc3c7e63c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:256",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "e98a70e5e2e0dd063793cc0613eb7c960bbc335351d21b68aae404b614309108",
+    "dhash": "cf67664d9f9f9fdc"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:266",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "b3251a028ae9a6adca272f07dad56dd68f07bc1345cf62e88065f96fb2a1057f",
+    "dhash": "9cc8ce1632363616"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:268",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "e626e2d03238a425fcc6da14103231e7d97723b6e13b6359b68376184424a5c0",
+    "dhash": "f0c40717595933d4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:271",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "5f113790f0fdd5cfdf14f8854b3f6b70b91372fc68aebeb8610cb0594aa68fca",
+    "dhash": "2017272f0f0f1f03"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:277",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "9001ad77f1955bf3f1e85a8b5fa9cfb2a8af74a4493e4746c58ad939d04a8f5a",
+    "dhash": "eeb369e88dbd9c80"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:279",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "cce8eb1a4a53abcd6d749a85a6d27c017bfe2d2cc7f8e3a692240b5fde0c8cf8",
+    "dhash": "69e37519d0d9795b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:281",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "6102a4e673189ca299b037402c0185fbb48795e79eda7b0b365a0b1ecd2c78c5",
+    "dhash": "c8ecd2faf0cae698"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:286",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "df2034754e3d89700f88e01923ddf924247b3352450294727bf4b7b72f2351ea",
+    "dhash": "4411101118189c8d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:287",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "5b698b4a060bc3d2fcefb13420e692095a0fd53e82ed24709bf9ab54f03e3275",
+    "dhash": "2020105a6e2e0767"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:289",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "ef71b294a52bdf79661d9b21c3eeba6cf273483de1abe4427071b0e5fa08d230",
+    "dhash": "b92335a9291c6864"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:294",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "ee4f7f696e087f981ebe9d75a271df195bbd5e4d89a4a54a754f63a6046cd671",
+    "dhash": "c00920a0e0e043c2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:298",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "1ce0d418590e984ae1e0919253f612f4bcdaa2ff11eeed42f7d94f3c3acbef0d",
+    "dhash": "d06949d59d8d8c0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:304",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "a3312d6a058ec77c0df21f096d716d5234a68f23cbb71a74c82de4241e9b461b",
+    "dhash": "ea6d27525a183232"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:307",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "a9ec4a78a5e442f2f3be0b1aaf64a97f3c84d50ee349fdc6122271f53622bb92",
+    "dhash": "001b1313133b1f58"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:313",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "52ae540a6ae5091f9d11ed66b2720c7b73e82b80bb796ba153dabd9e474ecc1b",
+    "dhash": "9cde9686a6ac8cdc"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:319",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "0518d8dc80ed84ec7d59ad2b1c23b52cbf978cbaf18a5ee387e246970e67291f",
+    "dhash": "f1fad2b0b43c6666"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:330",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "d8de7bc50660c4d0b4992bca86c8e21d009c297d5ea1710b30e8e8b2c832347a",
+    "dhash": "3121599991b09858"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:332",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "97b4f8505f29f6672b6f2dd4582cd9bea3482e7c6dee7d20391059d91f859d6e",
+    "dhash": "edcde2aba9da839b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:341",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "334809383c9efa14e705b6b01cc2998317c27c663febe07542d8769456b1609f",
+    "dhash": "2303393119192101"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:344",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "2ce41b6aad34745ca4c6efd0c1c5a0ef9b9cdc0f415f118b21dcdffa0bb69830",
+    "dhash": "b01c1e41c3e5a9c0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:350",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "fc9162dfba45a5bcba1c64d6a17e4ed572b29f7b7a22368be29d54e2c0d70ef3",
+    "dhash": "4248dace0c260e0b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:356",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "7571d26de169a8bbdbf72356f1362ed7305a43648f71af69d1d79dadb39bda2f",
+    "dhash": "cc86a799d3333bc4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:357",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "019845e826a287fb91a6c05485ada019969a8bbb8eaa90b8a6004870ee54a9f5",
+    "dhash": "b0b8b0bb898989b0"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:361",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "44b17cd9d52dc7ea8c21741e89a31e998d8a075ece627e9941be4478f147ed09",
+    "dhash": "0e0e074fcd8b7366"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:372",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "464e7a0c44f22604c97eb74040fdc5be62abd99a63bb0bc7aeb6c132c320c723",
+    "dhash": "e56d551b4b6b0c15"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:373",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "61015687541bf55ca131438318986eb2824f15f36161950903f593c54ea6bfd0",
+    "dhash": "080e1f0b2f2f371f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:374",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "189b02edfb91f34e2a093dda4e25d1195692aadb760a1c4af6440722b8f62f40",
+    "dhash": "6921a6aa5c45611e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:378",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "c5f69c4f9e183ff1e2cd187cc782d4a399683d2dbacd3af2362eb2610693480d",
+    "dhash": "e3383cc1e1969e9c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:379",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "2c6794073ef820b49a0e925047e8eb12ad20acc9af883d2c28933f9f81d148d2",
+    "dhash": "483e665593b18180"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:389",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "611e37fba1f3d5776b01c44dcb270b0a26b5c7e07e9dad47eeda9fe15e2c815a",
+    "dhash": "0d0b076545010706"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:394",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "9851a5f6dd61cae279f77e605ccc5176240e78edf87a24f9394b1f810ff5df35",
+    "dhash": "f06266c3d2dacac8"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:397",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "481c70da751261ee2048c8d8716bb141b28af63b5b4543e04bbc75d65dd5d9d9",
+    "dhash": "313173a72f360e04"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:398",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "93bf3a64ce8293c57f348fc636793c9fb245db3523d5cef974ee67693c08cc12",
+    "dhash": "060e0e1336361e0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:399",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "d626bbbc60a2ddcb67fa0499d0ad972c0b9a572c6f772c7baf96540d5c42344e",
+    "dhash": "830323430303068c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:401",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "31d7ad6ccc15c0ac9354b7822e10ee2da62e4f691a1d2a2b92c7d4bfa893ae59",
+    "dhash": "e1c1c1e0e1612204"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:406",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "59dab2317abd825ec92ae6554070ccb335a3b3bcece7517a205f2424d82220f7",
+    "dhash": "0a0307071f160f0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:408",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "d81af6ee6b987ca38d89611b49e10adc29430c2e06117109123e3606c29f03be",
+    "dhash": "9212232524642531"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:411",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "5b6613fa2c9800489e10d2b5b22e21abbbf1763c5dd540b97188e14217e58493",
+    "dhash": "6b77d3d3d9ecabeb"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:414",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "9854394f9e2eee24ed6cc3f6f56cf03850e12de0855c0e6c692251f2986f481a",
+    "dhash": "070f0dc973530707"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:416",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "904fa418c6be510ff162b2f2032bef03505f9a5fec81035d2dcbf3bad2eafe28",
+    "dhash": "5e2762ea742a93fe"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:418",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "cd9e58b2373458aa5091edf938104c62020bc39896057899b103b478338e3953",
+    "dhash": "dcbc9f9b9fdf8b03"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:419",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "938258ebafdc7691fb7ee113232966d13d76140aadad04ad17a8cdf5c72967ee",
+    "dhash": "9c6d63640c667238"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:420",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "ae4b12fa3f6dede1719104258e595b2ac2a8bed8b4cb9a55d9b1083aaa41a6f4",
+    "dhash": "3121242436353505"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:422",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "af794b1a1cf28561b9a675cecab2fba9a0549b417cd1a29f30002eed101e2c1b",
+    "dhash": "bff7e6c7c7665321"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:423",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "00fc9058787748dd3225041d7d3e29bd7ae2047456130b1c44eafa86b28ff073",
+    "dhash": "3c1e361616160e0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:426",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "ccc0c53c7bfee6aa31e0ea5552df02b947a7bd3466b6986cc81e8b6c30bc68d1",
+    "dhash": "5170f7c3d3199ccf"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:429",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "1758fe177d5b83867bfe00b13b1bc69146293d31ace7b0a07e6c4ddd5cdf6e24",
+    "dhash": "c8c40725a9cab093"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:431",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "08d0ed3f5f62d3d45dd36f696a4c623e09c403fe4e5d8855f0b444f929e8d9f5",
+    "dhash": "8e8f9793a38f1f5e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:437",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "465968815786ac5d9402670ce7208702b851cde5b93935300bedddd2c2d21884",
+    "dhash": "8727370f8e1e1e3c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:439",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "11c0c237e11f55b0872dc5233ce49208efa878144f8721acc50c0642d9ce7637",
+    "dhash": "e0e52cc7cd4e1b4b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:441",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "5d2f0a9db34410bf2c185e4ae2d06d49e2abe10b1267c719b9188e1f152603a9",
+    "dhash": "c0c08993a2a42102"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:456",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "2eba6b94d611648e318bdbeb6c2278edd06e834342fdebc175cfaff223e3d8b1",
+    "dhash": "196d0412d696f87a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:464",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "19f969449e0c10b9f9ebfeb1902e56222466183c96e9118f1c7d915434080d94",
+    "dhash": "5b3f26bdec273719"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:466",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "d2df55e15c44cec74b32343a75d09ea169b72e6f5d88d40dcafadcd097c347dc",
+    "dhash": "000303030f1e1c18"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:475",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "297c827c555a3d4c903fb73811a6ce5342448946e08519752e71768db532018c",
+    "dhash": "1a59e9cbdb6a6e6e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:476",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "a7f7faf1b92c4813842e6a8204e652aa07fa2ff6c0ec6c4407780ac8855c7ff8",
+    "dhash": "03635b191f070e0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:477",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "162708103009b69044d624e3d3503f6333f23528aec1ebd207f8a66090defc2b",
+    "dhash": "9898f2e3b2b05886"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:482",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "ec019e979fb11d91958d5567ea1efd562639fcd9dda47b27f9fa71d95d9b342c",
+    "dhash": "600b372307197f2e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:489",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "9033d0d886fd0eb1727a63f0edbb34a5a7184d670e63a9fc192cd7ecfed40590",
+    "dhash": "4060602131110306"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:494",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "7b6ad46024c71ffc7879a91a7329386b2462e4381be5cda5fc21346f66b31679",
+    "dhash": "06030911132b1d1d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:499",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "0540571a9be3178e39c7b1067358c63f4b0b625fe115035ba1d673eaa8a5c33d",
+    "dhash": "000c1e1e0f1f1f10"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:503",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "76094ed8cfc451de301646cbf0f049ae6768817a97d47de6079c5b073e0c42b3",
+    "dhash": "391714bc3c3f1e5e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:515",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "8dfac01d734ef770d00de2b996fcefb12f3e06970923fa44bad01c0a4632ac10",
+    "dhash": "4d9eda2a4eb2646d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:520",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "498b5ff3cf367247b6ae146dc7606a07bff499c8102238f3522ffb870b7a84f8",
+    "dhash": "34300bcb87933fa7"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:522",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "9ab3693928bcf300c77d5c2092cfcedff350b55906d3864aa3ff89cbdd6817e0",
+    "dhash": "19080e0b13979f37"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:529",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "17a46616ca3558057191f8d09f6ba8d9cd0ac3b90bb348e212fa75f19ed7bf5d",
+    "dhash": "ca6aa5a2a1c3cc49"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:536",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "40bb08d5b328142aa96e1e128ff343cbe433afef92c10cf38013c317b79e7b65",
+    "dhash": "080c0c0c0c0e0c0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:541",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "fc25a610ce106ca6b8b9dba87f4aca38faf8ff7821052e44615ced1641125b0b",
+    "dhash": "367373331ad8fee6"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:542",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "923f4aef31af50219b3a0456fb0f303b13f3b79566031470f1735e692d8e7a4a",
+    "dhash": "3920929612000113"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:553",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "21fc6788d28b3d3d689b6d9e08770a0682a00ba80d824c60f0ea8aa5ba5dafc0",
+    "dhash": "1c1f1b32310d070e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:556",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "4bacac68d6b9db3aaf3b33b517af35aec3958f286bf16082d84c6892dd36fc60",
+    "dhash": "8f97929bcb4bce8d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:558",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "1340712b5b30df38f1d5b6bcba98cc0d8aa7f990239d1cde43d48e93c7429c71",
+    "dhash": "e86848cb91b1634a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:559",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "889fb94f959258846270640a9fdb4858ee1b3ce41e5a9973502f98326687ff7a",
+    "dhash": "070a1216b93b339e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:574",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "d6669d9e32b8a2fd0681241ccd2c109178b3a6a8ae0aed67ec6a1aa99b0cbc81",
+    "dhash": "64393313b2985855"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:577",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "722e1734552f2906a7217abb5156e6e138521d528e7f8a7da742652fbb567ed8",
+    "dhash": "8a8911b04af4f4c2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:580",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "15574eeb4491cac733cd74533cb45ef405d59b3fd9b7f8fabbe6007aad4f8405",
+    "dhash": "1b13337b290b0bab"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:587",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "11e5cd65b80b14b10de29ced0baefd31ff3afc990a66813fb1da68a0ad4f2bcc",
+    "dhash": "e1c0d092921301c2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:588",
+    "species": "potato",
+    "label": -1,
+    "partition": "train",
+    "sha": "4dbb790c214c9a6104ed8ab01af8a435df8effcf0543f3bce952d0541181b18d",
+    "dhash": "2725a3992626343d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:591",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "f99f74ad1cb50d019e65994827fcfe38e2c2118c7c5e8c0aa56acb06abddb68d",
+    "dhash": "3125042933038b8b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:599",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "be5a2513960f8528c87212e745d3fc58dff7e7e70c27152e17627a62556fed2a",
+    "dhash": "3030371e1e1e961f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:604",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "97d7890237066227fddda79a384e6a22c924e0c0086f044efea98fda68c9e43a",
+    "dhash": "a87866c286c66268"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:608",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "d62ffb3afb3f375d91ed9acd213e942db6c2729dd758e05cd0607a691c27dc0a",
+    "dhash": "3af8e8dc9f1e0e0f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:610",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "4d1b28ed035b150de5faafee73bfbe97051c85173c593f0d73177ac5deaaa1f3",
+    "dhash": "69606bc9c2c78dc7"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:614",
+    "species": "carrot",
+    "label": -1,
+    "partition": "train",
+    "sha": "5398abfda21c0e305c90bda05f7e2205ab827ef1cea6a06ffe4b88edb1102771",
+    "dhash": "83b54148f2bebeb2"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:620",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "4fe87b198a23683156ca05b96ed1fbf7d9bade1a6202528e7ca07cc4ee47f022",
+    "dhash": "c9e3e2c3c785c5ee"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:622",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "efb92c2e8e5c0d70c2813691e5340283ebb5eeb0e325c11ef957ef98fdc12f30",
+    "dhash": "9367c1a69d190b8a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:629",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "cba9f4fdfe7648c0c7c4eccaeafd2f0479068298f6294f32090e36f4d91f57c7",
+    "dhash": "0c0f0b132723273b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:656",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "3110ac25fc3ca16d7e3b4a155b89d68066501e9a7013fe00c4eef0990fa44c29",
+    "dhash": "220614b12d60481e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:664",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "4be16e060bb58ca7f9876e374d6849c13770a77e24104ce0c060d792c9523719",
+    "dhash": "4ece9f9f1e1c3e1f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:666",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "6abe571e40014a0cc0ec6739a22331c2a22c498fd5bfbb54efe2aec4436572c7",
+    "dhash": "1254d49595052d29"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:667",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "dc956e6eb6045808792c2288b6ce1d51a1f9c534c0120dd5fa049023be16ad63",
+    "dhash": "4bd434606666238d"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:668",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "f02d4484d64948389d358a318ae76eba97f9b1a70314a387d25053707db2b428",
+    "dhash": "de9282b2d2e3a39b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:671",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "d20c9e214d0807bcdaef998d2bc60c62f538e966954ece284c321069d8d30987",
+    "dhash": "186992929292e273"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:675",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "bc95e1cbb4eb341da8967dc5e59d1d36a894fcfea707e4575bdae95ecdeddfef",
+    "dhash": "00070313072f1e18"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:677",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "9c846a2b1f5e081491f36c4142a01301f7417a8f149c7f16ab8034e667606498",
+    "dhash": "b13a286c1e4a0b9b"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:679",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "94f5dde9a2d2587c33b22acc3d4ba39ca948db1eee74244acb1d1070650a6dd5",
+    "dhash": "1c1c1e166fc3170c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:682",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "1364f45bed4ffb332fe8b4bfbda98507a7c44d7aa093d05037214ffd9c8f800c",
+    "dhash": "66c6caad0bc74b67"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:687",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "f81ef0be99ecf3c3716f3c29e92ab6fd4fda6366537665f7db33ee0483bc5c4c",
+    "dhash": "0f1b397971430f1e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:706",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "f41fa87587f72c9db3e8b11c4ffd2cec3c29a8562096f5c96ffc056914799459",
+    "dhash": "61e296bef8f4e4ee"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:707",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "a273f91dc99c293ce0941d027422eb9edc7fc0e0a850dc0e0a67bc44aced7c1b",
+    "dhash": "00040f170f0e0e0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:708",
+    "species": "mango",
+    "label": -1,
+    "partition": "train",
+    "sha": "0cba87a74cce482545dd6dbb9701eccb6ab63b9e984742eaa3fc08260e60ccdb",
+    "dhash": "bc383a32666e4e5a"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:710",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "2a2f62d387348a68c0e9ccfe7a3f72636019067655ffd50bc3962a0712cb9504",
+    "dhash": "001f3f3f3f4f771e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:714",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "4d01fc9e8aa67c768d0223b2f7f15f9def5d1d3e51a56ded84e669acfdc10610",
+    "dhash": "1c0c2e3e0f1b0701"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:723",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "4a2e5519c7e282217381acbf2d0502118640c138a86ac04c0a13f329b8e5fb1d",
+    "dhash": "3e22ae6707afae15"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:727",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "abf9ffed07430f1a7d49532c3719c5211ac15e1772db72a108020a03e4b0959a",
+    "dhash": "c9e3b1bbba387878"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:728",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "afbec9ec4ac554100c10f9dacd67c831289303d0ad390342e52ae10eb3571183",
+    "dhash": "180e070f0e06060e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:729",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "6f3ecf14992586852e9c2dca4e7fde546883a4cfaad73f672fe85e14a41a1347",
+    "dhash": "b99d6befbdac8dcd"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:733",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "d5363abe607c04a076f9422c9cf7b162dce7b2819487bdca073d82006d352fac",
+    "dhash": "54a5ab9bec5a3a58"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:738",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "17b2e91555166bb1d0f7cdaec880feab4069da3eccc68a99d8c51abd3b901d7a",
+    "dhash": "dc9c86d6d6c6c4cc"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:740",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "a17ca53122c7197712915e65b9e288841dc214f80603eab0d0d95559ec6fb77c",
+    "dhash": "06071bc76767230f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:757",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "d96997711b83693576b202b457f104fa3a047ab375722e837f142cdebd8fe527",
+    "dhash": "79346e4a8e8a2b2f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:761",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "feb5cf8c2e7e75679ce81606f2ceeeb9990d577cf51328a8a59055d0c994e51d",
+    "dhash": "040e172f0f0e0e0c"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:763",
+    "species": "banana",
+    "label": -1,
+    "partition": "train",
+    "sha": "05ca26e5db8a787d57c137cbd9602ea8a304fb2fdf6de0e5e007fae9727ef456",
+    "dhash": "0707030303452b1e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:766",
+    "species": "cucumber",
+    "label": -1,
+    "partition": "train",
+    "sha": "09b84da5cb7b996c5e632a06ce3b9e9e032c0766be0e7f6783ff92af73a4e21b",
+    "dhash": "0f3d3f3f3b331f3f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:775",
+    "species": "grape",
+    "label": -1,
+    "partition": "train",
+    "sha": "e8ae4ecd65c5321ee44b605700d735bb8af04d0352e1d1c5a0311557ad470e2a",
+    "dhash": "1694d6d62aea5a58"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:783",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "150cb666d0590e0e0d80bb9c2f408da3c18ae7d2800c755fa44b0c9e8a0e0d6c",
+    "dhash": "001303233737333f"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:788",
+    "species": "apple",
+    "label": -1,
+    "partition": "train",
+    "sha": "3ae526b63830316379223325dc44d442b76ed43055e47599e9884ee3a2fecc9b",
+    "dhash": "d21198fcbf9bdf6e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:790",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "86fb5931ccf367308c0db35ca1a58c4ea52776d87027360d61638a8b5f7fc8b9",
+    "dhash": "d094dc9c9199b3b4"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:791",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "51c3d8341dd00203bcbfd544fed4a726a59b59e3d222e5ea10376971102280a6",
+    "dhash": "f19b331bcc6bffde"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:793",
+    "species": "orange",
+    "label": -1,
+    "partition": "train",
+    "sha": "fe9359e3d3ebd087f81da89da2d827497b81477f905ff9ca55f625ffcd0d3b23",
+    "dhash": "9bab55d90d51dbd9"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:806",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "d4d539c9634f29696d7a9539b373406e028a934548db9ef7b59feff74e2bf42b",
+    "dhash": "b3b1cccfc7cd99b5"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:810",
+    "species": "bell pepper",
+    "label": -1,
+    "partition": "train",
+    "sha": "583ba15b98ccc27626b799d14d4cb436600baf6af1651ca603c7b693a979ef51",
+    "dhash": "505d556561715555"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:812",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "5fc2436c9dfaa9e2ba1df4b869dcc46b134d9d88ad6c3a5adf7817c5e33b9989",
+    "dhash": "6f4f5f2f27b31719"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:813",
+    "species": "pomegranate",
+    "label": -1,
+    "partition": "train",
+    "sha": "0c1c44c47770726593849621afc9020f34ceb004f4df8cfaa33a23481cf8dbc2",
+    "dhash": "07499923131b4f0e"
+  },
+  {
+    "source": "recognition-extra",
+    "key": "rec-train-2.parquet:820",
+    "species": "tomato",
+    "label": -1,
+    "partition": "train",
+    "sha": "3d0cbf9f08bf2d4fac4b9fae8e438f92665ed330e51a0b306feb8db60280070b",
+    "dhash": "ae2e6e7672767777"
+  }
+]

@@ -1,0 +1,13 @@
+Historical v3.0.0 transfer evaluation. See RELEASE_QA_V3_0_1.md for later browser and PostgreSQL verification.
+ReStock AI v3.0.0 verification — 2026-12-19
+22 local automated tests: PASS (5.744 seconds in the test environment).
+Python release and asset validation: PASS.
+JavaScript syntax: PASS.
+Model-health execution probe: rf, mlp, cnn, forecast, transfer all True.
+Actual exported ONNX 799-image replay: PASS, full scanner including quality gate
+reproduced [[393,5,0],[6,392,3]], raw confusion matrix [[394,4],[10,391]].
+Separate warm application model smoke and scan: 223844 KiB peak RSS,
+20.53ms illustrative warm scan. Not a Render benchmark.
+Browser smoke: NOT COMPLETED; system Chromium executable missing and Playwright
+browser installation unavailable. Docker image build and production PostgreSQL
+and Render deployment still to be checked in GitHub Actions / actual service.
