@@ -14,7 +14,7 @@ from .operations import hash_token,rate_limit,invite,partner,notify,enqueue,emai
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from urllib.parse import urlsplit
-app=FastAPI(title='ReStock AI',version='5.2.0',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
+app=FastAPI(title='ReStock AI',version='5.2.1',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
 if PRODUCTION:app.add_middleware(TrustedHostMiddleware,allowed_hosts=[urlsplit(ORIGIN).hostname,'localhost','127.0.0.1'])
 init()
 COOKIE='restock_session'
@@ -90,12 +90,21 @@ def register(d:dict=Body(...)):
         email=val(d,'email',160).lower();business=val(d,'business')
         if not email_valid(email):fail('Invalid email')
         # Do not disclose whether an email is already registered. Limit repeat sends.
-        generic={'verification_required':True,'message':'If eligible, a verification link will be sent to this email. Check your inbox and spam folder.'}
+        generic={'verification_required':True,'message':'If eligible, your verification request has been queued. Check your inbox and spam folder. If you already have an account, sign in or use password recovery.'}
         with connect() as c:
             lock_org(c,0)
             if one(c,'SELECT id FROM users WHERE email=?',(email,)):return generic
             recent=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(hours=1)).isoformat()
-            if one(c,"SELECT id FROM invitations WHERE email=? AND role='owner' AND org IS NULL AND expires>? AND created>?",(email,now(),recent)):return generic
+            pending=one(c,"SELECT i.id,i.created,o.status,o.next_attempt FROM invitations i LEFT JOIN outbox o ON o.event_key='invite:' || CAST(i.id AS TEXT) WHERE i.email=? AND i.role='owner' AND i.org IS NULL AND i.used IS NULL AND i.expires>? ORDER BY i.id DESC LIMIT 1",(email,now()))
+            if pending:
+                key='invite:'+str(pending['id'])
+                # Preserve and retry still-valid tokens rather than issuing duplicates.
+                if pending['status']=='failed':
+                    if pending['next_attempt']<=now():
+                        c.execute("UPDATE outbox SET status='pending',attempts=0,next_attempt=?,last_error=NULL WHERE event_key=? AND status='failed'",(now(),key))
+                    return generic
+                if pending['status'] in ('pending','sending') or pending['created']>recent:
+                    return generic
             c.execute("UPDATE invitations SET used=? WHERE email=? AND role='owner' AND org IS NULL AND used IS NULL",(now(),email))
             invite(c,email,'owner',business=business)
         return generic

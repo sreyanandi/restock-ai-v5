@@ -6,7 +6,7 @@ from email.message import EmailMessage
 from .database import connect,one,now,lock_org,init
 from .operations import daily_alerts,expiry
 from .config import SMTP_ENABLED,MAIL_TRANSPORT
-log=logging.getLogger('restock.worker')
+log=logging.getLogger('uvicorn.error.restock.mail')
 def smtp_send(r):
     msg=EmailMessage();msg['Subject']=r['subject'];msg['From']=os.environ['SMTP_FROM'];msg['To']=r['recipient'];msg.set_content(r['body'])
     host=os.environ['SMTP_HOST'];port=int(os.getenv('SMTP_PORT','587'));mode=os.getenv('SMTP_SECURITY','starttls')
@@ -31,7 +31,7 @@ def deliver_one(send=None,force=False):
     if not SMTP_ENABLED and not force:return False
     with connect() as c:
         lock_org(c,0)
-        r=one(c,"SELECT * FROM outbox WHERE status IN ('pending','sending') AND next_attempt<=? ORDER BY id LIMIT 1",(now(),))
+        r=one(c,"SELECT * FROM outbox WHERE status IN ('pending','sending') AND next_attempt<=? ORDER BY CASE WHEN event_key LIKE 'invite:%' OR event_key LIKE 'reset:%' THEN 0 ELSE 1 END,id LIMIT 1",(now(),))
         if not r:return False
         c.execute("UPDATE outbox SET status='sending',attempts=attempts+1,next_attempt=? WHERE id=?",(expiry(1),r['id']))
     try:
@@ -39,16 +39,33 @@ def deliver_one(send=None,force=False):
         with connect() as c:
             # Remove sensitive invitation capability from sent message.
             c.execute("UPDATE outbox SET status='sent',sent=?,last_error=NULL,body='[sent]' WHERE id=?",(now(),r['id']))
+        log.info('Mail provider accepted outbox record %s',r['id'])
     except Exception as e:
+        # Redacted diagnostics: never include provider response body, URL,
+        # email address, capability, request headers or API key.
+        code=getattr(getattr(e,'response',None),'status_code',None)
+        if isinstance(e,smtplib.SMTPResponseException):code=e.smtp_code
+        code=code if isinstance(code,int) and 100<=code<=599 else None
+        error=type(e).__name__+(' HTTP/SMTP '+str(code) if code is not None else '')
         attempts=r['attempts']+1
+        permanent=code in (400,401,403,404,405,422,530,535,550,551,553)
+        failed=permanent or attempts>=5
+        # A terminal failure may be retried by the user after five minutes.
+        delay=5/60 if failed else min(24,2**(attempts-1)/6)
         with connect() as c:
-            c.execute('UPDATE outbox SET status=?,next_attempt=?,last_error=? WHERE id=?',('failed' if attempts>=5 else 'pending',expiry(min(24,2**(attempts-1)/6)),type(e).__name__,r['id']))
-        log.warning('Delivery failed for outbox record %s: %s',r['id'],type(e).__name__)
+            c.execute('UPDATE outbox SET status=?,next_attempt=?,last_error=? WHERE id=?',('failed' if failed else 'pending',expiry(delay),error,r['id']))
+        log.warning('Delivery failed for outbox record %s: %s; status=%s',r['id'],error,'failed' if failed else 'retry pending')
     return True
-def run_once():
-    n=daily_alerts()
-    for _ in range(50):
+
+def drain_mail(limit):
+    for _ in range(limit):
         if not deliver_one():break
+
+def run_once():
+    # Registration and recovery mail must not depend on the inventory job.
+    drain_mail(50)
+    n=daily_alerts()
+    drain_mail(50)
     log.info('Operational alerts generated: %s',n)
 # Event-driven single in-process worker for one free web instance. No idle database
 # polling or artificial traffic to defeat provider sleep. The DB retains pending work.
@@ -57,16 +74,21 @@ _start_lock=threading.Lock()
 _thread=None
 _last_daily=0.0
 
-def _inline_loop():
+def inline_cycle():
     global _last_daily
+    try:drain_mail(20)
+    except Exception:log.exception('Inline mail delivery cycle failed')
+    try:
+        if time.monotonic()-_last_daily>900 or not _last_daily:
+            daily_alerts();_last_daily=time.monotonic()
+    except Exception:log.exception('Inline inventory alert cycle failed')
+    try:drain_mail(20)
+    except Exception:log.exception('Inline mail delivery cycle failed')
+
+def _inline_loop():
     while True:
         _wake.wait();_wake.clear()
-        try:
-            if time.monotonic()-_last_daily>900 or not _last_daily:
-                daily_alerts();_last_daily=time.monotonic()
-            for _ in range(20):
-                if not deliver_one():break
-        except Exception:log.exception('Inline worker cycle failed')
+        inline_cycle()
         # Coalesce bursts, but do not hold a database connection while waiting.
         time.sleep(2)
 

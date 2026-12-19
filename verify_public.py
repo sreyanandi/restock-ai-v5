@@ -19,7 +19,7 @@ def verify(url):
     if h.get('status')!='ok' or h.get('database')!='postgresql' or not all(h.get(k) is True for k in ('forecast_model','vision_model','ocr')):
         raise ValueError('Check database, OCR and model assets')
     inference=json.loads(fetch('/api/model-health'))
-    if (inference.get('status')!='ok' or inference.get('version')!='5.2.0' or inference.get('policy')!='produce-5'
+    if (inference.get('status')!='ok' or inference.get('version')!='5.2.1' or inference.get('policy')!='produce-5'
         or not all(inference.get('execution_probe',{}).get(k) is True for k in ('forecast','rf','mlp','cnn','transfer'))):
         raise ValueError('Deployed model inference verification failed; update to the current release and inspect logs')
     cfg=json.loads(fetch('/api/public-config'))

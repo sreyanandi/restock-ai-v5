@@ -7,7 +7,8 @@ DATABASE_URL=os.getenv('DATABASE_URL','').strip()
 ORIGIN=(os.getenv('RESTOCK_ORIGIN') or os.getenv('RENDER_EXTERNAL_URL') or '').rstrip('/')
 MAIL_TRANSPORT=os.getenv('MAIL_TRANSPORT','smtp').lower()
 SMTP_ENABLED=os.getenv('SMTP_ENABLED','0')=='1'  # legacy flag means transactional mail enabled
-INLINE_WORKER=os.getenv('RESTOCK_INLINE_WORKER','0')=='1'
+# A single Render web service needs an inline worker unless explicitly disabled.
+INLINE_WORKER=os.getenv('RESTOCK_INLINE_WORKER','1' if os.getenv('RENDER')=='true' else '0')=='1'
 REGISTRATION=os.getenv('RESTOCK_REGISTRATION','invite' if PRODUCTION else 'open')
 SECURE=PRODUCTION or os.getenv('RESTOCK_SECURE_COOKIE','0')=='1'
 DEMO_DISABLED=PRODUCTION or os.getenv('RESTOCK_DISABLE_DEMO','0')=='1'
