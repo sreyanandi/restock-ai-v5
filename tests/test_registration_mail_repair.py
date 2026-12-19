@@ -59,6 +59,21 @@ class RegistrationMailRepair(unittest.TestCase):
         q=self.c.post('/api/invite/accept',json={'token':token,'name':'Owner','password':'Test-password-123'})
         self.assertEqual(q.status_code,200,q.text)
         self.assertEqual(self.c.get('/api/me').status_code,200)
+    def test_resend_after_sent_cooldown_issues_new_link(self):
+        self.request()
+        old=self.mails()[0]['body'].split('/#invite=')[1].strip()
+        self.assertTrue(worker.deliver_one(lambda row:None))
+        self.request()
+        self.assertEqual(len(self.mails()),1)
+        with database.connect() as c:
+            c.execute('UPDATE outbox SET sent=?',(operations.expiry(-.1),))
+        self.request()
+        self.assertEqual(len(self.mails()),2)
+        new=self.mails()[-1]['body'].split('/#invite=')[1].strip()
+        self.assertNotEqual(old,new)
+        self.assertEqual(self.c.post('/api/invite/accept',json={'token':old,'name':'Owner','password':'Test-password-123'}).status_code,404)
+        self.assertEqual(self.c.post('/api/invite/accept',json={'token':new,'name':'Owner','password':'Test-password-123'}).status_code,200)
+        self.assertEqual(self.c.get('/api/me').status_code,200)
     def test_existing_account_does_not_send_another_verification(self):
         self.request()
         token=self.mails()[0]['body'].split('/#invite=')[1].strip()

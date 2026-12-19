@@ -1,13 +1,13 @@
 """End-to-end PostgreSQL production tests. Run ONLY with a disposable empty test database.
 The test runner sets live configuration with a fictional hostname and does not send external mail.
 """
-import sys,os,uuid,concurrent.futures,datetime
+import sys,os,uuid,concurrent.futures,datetime,re
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 dsn=os.environ.get('RESTOCK_TEST_DATABASE_URL')
 if not dsn or os.environ.get('RESTOCK_TEST_DISPOSABLE')!='YES':
     raise SystemExit('Set RESTOCK_TEST_DATABASE_URL to a disposable empty PostgreSQL database and RESTOCK_TEST_DISPOSABLE=YES')
-os.environ.update(DATABASE_URL=dsn,RESTOCK_ENV='production',RESTOCK_ORIGIN='https://restock.test',RESTOCK_REGISTRATION='verified',SMTP_ENABLED='1',SMTP_HOST='localhost',SMTP_FROM='robot@example.test')
+os.environ.update(DATABASE_URL=dsn,RESTOCK_ENV='production',RESTOCK_ORIGIN='https://restock.test',RESTOCK_REGISTRATION='verified',RESTOCK_LOGIN_EMAIL_REQUIRED='1',SMTP_ENABLED='1',SMTP_HOST='localhost',SMTP_FROM='robot@example.test')
 from fastapi.testclient import TestClient
 from app.main import app,dayplus
 from app.database import connect,init,one,rows,lock_org,now
@@ -43,7 +43,16 @@ def run():
   rt=mail['body'].split('/#reset=')[1].splitlines()[0]
  post(client(),'/password/reset',{'token':rt,'password':'New-pass-123'})
  assert pub.get('/api/me').status_code==401
- post(pub,'/login',{'email':'public@example.test','password':'New-pass-123'})
+ for _ in range(2):
+  challenge=post(pub,'/login',{'email':'public@example.test','password':'New-pass-123'})['challenge']
+  assert pub.get('/api/me').status_code==401
+  with connect() as db:
+   mail=one(db,"SELECT body FROM outbox WHERE recipient='public@example.test' AND event_key LIKE 'login:%' ORDER BY id DESC LIMIT 1")
+   code=re.search(r'code is: ([0-9]{8})',mail['body']).group(1)
+  post(pub,'/login/verify',{'challenge':challenge,'code':code})
+  assert get(pub,'/me')['business']=='New Retailer'
+  post(pub,'/logout',{})
+
  print('PASS: open enrollment, email verification, duplicate suppression and single-use password recovery',flush=True)
  post(client(),'/demo',{},403)
  post(client(),'/invite/accept',{'token':t,'name':'Duplicate','password':'Secure-pass-123'},404)

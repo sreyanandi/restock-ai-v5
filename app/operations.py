@@ -66,4 +66,6 @@ def daily_alerts():
         c.execute('DELETE FROM rate_limits WHERE bucket<?',(old,))
         c.execute('DELETE FROM sessions WHERE expires<?',(now(),))
         c.execute("DELETE FROM outbox WHERE status='sent' AND sent<?",(expiry(-24*7),))
+        c.execute("DELETE FROM outbox WHERE status='cancelled' AND event_key LIKE 'login:%' AND created<?",(expiry(-24*7),))
+        c.execute('DELETE FROM login_verifications WHERE expires<?',(expiry(-24),))
     return n

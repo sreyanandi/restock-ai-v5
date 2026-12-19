@@ -31,7 +31,13 @@ def deliver_one(send=None,force=False):
     if not SMTP_ENABLED and not force:return False
     with connect() as c:
         lock_org(c,0)
-        r=one(c,"SELECT * FROM outbox WHERE status IN ('pending','sending') AND next_attempt<=? ORDER BY CASE WHEN event_key LIKE 'invite:%' OR event_key LIKE 'reset:%' THEN 0 ELSE 1 END,id LIMIT 1",(now(),))
+        # Expired, superseded or already-used login codes must never be retried.
+        c.execute("""UPDATE outbox SET status='cancelled',body='[cancelled]'
+            WHERE status IN ('pending','sending','failed') AND event_key LIKE 'login:%'
+            AND NOT EXISTS (SELECT 1 FROM login_verifications v
+              JOIN users u ON u.id=v.user_id WHERE outbox.event_key='login:' || v.challenge_hash
+              AND v.used IS NULL AND v.expires>? AND v.password_hash=u.password)""",(now(),))
+        r=one(c,"SELECT * FROM outbox WHERE status IN ('pending','sending') AND next_attempt<=? ORDER BY CASE WHEN event_key LIKE 'invite:%' OR event_key LIKE 'reset:%' OR event_key LIKE 'login:%' THEN 0 ELSE 1 END,id LIMIT 1",(now(),))
         if not r:return False
         c.execute("UPDATE outbox SET status='sending',attempts=attempts+1,next_attempt=? WHERE id=?",(expiry(1),r['id']))
     try:
@@ -51,7 +57,7 @@ def deliver_one(send=None,force=False):
         permanent=code in (400,401,403,404,405,422,530,535,550,551,553)
         failed=permanent or attempts>=5
         # A terminal failure may be retried by the user after five minutes.
-        delay=5/60 if failed else min(24,2**(attempts-1)/6)
+        delay=5/60 if failed else (min(5,2**(attempts-1))/60 if r['event_key'].startswith('login:') else min(24,2**(attempts-1)/6))
         with connect() as c:
             c.execute('UPDATE outbox SET status=?,next_attempt=?,last_error=? WHERE id=?',('failed' if failed else 'pending',expiry(delay),error,r['id']))
         log.warning('Delivery failed for outbox record %s: %s; status=%s',r['id'],error,'failed' if failed else 'retry pending')

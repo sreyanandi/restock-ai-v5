@@ -31,6 +31,8 @@ CREATE TABLE IF NOT EXISTS session_context(token TEXT PRIMARY KEY REFERENCES ses
 CREATE TABLE IF NOT EXISTS branches(org INTEGER PRIMARY KEY REFERENCES orgs(id),root_org INTEGER NOT NULL REFERENCES orgs(id),location TEXT NOT NULL DEFAULT '');
 CREATE TABLE IF NOT EXISTS invitations(id INTEGER PRIMARY KEY,token_hash TEXT NOT NULL UNIQUE,email TEXT NOT NULL,org INTEGER REFERENCES orgs(id),business TEXT,role TEXT NOT NULL,expires TEXT NOT NULL,used TEXT,created TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS password_resets(id INTEGER PRIMARY KEY,token_hash TEXT NOT NULL UNIQUE,user_id INTEGER NOT NULL REFERENCES users(id),expires TEXT NOT NULL,used TEXT,created TEXT NOT NULL);
+CREATE TABLE IF NOT EXISTS login_verifications(challenge_hash TEXT PRIMARY KEY,user_id INTEGER NOT NULL REFERENCES users(id),password_hash TEXT NOT NULL,code_hash TEXT NOT NULL,expires TEXT NOT NULL,created TEXT NOT NULL,used TEXT,failures INTEGER NOT NULL DEFAULT 0);
+CREATE INDEX IF NOT EXISTS login_verifications_user ON login_verifications(user_id,created);
 CREATE TABLE IF NOT EXISTS partner_links(id INTEGER PRIMARY KEY,token_hash TEXT NOT NULL UNIQUE,org INTEGER NOT NULL REFERENCES orgs(id),kind TEXT NOT NULL,record_id INTEGER NOT NULL,recipient TEXT,expires TEXT NOT NULL,status TEXT NOT NULL DEFAULT 'pending',response TEXT,responded TEXT,created TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS notifications(id INTEGER PRIMARY KEY,org INTEGER NOT NULL REFERENCES orgs(id),kind TEXT NOT NULL,title TEXT NOT NULL,body TEXT NOT NULL,event_key TEXT NOT NULL,created TEXT NOT NULL,UNIQUE(org,event_key));
 CREATE TABLE IF NOT EXISTS notification_reads(notification INTEGER NOT NULL REFERENCES notifications(id),user_id INTEGER NOT NULL REFERENCES users(id),PRIMARY KEY(notification,user_id));

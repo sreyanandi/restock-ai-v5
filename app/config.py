@@ -10,6 +10,8 @@ SMTP_ENABLED=os.getenv('SMTP_ENABLED','0')=='1'  # legacy flag means transaction
 # A single Render web service needs an inline worker unless explicitly disabled.
 INLINE_WORKER=os.getenv('RESTOCK_INLINE_WORKER','1' if os.getenv('RENDER')=='true' else '0')=='1'
 REGISTRATION=os.getenv('RESTOCK_REGISTRATION','invite' if PRODUCTION else 'open')
+# Email confirmation on every new production password sign-in. Local offline demos remain unchanged.
+LOGIN_EMAIL_REQUIRED=os.getenv('RESTOCK_LOGIN_EMAIL_REQUIRED','1' if PRODUCTION else '0')=='1'
 SECURE=PRODUCTION or os.getenv('RESTOCK_SECURE_COOKIE','0')=='1'
 DEMO_DISABLED=PRODUCTION or os.getenv('RESTOCK_DISABLE_DEMO','0')=='1'
 def validate():

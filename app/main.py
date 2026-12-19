@@ -9,18 +9,18 @@ import numpy as np,joblib
 from .database import *
 from .ml import features,image_features,metadata
 from .local_forecast import local_candidate
-from .config import PRODUCTION,REGISTRATION,SECURE,DEMO_DISABLED,ORIGIN,SMTP_ENABLED,INLINE_WORKER
+from .config import PRODUCTION,REGISTRATION,SECURE,DEMO_DISABLED,ORIGIN,SMTP_ENABLED,INLINE_WORKER,LOGIN_EMAIL_REQUIRED
 from .operations import hash_token,rate_limit,invite,partner,notify,enqueue,email_valid
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from urllib.parse import urlsplit
-app=FastAPI(title='ReStock AI',version='5.2.1',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
+app=FastAPI(title='ReStock AI',version='5.2.2',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
 if PRODUCTION:app.add_middleware(TrustedHostMiddleware,allowed_hosts=[urlsplit(ORIGIN).hostname,'localhost','127.0.0.1'])
 init()
 COOKIE='restock_session'
 @app.middleware('http')
 async def security(request,call_next):
-    if request.method=='POST' and request.url.path in ('/api/login','/api/register','/api/demo','/api/invite/accept','/api/partner/respond','/api/partner/view','/api/password/request','/api/password/reset'):
+    if request.method=='POST' and request.url.path in ('/api/login','/api/login/verify','/api/register','/api/demo','/api/invite/accept','/api/partner/respond','/api/partner/view','/api/password/request','/api/password/reset'):
         if request.url.path=='/api/demo' and DEMO_DISABLED:return JSONResponse({'detail':'Demo workspace creation disabled'},403)
         key=(request.client.host if request.client else 'unknown')+':'+request.url.path
         if not await run_in_threadpool(rate_limit,key,(3 if request.url.path in ('/api/register','/api/password/request') else 12) if PRODUCTION else 100):return JSONResponse({'detail':'Too many requests; try again in one minute'},429)
@@ -94,8 +94,8 @@ def register(d:dict=Body(...)):
         with connect() as c:
             lock_org(c,0)
             if one(c,'SELECT id FROM users WHERE email=?',(email,)):return generic
-            recent=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(hours=1)).isoformat()
-            pending=one(c,"SELECT i.id,i.created,o.status,o.next_attempt FROM invitations i LEFT JOIN outbox o ON o.event_key='invite:' || CAST(i.id AS TEXT) WHERE i.email=? AND i.role='owner' AND i.org IS NULL AND i.used IS NULL AND i.expires>? ORDER BY i.id DESC LIMIT 1",(email,now()))
+            recent=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(minutes=5)).isoformat()
+            pending=one(c,"SELECT i.id,i.created,o.status,o.next_attempt,o.sent FROM invitations i LEFT JOIN outbox o ON o.event_key='invite:' || CAST(i.id AS TEXT) WHERE i.email=? AND i.role='owner' AND i.org IS NULL AND i.used IS NULL AND i.expires>? ORDER BY i.id DESC LIMIT 1",(email,now()))
             if pending:
                 key='invite:'+str(pending['id'])
                 # Preserve and retry still-valid tokens rather than issuing duplicates.
@@ -103,7 +103,7 @@ def register(d:dict=Body(...)):
                     if pending['next_attempt']<=now():
                         c.execute("UPDATE outbox SET status='pending',attempts=0,next_attempt=?,last_error=NULL WHERE event_key=? AND status='failed'",(now(),key))
                     return generic
-                if pending['status'] in ('pending','sending') or pending['created']>recent:
+                if pending['status'] in ('pending','sending') or (pending['sent'] or pending['created'])>recent:
                     return generic
             c.execute("UPDATE invitations SET used=? WHERE email=? AND role='owner' AND org IS NULL AND used IS NULL",(now(),email))
             invite(c,email,'owner',business=business)
@@ -119,14 +119,63 @@ def register(d:dict=Body(...)):
         uid=c.execute('INSERT INTO users(org,email,name,password) VALUES(?,?,?,?)',(org,email,name,hashpass(pwd))).lastrowid
         add_member(c,uid,org,'owner');return response_login(c,uid,org)
 @app.post('/api/login')
-def login(d:dict=Body(...)):
+def login(req:Request,d:dict=Body(...)):
     email=val(d,'email',160).lower();pwd=val(d,'password',128)
     with connect() as c:
+        if LOGIN_EMAIL_REQUIRED:lock_org(c,0)
         u=one(c,'SELECT * FROM users WHERE email=?',(email,))
         if not u or not checkpass(pwd,u['password']):fail('Incorrect email or password',401)
         m=one(c,'SELECT org FROM memberships WHERE user_id=? ORDER BY CASE WHEN org=? THEN 0 ELSE 1 END,org LIMIT 1',(u['id'],u['org']))
         if not m:fail('No active branch membership',403)
-        return response_login(c,u['id'],m['org'])
+        if not LOGIN_EMAIL_REQUIRED:return response_login(c,u['id'],m['org'])
+        if not SMTP_ENABLED:fail('Email sign-in verification is temporarily unavailable. Contact your administrator.',503)
+        # Only correct credentials can request a code. A completed sign-in is
+        # not subject to the one-minute resend cooldown.
+        stamp=now()
+        minute=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(minutes=1)).isoformat()
+        window=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(minutes=15)).isoformat()
+        if one(c,'SELECT challenge_hash FROM login_verifications WHERE user_id=? AND used IS NULL AND expires>? AND created>?',(u['id'],stamp,minute)):
+            fail('A sign-in code was just requested. Check your inbox or try again after one minute.',429)
+        if one(c,'SELECT COUNT(*) AS n FROM login_verifications WHERE user_id=? AND created>?',(u['id'],window))['n']>=10:
+            fail('Too many verification emails requested. Please try again in 15 minutes.',429)
+        challenge=secrets.token_urlsafe(32);digest=hash_token(challenge)
+        code=f'{secrets.randbelow(100_000_000):08d}'
+        expires=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(minutes=15)).isoformat()
+        c.execute('UPDATE login_verifications SET used=? WHERE user_id=? AND used IS NULL',(stamp,u['id']))
+        c.execute('INSERT INTO login_verifications(challenge_hash,user_id,password_hash,code_hash,expires,created) VALUES(?,?,?,?,?,?)',(digest,u['id'],u['password'],hash_token(challenge+':'+code),expires,stamp))
+        if not enqueue(c,None,u['email'],'Your ReStock AI sign-in code',
+            'Your ReStock AI verification code is: '+code+'\n\nEnter this code on the sign-in page within 15 minutes. It can only be used once. Do not share this code. If you did not request it, ignore this email.','login:'+digest):
+            fail('Email sign-in verification is temporarily unavailable.',503)
+        # An old browser session must not be mistaken for the new sign-in.
+        if req.cookies.get(COOKIE):
+            c.execute('DELETE FROM sessions WHERE token=?',(hash_token(req.cookies[COOKIE]),))
+        r=JSONResponse({'login_verification_required':True,'challenge':challenge,'expires_minutes':15,
+                        'message':'Your sign-in verification code has been queued for email delivery.'})
+        r.delete_cookie(COOKIE,path='/',secure=SECURE,httponly=True,samesite='lax')
+        return r
+
+@app.post('/api/login/verify')
+def login_verify(d:dict=Body(...)):
+    challenge=val(d,'challenge',128);code=val(d,'code',8)
+    if not re.fullmatch(r'[0-9]{8}',code):fail('Enter the eight-digit verification code')
+    error=None
+    with connect() as c:
+        lock_org(c,0)
+        r=one(c,'SELECT v.*,u.password,u.org FROM login_verifications v JOIN users u ON u.id=v.user_id WHERE v.challenge_hash=?',(hash_token(challenge),))
+        if not r or r['used'] is not None or r['expires']<=now() or r['failures']>=5 or r['password_hash']!=r['password']:
+            fail('Verification expired or no longer valid. Sign in again to request a new code.',401)
+        if not secrets.compare_digest(r['code_hash'],hash_token(challenge+':'+code)):
+            attempts=r['failures']+1
+            c.execute('UPDATE login_verifications SET failures=?,used=? WHERE challenge_hash=?',(attempts,now() if attempts>=5 else None,r['challenge_hash']))
+            error='Incorrect verification code.' if attempts<5 else 'Too many incorrect codes. Sign in again to request a new code.'
+        else:
+            m=one(c,'SELECT org FROM memberships WHERE user_id=? ORDER BY CASE WHEN org=? THEN 0 ELSE 1 END,org LIMIT 1',(r['user_id'],r['org']))
+            if not m:fail('No active branch membership',403)
+            c.execute('UPDATE login_verifications SET used=? WHERE challenge_hash=?',(now(),r['challenge_hash']))
+            return response_login(c,r['user_id'],m['org'])
+    # Persist failed attempts before raising the HTTP error.
+    fail(error,401)
+
 @app.post('/api/demo')
 def demo():
     with connect() as c:
@@ -151,7 +200,7 @@ def health():
     except Exception:return JSONResponse({'status':'unavailable'},503)
     return {'status':'ok','database':'postgresql' if IS_PG else 'sqlite','forecast_model':(ROOT/'models'/'forecast.joblib').exists(),'vision_model':all((ROOT/'models'/name).is_file() for name in ('vision.joblib','vision_rf.joblib','vision_cnn.npz','vision_transfer.onnx','vision_transfer_heads.npz','vision_transfer_meta.json','vision_condition_spatial.npz','vision_identity_spatial.npz','vision_spatial_policy.json','vision_identity_mlp.npz','vision_identity_policy.json','vision_wide_heads.npz','vision_wide_meta.json','vision_produce_heads.npz','vision_produce_meta.json','vision_detector.onnx')),'ocr':bool(shutil.which('tesseract'))}
 @app.get('/api/public-config')
-def public_config():return {'production':PRODUCTION,'demo_enabled':not DEMO_DISABLED,'registration':REGISTRATION,'verification_available':SMTP_ENABLED}
+def public_config():return {'production':PRODUCTION,'demo_enabled':not DEMO_DISABLED,'registration':REGISTRATION,'verification_available':SMTP_ENABLED,'login_verification_required':LOGIN_EMAIL_REQUIRED}
 def productlist(c,u):
     return rows(c,"""SELECT p.*,COALESCE(SUM(b.qty),0) stock,COALESCE(SUM(CASE WHEN b.expiry IS NULL OR b.expiry>? THEN b.qty ELSE 0 END),0) usable FROM products p LEFT JOIN batches b ON b.product=p.id AND b.org=p.org WHERE p.org=? GROUP BY p.id ORDER BY p.name""",(today(),u['org']))
 def batchlist(c,u):
