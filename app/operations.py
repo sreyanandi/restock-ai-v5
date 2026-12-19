@@ -17,7 +17,10 @@ def invite(c,email,role,org=None,business=None,base=None):
     token=secrets.token_urlsafe(32);th=hash_token(token)
     i=c.execute('INSERT INTO invitations(token_hash,email,org,business,role,expires,created) VALUES(?,?,?,?,?,?,?)',(th,email,org,business,role,expiry(72),now())).lastrowid
     link=(ORIGIN or base or 'http://127.0.0.1:8000')+'/#invite='+token
-    queued=enqueue(c,org,email,'Your ReStock AI invitation','You have been invited to ReStock AI. Open this one-time link within 72 hours: '+link,'invite:'+str(i))
+    public_registration=role=='owner' and org is None
+    subject='Verify your ReStock AI email' if public_registration else 'Your ReStock AI invitation'
+    intro='Verify your email to create your ReStock AI workspace.' if public_registration else 'You have been invited to ReStock AI.'
+    queued=enqueue(c,org,email,subject,intro+' Open this one-time link within 72 hours: '+link,'invite:'+str(i))
     return {'id':i,'link':link,'expires_hours':72,'email_queued':queued}
 
 def partner(c,org,kind,record,recipient,base=None,ttl=72):
@@ -66,6 +69,6 @@ def daily_alerts():
         c.execute('DELETE FROM rate_limits WHERE bucket<?',(old,))
         c.execute('DELETE FROM sessions WHERE expires<?',(now(),))
         c.execute("DELETE FROM outbox WHERE status='sent' AND sent<?",(expiry(-24*7),))
-        c.execute("DELETE FROM outbox WHERE status='cancelled' AND event_key LIKE 'login:%' AND created<?",(expiry(-24*7),))
+        c.execute("DELETE FROM outbox WHERE status='cancelled' AND created<?",(expiry(-24*7),))
         c.execute('DELETE FROM login_verifications WHERE expires<?',(expiry(-24),))
     return n

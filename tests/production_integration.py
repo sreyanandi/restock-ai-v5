@@ -7,7 +7,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 dsn=os.environ.get('RESTOCK_TEST_DATABASE_URL')
 if not dsn or os.environ.get('RESTOCK_TEST_DISPOSABLE')!='YES':
     raise SystemExit('Set RESTOCK_TEST_DATABASE_URL to a disposable empty PostgreSQL database and RESTOCK_TEST_DISPOSABLE=YES')
-os.environ.update(DATABASE_URL=dsn,RESTOCK_ENV='production',RESTOCK_ORIGIN='https://restock.test',RESTOCK_REGISTRATION='verified',RESTOCK_LOGIN_EMAIL_REQUIRED='1',SMTP_ENABLED='1',SMTP_HOST='localhost',SMTP_FROM='robot@example.test')
+os.environ.update(DATABASE_URL=dsn,RESTOCK_ENV='production',RESTOCK_ORIGIN='https://restock.test',RESTOCK_REGISTRATION='verified',RESTOCK_LOGIN_EMAIL_REQUIRED='1',RESTOCK_AUTH_MAIL_DIRECT='0',SMTP_ENABLED='1',SMTP_HOST='localhost',SMTP_FROM='robot@example.test')
 from fastapi.testclient import TestClient
 from app.main import app,dayplus
 from app.database import connect,init,one,rows,lock_org,now
@@ -146,7 +146,7 @@ def run():
  while deliver_one(lambda r:sent.append(r['id'])):pass
  with connect() as db:
   assert len(sent)>0
-  assert all(r['status']=='sent' for r in rows(db,'SELECT status FROM outbox'))
+  assert all(r['status'] in ('sent','cancelled') for r in rows(db,'SELECT status FROM outbox'))
  assert get(c,'/delivery-status')['smtp_enabled']
  print('PASS: ML inference on PostgreSQL; daily digest idempotency, notification reads, outbox delivery with injected test transport',flush=True)
  bad=c.post('/api/stock-count',json={'batch':b2},headers={'Origin':'https://evil.test'})

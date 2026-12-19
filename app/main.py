@@ -1,7 +1,7 @@
 import os,hashlib,secrets,datetime,math,json,csv,io,subprocess,tempfile,shutil,re,time,threading
 from collections import defaultdict,deque
 from pathlib import Path
-from fastapi import FastAPI,Request,HTTPException,Depends,UploadFile,File,Body
+from fastapi import FastAPI,Request,HTTPException,Depends,UploadFile,File,Body,BackgroundTasks
 from fastapi.responses import FileResponse,JSONResponse,StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from PIL import Image,ImageOps
@@ -9,18 +9,46 @@ import numpy as np,joblib
 from .database import *
 from .ml import features,image_features,metadata
 from .local_forecast import local_candidate
-from .config import PRODUCTION,REGISTRATION,SECURE,DEMO_DISABLED,ORIGIN,SMTP_ENABLED,INLINE_WORKER,LOGIN_EMAIL_REQUIRED
+from .config import PRODUCTION,REGISTRATION,SECURE,DEMO_DISABLED,ORIGIN,SMTP_ENABLED,INLINE_WORKER,LOGIN_EMAIL_REQUIRED,AUTH_MAIL_DIRECT,MAIL_TRANSPORT,mail_config_problem
 from .operations import hash_token,rate_limit,invite,partner,notify,enqueue,email_valid
 from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 from urllib.parse import urlsplit
-app=FastAPI(title='ReStock AI',version='5.2.2',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
+app=FastAPI(title='ReStock AI',version='5.2.3',docs_url=None if PRODUCTION else '/docs',redoc_url=None if PRODUCTION else '/redoc',openapi_url=None if PRODUCTION else '/openapi.json')
 if PRODUCTION:app.add_middleware(TrustedHostMiddleware,allowed_hosts=[urlsplit(ORIGIN).hostname,'localhost','127.0.0.1'])
 init()
 COOKIE='restock_session'
+@app.on_event('startup')
+def log_mail_configuration():
+    from .worker import log,shorten_legacy_auth_leases
+    issue=mail_config_problem()
+    log.info('Email setup: transport=%s enabled=%s direct_auth=%s inline_worker=%s configuration=%s',
+             MAIL_TRANSPORT,SMTP_ENABLED,AUTH_MAIL_DIRECT,INLINE_WORKER,issue or 'configured (provider delivery not yet checked)')
+    if PRODUCTION:
+        try:shorten_legacy_auth_leases()
+        except Exception as exc:log.error('Could not shorten legacy email leases (%s)',type(exc).__name__)
+def mail_ready():
+    return SMTP_ENABLED and (not AUTH_MAIL_DIRECT or mail_config_problem() is None)
+def mail_unavailable():
+    issue=mail_config_problem() if AUTH_MAIL_DIRECT else 'email_disabled'
+    fail('Email is unavailable due to the mail configuration ('+(issue or 'email_disabled')+'). Contact the administrator.',503)
+def schedule_email(background_tasks,key,reference=None):
+    # After the DB commit, attempt this exact message; not dependent on idle workers.
+    if AUTH_MAIL_DIRECT:
+        from .worker import deliver_event,log
+        if reference:log.info('Authentication email request %s scheduled',reference)
+        background_tasks.add_task(deliver_event,key)
+def retry_existing_mail(c,pending,key):
+    # Caller holds registration/account lock. Preserve valid capability and respect backoff.
+    if pending['status']=='failed':
+        if pending['next_attempt']<=now():
+            c.execute("UPDATE outbox SET status='pending',attempts=0,next_attempt=?,last_error=NULL WHERE event_key=? AND status='failed'",(now(),key))
+        return True
+    return pending['status'] in ('pending','sending')
+
 @app.middleware('http')
 async def security(request,call_next):
-    if request.method=='POST' and request.url.path in ('/api/login','/api/login/verify','/api/register','/api/demo','/api/invite/accept','/api/partner/respond','/api/partner/view','/api/password/request','/api/password/reset'):
+    if request.method=='POST' and request.url.path in ('/api/login','/api/login/verify','/api/login/delivery','/api/register','/api/demo','/api/invite/accept','/api/partner/respond','/api/partner/view','/api/password/request','/api/password/reset'):
         if request.url.path=='/api/demo' and DEMO_DISABLED:return JSONResponse({'detail':'Demo workspace creation disabled'},403)
         key=(request.client.host if request.client else 'unknown')+':'+request.url.path
         if not await run_in_threadpool(rate_limit,key,(3 if request.url.path in ('/api/register','/api/password/request') else 12) if PRODUCTION else 100):return JSONResponse({'detail':'Too many requests; try again in one minute'},429)
@@ -84,13 +112,14 @@ def response_login(c,uid,org=None):
     if org:c.execute('INSERT INTO session_context(token,org) VALUES(?,?)',(hash_token(t),org))
     r=JSONResponse({'ok':True});r.set_cookie(COOKIE,t,httponly=True,secure=SECURE,samesite='lax',max_age=259200,path='/');return r
 @app.post('/api/register')
-def register(d:dict=Body(...)):
+def register(background_tasks:BackgroundTasks,d:dict=Body(...)):
     if REGISTRATION=='verified':
-        if not SMTP_ENABLED:fail('Public registration is temporarily unavailable until email delivery is configured.',503)
+        if not mail_ready():mail_unavailable()
         email=val(d,'email',160).lower();business=val(d,'business')
         if not email_valid(email):fail('Invalid email')
         # Do not disclose whether an email is already registered. Limit repeat sends.
-        generic={'verification_required':True,'message':'If eligible, your verification request has been queued. Check your inbox and spam folder. If you already have an account, sign in or use password recovery.'}
+        reference=secrets.token_hex(6)
+        generic={'verification_required':True,'reference':reference,'message':'If eligible, your verification request has been queued. Check inbox and spam. If you already have an account, sign in or use password recovery.'}
         with connect() as c:
             lock_org(c,0)
             if one(c,'SELECT id FROM users WHERE email=?',(email,)):return generic
@@ -98,15 +127,13 @@ def register(d:dict=Body(...)):
             pending=one(c,"SELECT i.id,i.created,o.status,o.next_attempt,o.sent FROM invitations i LEFT JOIN outbox o ON o.event_key='invite:' || CAST(i.id AS TEXT) WHERE i.email=? AND i.role='owner' AND i.org IS NULL AND i.used IS NULL AND i.expires>? ORDER BY i.id DESC LIMIT 1",(email,now()))
             if pending:
                 key='invite:'+str(pending['id'])
-                # Preserve and retry still-valid tokens rather than issuing duplicates.
-                if pending['status']=='failed':
-                    if pending['next_attempt']<=now():
-                        c.execute("UPDATE outbox SET status='pending',attempts=0,next_attempt=?,last_error=NULL WHERE event_key=? AND status='failed'",(now(),key))
+                if retry_existing_mail(c,pending,key):
+                    schedule_email(background_tasks,key,reference)
                     return generic
-                if pending['status'] in ('pending','sending') or (pending['sent'] or pending['created'])>recent:
-                    return generic
+                if (pending['sent'] or pending['created'])>recent:return generic
             c.execute("UPDATE invitations SET used=? WHERE email=? AND role='owner' AND org IS NULL AND used IS NULL",(now(),email))
-            invite(c,email,'owner',business=business)
+            issued=invite(c,email,'owner',business=business)
+            schedule_email(background_tasks,'invite:'+str(issued['id']),reference)
         return generic
     if REGISTRATION!='open':fail('Business registration is by invitation. Contact your ReStock administrator.',403)
     email=val(d,'email',160).lower();name=val(d,'name');business=val(d,'business');pwd=val(d,'password',128)
@@ -128,7 +155,7 @@ def login(req:Request,d:dict=Body(...)):
         m=one(c,'SELECT org FROM memberships WHERE user_id=? ORDER BY CASE WHEN org=? THEN 0 ELSE 1 END,org LIMIT 1',(u['id'],u['org']))
         if not m:fail('No active branch membership',403)
         if not LOGIN_EMAIL_REQUIRED:return response_login(c,u['id'],m['org'])
-        if not SMTP_ENABLED:fail('Email sign-in verification is temporarily unavailable. Contact your administrator.',503)
+        if not mail_ready():mail_unavailable()
         # Only correct credentials can request a code. A completed sign-in is
         # not subject to the one-minute resend cooldown.
         stamp=now()
@@ -149,10 +176,29 @@ def login(req:Request,d:dict=Body(...)):
         # An old browser session must not be mistaken for the new sign-in.
         if req.cookies.get(COOKIE):
             c.execute('DELETE FROM sessions WHERE token=?',(hash_token(req.cookies[COOKIE]),))
-        r=JSONResponse({'login_verification_required':True,'challenge':challenge,'expires_minutes':15,
-                        'message':'Your sign-in verification code has been queued for email delivery.'})
-        r.delete_cookie(COOKIE,path='/',secure=SECURE,httponly=True,samesite='lax')
-        return r
+    # Deliver after commit: no database lock held during network I/O.
+    from .worker import deliver_event,delivery_state
+    delivery=deliver_event('login:'+digest) if AUTH_MAIL_DIRECT else delivery_state('login:'+digest)
+    r=JSONResponse({'login_verification_required':True,'challenge':challenge,'expires_minutes':15,'delivery':delivery,
+                    'message':delivery['message']})
+    r.delete_cookie(COOKIE,path='/',secure=SECURE,httponly=True,samesite='lax')
+    return r
+
+@app.post('/api/login/delivery')
+def login_delivery(d:dict=Body(...)):
+    # The high-entropy challenge is returned only after a valid password.
+    # Never allow diagnostics or resend by email address alone.
+    challenge=val(d,'challenge',128);digest=hash_token(challenge)
+    with connect() as c:
+        r=one(c,'SELECT v.*,u.password FROM login_verifications v JOIN users u ON u.id=v.user_id WHERE v.challenge_hash=?',(digest,))
+        if not r or r['used'] is not None or r['expires']<=now() or r['password_hash']!=r['password'] or r['failures']>=5:
+            fail('Verification expired. Sign in again.',401)
+        if not one(c,'SELECT 1 AS present FROM memberships WHERE user_id=? LIMIT 1',(r['user_id'],)):
+            fail('No active branch membership',403)
+    from .worker import deliver_event,delivery_state
+    # No new token generated; already acknowledged messages cannot be resent here.
+    if AUTH_MAIL_DIRECT:return deliver_event('login:'+digest,retry_failed=True)
+    return delivery_state('login:'+digest)
 
 @app.post('/api/login/verify')
 def login_verify(d:dict=Body(...)):
@@ -200,7 +246,7 @@ def health():
     except Exception:return JSONResponse({'status':'unavailable'},503)
     return {'status':'ok','database':'postgresql' if IS_PG else 'sqlite','forecast_model':(ROOT/'models'/'forecast.joblib').exists(),'vision_model':all((ROOT/'models'/name).is_file() for name in ('vision.joblib','vision_rf.joblib','vision_cnn.npz','vision_transfer.onnx','vision_transfer_heads.npz','vision_transfer_meta.json','vision_condition_spatial.npz','vision_identity_spatial.npz','vision_spatial_policy.json','vision_identity_mlp.npz','vision_identity_policy.json','vision_wide_heads.npz','vision_wide_meta.json','vision_produce_heads.npz','vision_produce_meta.json','vision_detector.onnx')),'ocr':bool(shutil.which('tesseract'))}
 @app.get('/api/public-config')
-def public_config():return {'production':PRODUCTION,'demo_enabled':not DEMO_DISABLED,'registration':REGISTRATION,'verification_available':SMTP_ENABLED,'login_verification_required':LOGIN_EMAIL_REQUIRED}
+def public_config():return {'production':PRODUCTION,'demo_enabled':not DEMO_DISABLED,'registration':REGISTRATION,'verification_available':mail_ready(),'login_verification_required':LOGIN_EMAIL_REQUIRED,'mail_transport':MAIL_TRANSPORT,'auth_mail_direct':AUTH_MAIL_DIRECT}
 def productlist(c,u):
     return rows(c,"""SELECT p.*,COALESCE(SUM(b.qty),0) stock,COALESCE(SUM(CASE WHEN b.expiry IS NULL OR b.expiry>? THEN b.qty ELSE 0 END),0) usable FROM products p LEFT JOIN batches b ON b.product=p.id AND b.org=p.org WHERE p.org=? GROUP BY p.id ORDER BY p.name""",(today(),u['org']))
 def batchlist(c,u):
@@ -588,7 +634,7 @@ def branch_switch(d:dict,req:Request,u=Depends(user)):
         c.execute('INSERT INTO session_context(token,org) VALUES(?,?) ON CONFLICT(token) DO UPDATE SET org=excluded.org',(hash_token(req.cookies[COOKIE]),org))
     return {'ok':True}
 @app.post('/api/staff/invite')
-def staff_invite(d:dict,req:Request,u=Depends(user)):
+def staff_invite(d:dict,req:Request,background_tasks:BackgroundTasks,u=Depends(user)):
     owner(u)
     if u['demo']:fail('Email invitations require a real account',403)
     email=val(d,'email',160).lower()
@@ -601,6 +647,7 @@ def staff_invite(d:dict,req:Request,u=Depends(user)):
         if PRODUCTION:
             if not r['email_queued']:fail('Employee invitations require email delivery.',503)
             r.pop('link',None)
+        if r['email_queued']:schedule_email(background_tasks,'invite:'+str(r['id']))
         return r
 @app.post('/api/invite/accept')
 def invite_accept(d:dict):
@@ -630,21 +677,29 @@ def staff_revoke(uid:int,u=Depends(user)):
         c.execute('DELETE FROM sessions WHERE user_id=?',(uid,));audit(c,u,'Employee access revoked',uid)
     return {'ok':True}
 @app.post('/api/password/request')
-def request_password(d:dict):
-    if not SMTP_ENABLED:fail('Email recovery is not configured. Contact your administrator.',503)
+def request_password(d:dict,background_tasks:BackgroundTasks):
+    if not mail_ready():mail_unavailable()
     email=val(d,'email',160).lower()
     if not email_valid(email):fail('Invalid email')
-    generic={'message':'If an active account matches this email, a password recovery link will be sent.'}
+    reference=secrets.token_hex(6)
+    generic={'message':'If an active account matches this email, the recovery request will be queued. Check inbox and spam, and use the latest link.','reference':reference}
     with connect() as c:
         lock_org(c,0)
         acc=one(c,"SELECT u.id,u.org FROM users u JOIN orgs o ON o.id=u.org WHERE u.email=? AND o.demo=0",(email,))
         if not acc:return generic
-        cutoff=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(hours=1)).isoformat()
-        if one(c,'SELECT id FROM password_resets WHERE user_id=? AND created>?',(acc['id'],cutoff)):return generic
+        cutoff=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(minutes=5)).isoformat()
+        pending=one(c,"SELECT p.id,p.created,o.status,o.next_attempt,o.sent FROM password_resets p LEFT JOIN outbox o ON o.event_key='reset:' || CAST(p.id AS TEXT) WHERE p.user_id=? AND p.used IS NULL AND p.expires>? ORDER BY p.id DESC LIMIT 1",(acc['id'],now()))
+        if pending:
+            key='reset:'+str(pending['id'])
+            if retry_existing_mail(c,pending,key):
+                schedule_email(background_tasks,key,reference)
+                return generic
+            if (pending['sent'] or pending['created'])>cutoff:return generic
         token=secrets.token_urlsafe(32);expires=(datetime.datetime.now(datetime.timezone.utc)+datetime.timedelta(minutes=30)).isoformat()
         c.execute('UPDATE password_resets SET used=? WHERE user_id=? AND used IS NULL',(now(),acc['id']))
         rid=c.execute('INSERT INTO password_resets(token_hash,user_id,expires,created) VALUES(?,?,?,?)',(hash_token(token),acc['id'],expires,now())).lastrowid
         enqueue(c,acc['org'],email,'Reset your ReStock AI password','Open this one-time link within 30 minutes: '+(ORIGIN or 'http://127.0.0.1:8000')+'/#reset='+token+'\nIgnore if you did not request recovery.','reset:'+str(rid))
+        schedule_email(background_tasks,'reset:'+str(rid),reference)
     return generic
 @app.post('/api/password/reset')
 def password_reset(d:dict):
@@ -686,7 +741,7 @@ def delivery_status(u=Depends(user)):
     owner(u)
     with connect() as c:return {'smtp_enabled':SMTP_ENABLED,'messages':rows(c,'SELECT id,recipient,subject,status,attempts,last_error,created,sent FROM outbox WHERE org=? ORDER BY id DESC LIMIT 80',(u['org'],))}
 @app.post('/api/partner-links')
-def create_partner_link(d:dict,req:Request,u=Depends(user)):
+def create_partner_link(d:dict,req:Request,background_tasks:BackgroundTasks,u=Depends(user)):
     owner(u)
     kind=val(d,'kind',12);rid=intid(d,'record_id');email=str(d.get('email','')).strip().lower()
     if kind not in ('order','donation'):fail('Invalid partner type')
@@ -699,7 +754,9 @@ def create_partner_link(d:dict,req:Request,u=Depends(user)):
             if r['qty']>b['qty'] or (b['expiry'] and b['expiry']<=today()):fail('Donation no longer eligible',409)
         if u['demo'] and email:fail('Demo workspaces cannot send partner email',403)
         result=partner(c,u['org'],kind,rid,email,base=str(req.base_url).rstrip('/'))
-        audit(c,u,'Partner review link created',f'{kind} #{rid}');return result
+        audit(c,u,'Partner review link created',f'{kind} #{rid}')
+        if result['email_queued']:schedule_email(background_tasks,'partner:'+str(result['id']))
+        return result
 @app.get('/api/partner-links')
 def list_partner_links(u=Depends(user)):
     owner(u)
