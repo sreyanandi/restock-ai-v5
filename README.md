@@ -11,7 +11,8 @@ The application supports multiple businesses and branches, with a responsive web
 **Live application:** [ReStock AI](https://restock-ai-v5.onrender.com/)
 
 [![ReStock AI dashboard](<img width="1887" height="904" alt="Screenshot 2026-12-19 205348" src="https://github.com/user-attachments/assets/b16ee117-b9b9-4575-855a-5ce925e2f57f" />
-)](docs/dashboard-preview.png)
+)](<img width="1887" height="904" alt="Screenshot 2026-12-19 205348" src="https://github.com/user-attachments/assets/0a6e12a8-a4d9-43a9-a43a-d1fc30ba22e5" />
+)
 
 ## **Contents**
 
