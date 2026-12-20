@@ -345,22 +345,47 @@ def sales(u=Depends(user)):
 async def importhistory(file:UploadFile=File(...),u=Depends(user)):
     owner(u);raw=await file.read(5_000_001)
     if len(raw)>5_000_000:fail('CSV limit 5 MB')
-    try:reader=csv.DictReader(io.StringIO(raw.decode('utf-8-sig')))
+    return await run_in_threadpool(import_history_batch,raw,u)
+
+def import_history_batch(raw,u):
+    # Validate the whole file before taking a database lock.
+    try:reader=csv.DictReader(io.StringIO(raw.decode('utf-8-sig')),strict=True)
     except UnicodeDecodeError:fail('Use UTF-8 CSV')
-    if not reader.fieldnames or not {'sku','date','quantity'}.issubset(reader.fieldnames):fail('Expected sku,date,quantity columns')
-    with connect() as c:
-        lock_org(c,u['org']);count=0;seen=set()
+    entries=[];seen=set();cutoff=today()
+    try:
+        if not reader.fieldnames or not {'sku','date','quantity'}.issubset(reader.fieldnames):
+            fail('Expected sku,date,quantity columns')
+        if len(reader.fieldnames)!=len(set(reader.fieldnames)):
+            fail('Duplicate CSV column names')
         for r in reader:
-            p=one(c,'SELECT id FROM products WHERE org=? AND sku=?',(u['org'],r['sku']));day=dateval(r['date']);q=num(r,'quantity',0)
-            if not p:fail('Unknown SKU: '+str(r['sku']))
-            if day>=today():fail('Historical dates must precede today')
-            key=(p['id'],day)
+            if len(entries)>=50000:fail('Maximum 50,000 rows per import')
+            if None in r or not isinstance(r.get('sku'),str) or not r['sku'].strip():
+                fail(f'Invalid SKU or CSV columns on line {reader.line_num}')
+            sku=r['sku'];day=dateval(r['date']);q=num(r,'quantity',0)
+            if day>=cutoff:fail('Historical dates must precede today')
+            key=(sku,day)
             if key in seen:fail('Duplicate SKU/date; aggregate daily sales first')
-            seen.add(key)
-            if count>=50000:fail('Maximum 50,000 rows per import')
-            c.execute('INSERT INTO history(org,product,day,qty) VALUES(?,?,?,?) ON CONFLICT(org,product,day) DO UPDATE SET qty=excluded.qty',(u['org'],p['id'],day,q));count+=1
-        audit(c,u,'Historical sales imported',count)
-    return {'imported':count}
+            seen.add(key);entries.append((sku,day,q))
+    except csv.Error:fail('Malformed CSV data')
+    # All rows in one transaction; keep branch permissions and atomic upsert semantics.
+    org=u['org'];skus=sorted({entry[0] for entry in entries});ids={}
+    with connect() as c:
+        lock_org(c,org)
+        for start in range(0,len(skus),200):
+            chunk=skus[start:start+200]
+            placeholders=','.join('?' for _ in chunk)
+            for p in rows(c,'SELECT id,sku FROM products WHERE org=? AND sku IN ('+placeholders+')',(org,*chunk)):
+                ids[p['sku']]=p['id']
+        for sku in skus:
+            if sku not in ids:fail('Unknown SKU: '+sku)
+        for start in range(0,len(entries),200):
+            chunk=entries[start:start+200]
+            sql='INSERT INTO history(org,product,day,qty) VALUES '+','.join('(?,?,?,?)' for _ in chunk)
+            sql+=' ON CONFLICT(org,product,day) DO UPDATE SET qty=excluded.qty'
+            params=tuple(v for sku,day,q in chunk for v in (org,ids[sku],day,q))
+            c.execute(sql,params)
+        audit(c,u,'Historical sales imported',len(entries))
+    return {'imported':len(entries)}
 FORECAST=None
 def predict(c,u,p,horizon=7):
     global FORECAST
